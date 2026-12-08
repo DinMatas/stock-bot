@@ -8,8 +8,12 @@ import advisor, config
 
 d = json.load(open(os.path.join(config.DATA_DIR, "latest.json")))
 planned = advisor.plan(d["results"])
-cands = [p for p in planned if p["short"]["action"] in ("buy", "sell") and p["price"].get("price")]
-cands.sort(key=lambda p: (-p["confidence"], -abs(p["score"])))
+# דין לא מחזיק מניות "זרות", אז "מכור" רלוונטי רק למניות מרשימת המעקב שלו. קודם כל הזדמנויות קנייה.
+ok = [p for p in planned if p["price"].get("price")]
+buys = sorted([p for p in ok if p["short"]["action"] == "buy"], key=lambda p: (-p["confidence"], -abs(p["score"])))
+sells = sorted([p for p in ok if p["short"]["action"] == "sell" and p["ticker"] in config.WATCHLIST],
+               key=lambda p: (-p["confidence"], -abs(p["score"])))
+cands = buys[:4] + sells[:1]
 x = {}
 xp = os.path.join(config.DATA_DIR, "x_sentiment.json")
 if os.path.exists(xp):
