@@ -33,6 +33,6 @@ def movers(skip=()):
         cap, vol = _num(r.get("marketCap")), _num(r.get("volume"))
         if None in (price, pct, cap, vol) or price < MIN_PRICE or cap < MIN_CAP or vol < MIN_VOLUME:
             continue
-        good.append({"ticker": sym, "name": (r.get("name") or sym)[:40], "pct": pct, "cap": cap})
+        good.append({"ticker": sym, "name": re.split(r"\s+(Common Stock|Ordinary Shares|Class [A-C]|American Depositary|Inc\.|Corp\.|Corporation|Ltd\.)", r.get("name") or sym)[0][:30], "pct": pct, "cap": cap})
     good.sort(key=lambda x: -abs(x["pct"]))
     return good[:TOP], len(rows)

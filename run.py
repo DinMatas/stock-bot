@@ -3,7 +3,7 @@
 """
 import datetime as dt, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import config, central, tracker, dashboard, advisor, notify, watch
+import config, central, tracker, dashboard, advisor, notify, watch, risk
 from agents import prices, news, filings, macro, social, xfeed, fundamentals, ipo, scanner
 
 
@@ -32,6 +32,7 @@ def main():
         s = social.analyze(t)
         r = central.combine(t, name, p, n, f, mac, s, xfeed.analyze(t))
         r["fund"] = fundamentals.analyze(t, r["price"].get("price"))
+        r["risk"] = {"buy": risk.levels(hist.get(t), "buy"), "sell": risk.levels(hist.get(t), "sell")}
         if t in scanned:
             r["scan"] = scanned[t]
             r["signals"].insert(0, {"text": f"מניה פחות מוכרת שזזה חזק ({scanned[t]['pct']:+.0f}% ביום האחרון)", "weight": 0.0, "agent": "סורק", "source": ""})
@@ -47,6 +48,7 @@ def main():
     send_messages(planned, mac, stats, run_time)
     send_weekly(preds, run_time)
     watch.check(results, hist)
+    log_debate(results)
     try:
         for txt in ipo.new_alerts():
             notify.send(txt + "\n\nלא ייעוץ השקעות.")
@@ -85,6 +87,22 @@ def send_messages(planned, mac, stats, run_time):
     except Exception as e:
         print("שליחה לטלגרם נכשלה:", e)
     notify.save_sent(sent)
+
+
+def log_debate(results):
+    """שומר את החלטות "הוויכוח" כדי לבדוק אחר כך אם צדקו."""
+    picks = advisor._debate()
+    if not picks:
+        return
+    path = os.path.join(config.DATA_DIR, "debate_log.json")
+    log = json.load(open(path)) if os.path.exists(path) else []
+    have = {(x["ticker"], x["day"]) for x in log}
+    day = dt.date.today().isoformat()
+    prices_now = {r["ticker"]: r["price"].get("price") for r in results}
+    for d in picks:
+        if (d["ticker"], day) not in have:
+            log.append({**d, "day": day, "price_at": prices_now.get(d["ticker"])})
+    json.dump(log, open(path, "w"), ensure_ascii=False, indent=1)
 
 
 def send_weekly(preds, run_time):

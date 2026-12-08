@@ -1,3 +1,4 @@
+import config
 """הופך את התחזיות להמלצה פשוטה: מה לעשות היום.
 שני סלים: טווח קצר (ימים עד שבועות) וטווח ארוך (חודשים עד שנים).
 זו המלצה אוטומטית לשימוש אישי, לא ייעוץ השקעות.
@@ -82,23 +83,57 @@ def is_trial(stats):
     return n < TRIAL_MIN, n
 
 
+def _debate():
+    """תוצאות "הוויכוח" של הבוקר (שור מול דוב + מנהל סיכונים), אם עדכניות."""
+    import datetime as dt, json, os, config
+    path = os.path.join(config.DATA_DIR, "debate.json")
+    if not os.path.exists(path):
+        return []
+    try:
+        d = json.load(open(path))
+        age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(d["updated"])
+        return d.get("picks", []) if age <= dt.timedelta(hours=14) else []
+    except Exception:
+        return []
+
+
 def message(planned, macro, stats, title="מה עושים היום"):
     """הודעה קצרה לטלגרם: רק מה לקנות ומה למכור, ומתי. בלי סיכומים."""
+    import risk
     trial, n = is_trial(stats)
     L = [f"☀️ {title}", ""]
-    buys = sorted([p for p in planned if p["short"]["action"] == "buy"], key=lambda p: -p["confidence"])
-    sells = sorted([p for p in planned if p["short"]["action"] == "sell"], key=lambda p: -p["confidence"])
-    longs = sorted([p for p in planned if p["long"]["action"] == "buy" and p not in buys and p not in sells], key=lambda p: -(p["long"].get("q") or 0))
+    debate = [d for d in _debate() if d.get("action") in ("buy", "sell")]
+    done = {d["ticker"] for d in _debate()}
+    if debate:
+        L.append("🧠 הוויכוח של הבוקר (שור מול דוב):")
+        for d in debate:
+            verb = "🟢 קנה" if d["action"] == "buy" else "🔴 מכור (אם יש לך)"
+            L.append(f"{verb} {d['name']} · ביטחון {d['confidence']}%")
+            L.append(f"🐂 בעד: {d['bull']}")
+            L.append(f"🐻 נגד: {d['bear']}")
+            if d["action"] == "buy" and d.get("stop") and d.get("target"):
+                pct = d.get("size_pct") or risk.size_pct(d["confidence"])
+                L.append(f"💰 כמה: עד {pct}% מכסף המשחק (~{config.PLAY_MONEY_ILS * pct / 100:,.0f} ₪) · "
+                         f"🛑 לצאת אם יורדת ל-{d['stop']}$ · 🎯 לממש ב-{d['target']}$")
+            L.append(f"⏳ להחזיק: {d.get('horizon', 'כמה ימים עד שבועיים')} · מתי: בפתיחת המסחר (16:30)\n")
+    buys = sorted([p for p in planned if p["short"]["action"] == "buy" and p["ticker"] not in done], key=lambda p: -p["confidence"])
+    sells = sorted([p for p in planned if p["short"]["action"] == "sell" and p["ticker"] not in done], key=lambda p: -p["confidence"])
+    longs = sorted([p for p in planned if p["long"]["action"] == "buy" and p not in buys and p not in sells and p["ticker"] not in done],
+                   key=lambda p: -(p["long"].get("q") or 0))
+    if debate and (buys or sells):
+        L.append("📋 עוד איתותים (בלי ויכוח, פחות בדוק):")
+    buys, sells = buys[:4], sells[:3]
     for p in buys:
-        L.append(f"🟢 קנה {p['name']} · ביטחון {p['confidence']}%\nמתי: היום בפתיחת המסחר (16:30) · להחזיק: כמה ימים עד שבועיים\nלמה: {p['short']['why']}\n")
+        rl = risk.line(p, p["confidence"], (p.get("risk") or {}).get("buy"))
+        L.append(f"🟢 קנה {p['name']} · ביטחון {p['confidence']}%\nלמה: {p['short']['why']}" + (f"\n{rl}" if rl else "") + "\n")
     for p in sells:
-        L.append(f"🔴 מכור {p['name']} (אם יש לך) · ביטחון {p['confidence']}%\nמתי: היום בפתיחת המסחר\nלמה: {p['short']['why']}\n")
+        L.append(f"🔴 מכור {p['name']} (אם יש לך) · ביטחון {p['confidence']}%\nלמה: {p['short']['why']}\n")
     if longs:
         L.append("🏦 לטווח ארוך (לקנות ולהחזיק חודשים-שנים):")
         for p in longs[:3]:
             L.append(f"• {p['name']}: {p['long']['why']}")
         L.append("")
-    if not buys and not sells and not longs:
+    if not debate and not buys and not sells and not longs:
         L += ["⚪ היום לא עושים כלום. חכה.", ""]
     if trial:
         L.append(f"⚠️ תקופת ניסיון: עוד לא הוכחנו שהבוט צודק ({n} בדיקות). לא לשים כסף גדול.")
