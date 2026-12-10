@@ -63,16 +63,18 @@ def main():
 
 def send_messages(planned, mac, stats, run_time):
     """הודעת בוקר אחת ביום + התראה דחופה כשמשהו חדש וחזק קורה."""
-    il_now = dt.datetime.fromisoformat(run_time) + dt.timedelta(hours=2)
+    from zoneinfo import ZoneInfo
+    il_now = dt.datetime.fromisoformat(run_time).astimezone(ZoneInfo("Asia/Jerusalem"))
     today = il_now.date().isoformat()
+    morning = 6 <= il_now.hour < 15  # הודעת הבוקר רק בבוקר, לא בהרצה שאחרי חצות
     sent = notify.load_sent()
     if sent.get("date") != today:
         sent = {"date": today, "daily": False, "alerts": []}
     try:
-        if not sent["daily"]:
+        if not sent["daily"] and morning:
             if notify.send(advisor.message(planned, mac, stats, f"בוקר טוב דין, מה עושים היום ({il_now:%d/%m})")):
                 sent["daily"] = True
-        else:
+        elif sent["daily"] or not morning:
             for p in planned:
                 act = p["short"]["action"]
                 key = f'{p["ticker"]}:{act}'
