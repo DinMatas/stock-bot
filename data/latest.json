@@ -1,8 +1,8 @@
 {
- "run_time": "2026-12-16T21:17:31+00:00",
+ "run_time": "2026-12-16T22:14:42+00:00",
  "macro": {
   "ok": true,
-  "score": -1.0,
+  "score": -0.7000000000000001,
   "signals": [
    {
     "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -18,6 +18,11 @@
     "text": "השוק כולו במגמה שלילית החודש",
     "weight": -0.2,
     "source": "https://fred.stlouisfed.org/series/SP500"
+   },
+   {
+    "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+    "weight": 0.3,
+    "source": "https://fred.stlouisfed.org/series/DGS10"
    }
   ],
   "data": {
@@ -26,8 +31,8 @@
    "spx": 6893.46,
    "spx_5d": -5.01,
    "spx_date": "2026-12-15",
-   "t10": 4.86,
-   "t10_5d_bp": -15
+   "t10": 4.84,
+   "t10_5d_bp": -17
   }
  },
  "results": [
@@ -35,8 +40,8 @@
    "ticker": "AAPL",
    "name": "אפל",
    "direction": "neutral",
-   "confidence": 48,
-   "score": 0.2,
+   "confidence": 50,
+   "score": 0.95,
    "alert": true,
    "signals": [
     {
@@ -44,6 +49,12 @@
      "weight": 0.7,
      "source": "https://www.tiingo.com/AAPL/overview",
      "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (8 מול 1)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/AAPL",
+     "agent": "רשתות"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -55,6 +66,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -71,20 +88,20 @@
     }
    ],
    "price": {
-    "price": 327.68,
-    "date": "2026-12-15",
-    "chg": -1.5,
-    "chg5": -7.45,
-    "vol_ratio": 0.94,
-    "rsi": 24.5,
-    "sma50": 345.7,
-    "sma200": 309.21,
-    "chg1y": 20.0
+    "price": 326.57,
+    "date": "2026-12-16",
+    "chg": -0.34,
+    "chg5": -7.3,
+    "vol_ratio": 1.29,
+    "rsi": 21.7,
+    "sma50": 345.57,
+    "sma200": 309.53,
+    "chg1y": 19.3
    },
    "news": {
-    "news_24h": 14,
-    "news_per_day": 8.2,
-    "tone": 0.35
+    "news_24h": 13,
+    "news_per_day": 8.5,
+    "tone": 0.36
    },
    "headlines": [
     {
@@ -92,6 +109,12 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZk9uUVl5QWhCR1dzN3pSWWZ6MTY4dFBDbDZyYXFxS2hBOC1zRHVzQm5sUXJCbTU5ZUJRYzFOZzBnQ3lCNWRlM0p3UHB0RThDWV9zVkVzdl9USDE3RGlsRE5hdnJhQjhpMUlJUHVZamFHY1dRWEZNdFNFeXRLaURJN2sxa0xQUlJ6OVM3R2V2cW9ZSHdWR3dJSXdUejM1Q3AyMnJJSWozVGM5MHhMS09XdTlvYjRUeVl6RlY0Nw?oc=5",
      "source": "Seeking Alpha",
      "tone": 0
+    },
+    {
+     "title": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’ - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY0toRXdINnNTeUZJTmtfN1Rqa19zYWQxSGVWek5OLVAtWGFfeXVuZ2ZDaGV6VWpkT2JJZDNGOWN1NEEwWEtBMGoxcDRGOElTZUEzV0JiVlRCQnV2QVB1MDZMbk5vMGxJMVZoZ09RR0lTTkx2VVFkd1Z1N3NRVF9lcHJKVHlYVTc3czJtMm9oWGtpTTBDQUxTQlJ0ZHl4TFZuTnZyWGhaSDJYcjVuNXB4TDBGbHp4VVZUS0s2NlpmMy1LcW85UDdwM0VhRTdWSFhwbmxBOEx6NzV5STEwNnVteXp0RkJPdU9GN3lGXzl4djA2bEVEMFhPZjR4dw?oc=5",
+     "source": "TradingView",
+     "tone": 0.5
     },
     {
      "title": "Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built - Quantisnow",
@@ -116,12 +139,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRk1RS2NDaEhDOXVlOTRUc1cxZEljV2ZEUm5RNjhJNk5lQWNUd2licDk0d0dkWTJMUlp4SEpoUkQ0OW1ybmRFc1VLSW1wcDRoX1FtYUpXSjNCXzh1bWtGellMRllsX0hVd1RKMV8tcjRjUjhlcGVTSDE0MkV5WWhyMmVmX3JwcnZPdHNqamt4Z3JHWWh6WXF0R0dldWVFQkc0OGpaR1FhVVhNQklBczlmdHJOd21sNTBLY1Z5NzBhOXlNdkFhRE9uaVJaV0hZZTE5cnJYSGNZNmltOVNSVVdyeURBOVA?oc=5",
      "source": "TradingView",
      "tone": 1.7
-    },
-    {
-     "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTFHeV9NeDl6QjRfSFo0dzFDaTFVSW4tZ242RDl3RFFkRTRmdXRkQ0JQMXpLN0VBTi1qLVFyb3FyTkNXbDdneTYtLVFTYU5VaVpFRDl6WjhlTzJrUEpRYWI5anVWVUtNcHZpYlVaandzblJYRk9qZWp0cEZmcE1KdDBlOG5GeTJvWG8tbklWSkZnWnhXU21fTXNDYmtLUWlIem5UcmpwR3pfQzc0MWJVNVV5SWItc002V2MwUUZzYzE?oc=5",
-     "source": "MarketBeat",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -134,21 +151,21 @@
     "profit_growth": 18.0,
     "eps": 8.98,
     "debt_to_equity": 0.61,
-    "pe": 36.5,
+    "pe": 36.4,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 327.68,
+     "price": 326.57,
      "vol_pct": 1.1,
-     "stop": 320.73,
-     "target": 338.11
+     "stop": 319.68,
+     "target": 336.9
     },
     "sell": {
-     "price": 327.68,
+     "price": 326.57,
      "vol_pct": 1.1,
-     "stop": 334.63,
-     "target": 317.25
+     "stop": 333.46,
+     "target": 316.24
     }
    }
   },
@@ -156,8 +173,8 @@
    "ticker": "MSFT",
    "name": "מיקרוסופט",
    "direction": "neutral",
-   "confidence": 48,
-   "score": 0.2,
+   "confidence": 49,
+   "score": 0.35,
    "alert": true,
    "signals": [
     {
@@ -176,6 +193,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -198,26 +221,44 @@
     }
    ],
    "price": {
-    "price": 422.28,
-    "date": "2026-12-15",
-    "chg": -1.38,
-    "chg5": -11.45,
-    "vol_ratio": 1.13,
-    "rsi": 22.8,
-    "sma50": 506.53,
-    "sma200": 447.43,
-    "chg1y": -10.3
+    "price": 422.29,
+    "date": "2026-12-16",
+    "chg": 0.0,
+    "chg5": -7.77,
+    "vol_ratio": 1.1,
+    "rsi": 23.9,
+    "sma50": 504.41,
+    "sma200": 447.53,
+    "chg1y": -10.6
    },
    "news": {
-    "news_24h": 18,
-    "news_per_day": 13.2,
-    "tone": -0.07
+    "news_24h": 21,
+    "news_per_day": 12.5,
+    "tone": -0.06
    },
    "headlines": [
+    {
+     "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUFtVTROXzhHQTljUGx5Z1FXZTRuOHJSR0VfODJyWm1TdkhvXzRrMWxZUHFlMXN5SXdEU09QWk4xbE92V285WlFSLXJmUmplZ3pMUzVaVDUzNGJEajBoWFFLUmZoWEtTWU1LRlo5dDVlR1htX01fVUlReExtbnhmMFdOT1pJMjh0eHBfRnFjZnZnQ1hjNk1FRVRWbnNuMWhlTXBTUmp0dXY4TV85MWN3TGcxbl8teDZpcEl1NTc2RXB6ZDRLRHFpV0FwbnRUajhDTmF0MnZmM0NSTW9pU2lVQS1BVkw?oc=5",
+     "source": "The Globe and Mail",
+     "tone": 0.5
+    },
+    {
+     "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQzBCOW5hOS1OdHdKaVhhRHlYY1lQUGlHREN4MjQzODhYV1d1U29sUHh0RFpKUUNic21rUE0xRC1uUDVCN1owWmtUR0hKRUVQUDl5NWpmd2xmdXhtYnJVd1doODJDdFpiMVk2b24zczNsbHdGVVZQQ0RXVGgzd1BEajBmZWotN3NRSlRPS09vbjFISDVEWU56aW55NU1ZbG9sTV9fZVhYejdsZjktTlkyNUxubWpTSVllWno3SF9iVGtXblM1RUlWMVhBcHZTdnVTbExUZXNFTkE0UEQ3TGxfOHNjX0pScktOV2NScktEeS1YQQ?oc=5",
+     "source": "24/7 Wall St.",
+     "tone": 0
+    },
     {
      "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5",
      "source": "TipRanks",
+     "tone": 0
+    },
+    {
+     "title": "(MSFT) Investment Analysis (MSFT:CA) - Stock Traders Daily",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTRMSFlWUTVjNFZmb0phN2gzVUQyZ2p3TmxwUUw0T3J0ODdlOTZfVWVFbHdCTFpFQzRnQV9UbW9VRlNjZU1ENGMyWG5ndzlIeXI2OGt6TG9YM0FocUlxTU0yUUVBTUEzMXlIeVhuMHAzYzIyNlBIS2RacGZiVVhXQ2tRSXdXVF9WQnc?oc=5",
+     "source": "Stock Traders Daily",
      "tone": 0
     },
     {
@@ -230,24 +271,6 @@
      "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5",
      "source": "Simply Wall St",
-     "tone": 0
-    },
-    {
-     "title": "JPMorgan Launches Auto-Callable Notes Linked to AMZN, MSFT, MU with 21% Contingent Coupon Due 2029 - Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS1ZJUjd6dnNBdGtqVDRJdE15QmFUUU0zM25paWFDT1VBR3pqUVdsMlctNURCWlQ1QTY4OGMxN21uSUhUaTlTVDVlTDdDN2F5YXMweFRvMS1TZDgzNk1PSm9fZnFkVi01ZnpqMElGc0tLNDMwVHdPUHY3MmhrSVZXeVVWR1d5RTBSOE9MTFJUd1lYMlNKQWhnV01DWmFXOF9BSjhEdEZmbWpTam5DeXp1ZUlIMVlUTHg5YnVrMEhESzdRRU4wUUlNSTJjdW1Icmlscm1DamFhRDdSZw?oc=5",
-     "source": "Kalkine Media",
-     "tone": 0
-    },
-    {
-     "title": "Is Microsoft Stock Really More Expensive Than Google? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLU96S1REa0hwdXFlQkNrZFNlRG1lQVFfT3g1ek51bC1rSlVNT3ROdTZ0a1ZKS2UtUlhMVEpLRlQ0OWUyV296bUd4VHdBekVCdFRLV044MUhLWXc5d19yVENVUURmdm1oQWthckxlNXpKelU0Y3dqbExtb3Zyc09saVY5MEpKbm1fUGNQSGhPbm5hN1UxbVQySFpwLUkyZWpiM1pmalZKYWJqMDBLcVhGcTdINA?oc=5",
-     "source": "Trefis",
-     "tone": 0
-    },
-    {
-     "title": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5",
-     "source": "Coinpedia",
      "tone": 0
     }
    ],
@@ -266,16 +289,16 @@
    },
    "risk": {
     "buy": {
-     "price": 422.28,
-     "vol_pct": 2.1,
-     "stop": 404.7,
-     "target": 448.64
+     "price": 422.29,
+     "vol_pct": 2.0,
+     "stop": 405.47,
+     "target": 447.53
     },
     "sell": {
-     "price": 422.28,
-     "vol_pct": 2.1,
-     "stop": 439.86,
-     "target": 395.92
+     "price": 422.29,
+     "vol_pct": 2.0,
+     "stop": 439.11,
+     "target": 397.05
     }
    }
   },
@@ -283,8 +306,8 @@
    "ticker": "NVDA",
    "name": "אנבידיה",
    "direction": "neutral",
-   "confidence": 48,
-   "score": -0.7,
+   "confidence": 49,
+   "score": -0.75,
    "alert": true,
    "signals": [
     {
@@ -294,22 +317,10 @@
      "agent": "מסחר"
     },
     {
-     "text": "ירדה מהר מדי לאחרונה, לפעמים אחרי זה מגיעה קפיצה חזרה",
-     "weight": 0.7,
-     "source": "https://www.tiingo.com/NVDA/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (12 מול 4)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (12 מול 0)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/NVDA",
      "agent": "רשתות"
-    },
-    {
-     "text": "במחיר הכי נמוך שלה בשנה האחרונה",
-     "weight": -0.5,
-     "source": "https://www.tiingo.com/NVDA/overview",
-     "agent": "מסחר"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -324,13 +335,25 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
     },
     {
-     "text": "11 דיווחים השבוע על מנהלים שקנו או מכרו מניות של החברה",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (29 כתבות ביממה, בדרך כלל כ-10)",
+     "weight": 0.0,
+     "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGd5ODFMWkt4Mzl6R3FjYnJSUHpkNzNOTXRsSHBreHdfN2tNanh6c1h4THBOX0VPcTdJZEhheGJDT1ZTUmtEYk9ONE00aE4yemFlYjlHZTVlclhJYmRDVVlaZy1iZm9US0I5emNaa3gzbUo3VGhia3lSQjRteDk0QmNVczI2Q285bTBibENhTW1aVk5ieUg3b2RyZEFjQnZvUnI2VGRtS3BNNC1haWktWFZBMDBzMnlFSFBhcldCOElSQUhBQXJTeGdHSXM4ekRHSVdiNw?oc=5",
+     "agent": "חדשות"
+    },
+    {
+     "text": "12 דיווחים השבוע על מנהלים שקנו או מכרו מניות של החברה",
      "weight": 0.0,
      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=4",
      "agent": "דוחות"
@@ -343,22 +366,40 @@
     }
    ],
    "price": {
-    "price": 119.22,
-    "date": "2026-12-15",
-    "chg": -3.56,
-    "chg5": -8.19,
+    "price": 123.28,
+    "date": "2026-12-16",
+    "chg": 3.41,
+    "chg5": -7.18,
     "vol_ratio": 0.91,
-    "rsi": 20.3,
-    "sma50": 179.98,
-    "sma200": 199.11,
-    "chg1y": -32.1
+    "rsi": 28.0,
+    "sma50": 177.67,
+    "sma200": 198.83,
+    "chg1y": -30.4
    },
    "news": {
-    "news_24h": 25,
-    "news_per_day": 11.2,
-    "tone": -0.08
+    "news_24h": 29,
+    "news_per_day": 10.3,
+    "tone": -0.07
    },
    "headlines": [
+    {
+     "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGd5ODFMWkt4Mzl6R3FjYnJSUHpkNzNOTXRsSHBreHdfN2tNanh6c1h4THBOX0VPcTdJZEhheGJDT1ZTUmtEYk9ONE00aE4yemFlYjlHZTVlclhJYmRDVVlaZy1iZm9US0I5emNaa3gzbUo3VGhia3lSQjRteDk0QmNVczI2Q285bTBibENhTW1aVk5ieUg3b2RyZEFjQnZvUnI2VGRtS3BNNC1haWktWFZBMDBzMnlFSFBhcldCOElSQUhBQXJTeGdHSXM4ekRHSVdiNw?oc=5",
+     "source": "The Motley Fool",
+     "tone": 0
+    },
+    {
+     "title": "What Would Happen to Nvidia Stock If the Proposed Chip Security Act Passes - Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1VzeE0zd0JEVTVzbFl5TW1UTllNZ0t2Q2E3blluc2g2bXlQenFtWlAzR3NvUkdscEFtNERvZVJ2a0NudGRVNXh3WktEZURsMkpKZW1Sd3NYM21kTTJ4WlBHLVFGQzA1bU1fcEtqdTJCbWNwX0lYQ092b2JPWjE4NEh2VVZZUklaOUh4Y1huMERfOWJWSVowRmNvOWZpMEI2SktfSC1jWUptNXJSTkdxTTJTZGFvOEhyb0E?oc=5",
+     "source": "Barchart.com",
+     "tone": 0
+    },
+    {
+     "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00bG9mQmRWamZLRXdOU24zcU1FUUY1VEtaR3JCRGprbF9FWDRsVlpPM0xDVmw0am9zdUhFbFRVS0lYQV9NTlE2TEo0ZHJZTVZabVdicjVZZU1SRzE4dVg5R2s5WTRZM0xWb3hlaEptajJXNTBWQnpYSWVNa1NMRFU?oc=5",
+     "source": "Nasdaq",
+     "tone": 0
+    },
     {
      "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - The Motley Fool",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDFiYlpBdkFjYTJ5UVkzMVhTN2xqZU45MWhzU25vZkM2Zk9CNTh5SXNYdDF1SmpyWVJOUkJIUEIzdWRMekd1Z0lSSms1SWYwY1pTWTg4NGJnY0xPbWN3VWhKZzFMQjd0WHpZTUxlTHRkeDItRlV3SXp3bTUtdDZER1o5aFhXbFM2b25QbFNSOXVxbjZLLTVySg?oc=5",
@@ -376,24 +417,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3NFS0R5ODV4c2Y4bHo5OWNvZkduVEQ5OUIxOVZaenpvOUNkbG5QRjlPNVotTXJ4YkxpcGZhMXF3S0lWWGlTUy1KUUxiZFg1TWRjQ3MtUkd5bjhybzNiVDFBTEpsaGU4enIwUFlwNFRNcGtGRXF6cndWS2UyQldnQloxMlJVQWJnUVBkVVh0VE8yUUNxaHhsbVBUeFVhbnM?oc=5",
      "source": "FinanceFeeds",
      "tone": -1
-    },
-    {
-     "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYktYd0VMZndYSzlOdDhNTWZUdTQzQUIzbkF4bEYxdlc2ZVZjclhfVTRvSzJvMVN2MkJ1N1BfV09aSE5HcUxvMm9ybndVdHFNNUhPa05LR19RVG5aM2JwX1ZEMkFrOXEtSmFTY280OGl4SWxITm8tT2hzZmtaRlNLQ01Wc1hZQUd6dDhqVUQ2OU93cWFuUjVudmNxM0F5OFQtcUE?oc=5",
-     "source": "Nasdaq",
-     "tone": 0
-    },
-    {
-     "title": "Nvidia Stock Is Down 43% Since The Fed’s First Hike. Tech Spending Survived The Last Six - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNajhTTll1MFRGMC1RaEhrdUtGSDVHNG5QY0NaU1phQkIzYndyZDAwdXY2R2dRT25uaUpaMlBIa29ZZ1ZEWV91WVJtZkMxZFlwMTVoTjVFUURMaDRGT2J0SFBUdVF1X0liVUFLSWJVV2VZWVBaMVFRMGlEZGtNeTl2LXlzSkNxdGlFV3RmUm82aEhEbFM5cnBzSXlmaWxRUGZPSVV4OTllZEtNQkFYaVA4RlN4eFlXYlRmUWtQeHlqWkE1VXVxMGxfT3R4YWlFaV95anJobDBwSnJtOWdqdFRUdA?oc=5",
-     "source": "Trefis",
-     "tone": 0
-    },
-    {
-     "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5",
-     "source": "Investor's Business Daily",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -406,21 +429,21 @@
     "profit_growth": 64.7,
     "eps": 4.9,
     "debt_to_equity": 0.05,
-    "pe": 24.3,
+    "pe": 25.2,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 119.22,
-     "vol_pct": 3.1,
-     "stop": 111.94,
-     "target": 130.14
+     "price": 123.28,
+     "vol_pct": 3.0,
+     "stop": 115.84,
+     "target": 134.44
     },
     "sell": {
-     "price": 119.22,
-     "vol_pct": 3.1,
-     "stop": 126.5,
-     "target": 108.3
+     "price": 123.28,
+     "vol_pct": 3.0,
+     "stop": 130.72,
+     "target": 112.12
     }
    }
   },
@@ -428,12 +451,12 @@
    "ticker": "AMZN",
    "name": "אמזון",
    "direction": "neutral",
-   "confidence": 47,
-   "score": 0.1,
+   "confidence": 49,
+   "score": 0.25,
    "alert": false,
    "signals": [
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (13 מול 1)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (11 מול 2)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/AMZN",
      "agent": "רשתות"
@@ -451,6 +474,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -458,20 +487,20 @@
     }
    ],
    "price": {
-    "price": 250.87,
-    "date": "2026-12-15",
-    "chg": -0.95,
-    "chg5": -3.3,
-    "vol_ratio": 0.87,
-    "rsi": 48.7,
-    "sma50": 256.52,
-    "sma200": 249.06,
-    "chg1y": 12.7
+    "price": 250.29,
+    "date": "2026-12-16",
+    "chg": -0.23,
+    "chg5": -2.82,
+    "vol_ratio": 1.16,
+    "rsi": 56.3,
+    "sma50": 256.4,
+    "sma200": 249.27,
+    "chg1y": 12.5
    },
    "news": {
-    "news_24h": 11,
-    "news_per_day": 6.7,
-    "tone": -0.07
+    "news_24h": 10,
+    "news_per_day": 7.0,
+    "tone": -0.08
    },
    "headlines": [
     {
@@ -521,30 +550,30 @@
     "profit_growth": 31.1,
     "eps": 7.17,
     "debt_to_equity": 0.16,
-    "pe": 35.0,
+    "pe": 34.9,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 250.87,
-     "vol_pct": 1.5,
-     "stop": 243.23,
-     "target": 262.33
+     "price": 250.29,
+     "vol_pct": 1.3,
+     "stop": 243.7,
+     "target": 260.18
     },
     "sell": {
-     "price": 250.87,
-     "vol_pct": 1.5,
-     "stop": 258.51,
-     "target": 239.41
+     "price": 250.29,
+     "vol_pct": 1.3,
+     "stop": 256.88,
+     "target": 240.4
     }
    }
   },
   {
    "ticker": "GOOGL",
    "name": "גוגל (אלפאבית)",
-   "direction": "down",
-   "confidence": 54,
-   "score": -1.4,
+   "direction": "neutral",
+   "confidence": 49,
+   "score": -0.75,
    "alert": true,
    "signals": [
     {
@@ -554,16 +583,10 @@
      "agent": "מסחר"
     },
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (11 מול 3)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (12 מול 3)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/GOOGL",
      "agent": "רשתות"
-    },
-    {
-     "text": "במחיר הכי נמוך שלה בשנה האחרונה",
-     "weight": -0.5,
-     "source": "https://www.tiingo.com/GOOGL/overview",
-     "agent": "מסחר"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -578,35 +601,53 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (22 כתבות ביממה, בדרך כלל כ-6)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (25 כתבות ביממה, בדרך כלל כ-6)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQkR6bUJadTU4ZTdNWmY0RVNkNExrc29VVEp6ZE9ZaXVGQW9NUVBTa1MwMTdrWnliWnBJdXVsYnFpWVNqZUI1NzF4dW9vamRNbTFUOVRUYl9uMy1ZUUZFZERtQUFKWnVOLVRCejIzVEFYQkhfX0FkaFQ3aUpKcGhsWk8zMUE1Ung4UnhRcUJrc0Z6MFhUazVXSEMtbnA5UXo1ZHNGTlJFS1hRV1FtV1JrN0JtaDJWSmxVWWdMWXdKNFU?oc=5",
+     "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDBMSEZIYkNGRG5rQzBDTWd2RC1NdHZBeGU5NWx6X1pnUkRPUGRVRjZyNXVERXgxTnNxN04xaF9zcWJRalVOSUhCUXhaQ2h5Z0tQVjQwZGh0Yl9iRDF0My0waF9PVlpNcExxWGpPRVMzczQ4MENkN3g2RnpUdzdSODdwam9ETmExX0dLTWFfSElFaVY0eVhpUi1VVU1WOW1GaGx3?oc=5",
      "agent": "חדשות"
+    },
+    {
+     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
+     "weight": 0.0,
+     "source": "https://stocktwits.com/symbol/GOOGL",
+     "agent": "רשתות"
     }
    ],
    "price": {
-    "price": 262.57,
-    "date": "2026-12-15",
-    "chg": -1.51,
-    "chg5": -7.72,
-    "vol_ratio": 0.8,
-    "rsi": 39.2,
-    "sma50": 301.65,
-    "sma200": 334.12,
-    "chg1y": -14.6
+    "price": 266.0,
+    "date": "2026-12-16",
+    "chg": 1.31,
+    "chg5": -5.85,
+    "vol_ratio": 0.9,
+    "rsi": 45.3,
+    "sma50": 300.02,
+    "sma200": 333.93,
+    "chg1y": -13.0
    },
    "news": {
-    "news_24h": 22,
-    "news_per_day": 6.3,
-    "tone": 0.14
+    "news_24h": 25,
+    "news_per_day": 6.5,
+    "tone": 0.2
    },
    "headlines": [
+    {
+     "title": "'Buy' Google, Its TPU And Search Business May Beat Expectations - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDBMSEZIYkNGRG5rQzBDTWd2RC1NdHZBeGU5NWx6X1pnUkRPUGRVRjZyNXVERXgxTnNxN04xaF9zcWJRalVOSUhCUXhaQ2h5Z0tQVjQwZGh0Yl9iRDF0My0waF9PVlpNcExxWGpPRVMzczQ4MENkN3g2RnpUdzdSODdwam9ETmExX0dLTWFfSElFaVY0eVhpUi1VVU1WOW1GaGx3?oc=5",
+     "source": "Seeking Alpha",
+     "tone": 2.0
+    },
     {
      "title": "Alphabet (GOOGL) Agrees to Record $1B FTC Settlement Over Gemini AI Access for Children - GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQkR6bUJadTU4ZTdNWmY0RVNkNExrc29VVEp6ZE9ZaXVGQW9NUVBTa1MwMTdrWnliWnBJdXVsYnFpWVNqZUI1NzF4dW9vamRNbTFUOVRUYl9uMy1ZUUZFZERtQUFKWnVOLVRCejIzVEFYQkhfX0FkaFQ3aUpKcGhsWk8zMUE1Ung4UnhRcUJrc0Z6MFhUazVXSEMtbnA5UXo1ZHNGTlJFS1hRV1FtV1JrN0JtaDJWSmxVWWdMWXdKNFU?oc=5",
@@ -620,6 +661,12 @@
      "tone": 0
     },
     {
+     "title": "GOOGL Dec 2026 135.000 put (GOOGL261211P00135000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tWWpHaEUybmZpYU8xcVZKdzdYSGplLU5BYVpMbmxDb3dhblRxUHF2d0VmaDlFX2xwSklJZzhIZ09YQmxnTEdDQlhmQVV3eDl3WHJUd0wxamJVZ3Y2TVlGZk9VSGtCOUFoSUFrNFhOSQ?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "tone": 0
+    },
+    {
      "title": "Alphabet Unveils Gemini Titanium for Cybersecurity Teams: What It Means for GOOGL - GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjBrdDQ2MmF4Yk5XbFlrQlNUWTBqMUh6bU02OVR0d0ZjYmNQM2xwcnZzX0FNbEJPb0RZWlVlYlZGVFFDY1BPYUwwMzBNdEExdU9mV0pQVExQTVRCbkFNSTdsQnkySlVSYWdZbGJLY1lPRVZTMUZUQUhTb0tFdVdOWFFoZFhxMWlBNUt3Q0doeGxjMUMxVGVzUTVjcXZfbDE5UG5Ma3doOWpvNkItdklwVXg5YllaYVpZZDY4?oc=5",
      "source": "GuruFocus",
@@ -630,18 +677,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMUVVT2JBOE1CSmxtTHR0eGRRbTBDd2I1a1R3Q1ZxZHNsWnE3RDdoMGRyNnhiSER2ZXpJbHB4SEVTVFpSRUJwWjNKQU1ZdkJDejJKR21EbTVONm5mQ1p0ZGhBQ3UySFpVLS1RdG5lWml3eWp6eDNNVWhyamNtcXc?oc=5",
      "source": "Seeking Alpha",
      "tone": 0
-    },
-    {
-     "title": "Google (GOOGL) Launches Gemini Titanium AI Cybersecurity Model - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3ZzcUtYaUo3aGRnRU1OZXBrRWMwejA2cklNXzlHTlNzTXZ5eHRrcHFkZVh3SjFWRjhwMVoyOGtIUTlBZjlHcFU3czQyT2RNRnNrbnZLRksyaG5ocjlsNWx4UFAwZEp1U09jNzVrRDRpVmlndFNfX2gwRkpRVkhjckhkSE5FSEhtek52RDdidEpzRXNWNVlFVGlVYzBpWGt1?oc=5",
-     "source": "GuruFocus",
-     "tone": 0
-    },
-    {
-     "title": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNVotYlJ4TGpSYmE2UzdkUW1oMVVHb2Z1NmFaczJieGR3Y0tJVThQbkZyMExsVmRRcHVwWmEyR3dTV28tQTJKVEQxMGFzMm9UZW0xWExGdTZ0ZmgyV2htZlowZnNMZXRBM1kycG04WlFJWE1KZkEwbHl6RXNoYVA0UE1UY0lyZWNiLXVEbjAzUmM3RkdIWktlQ3BxZ0JoQ3FTbmpUODFaaEFZVU0?oc=5",
-     "source": "24/7 Wall St.",
-     "tone": 1.3
     }
    ],
    "errors": {},
@@ -654,21 +689,21 @@
     "profit_growth": 32.0,
     "eps": 10.81,
     "debt_to_equity": 0.11,
-    "pe": 24.3,
+    "pe": 24.6,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 262.57,
+     "price": 266.0,
      "vol_pct": 1.9,
-     "stop": 252.54,
-     "target": 277.61
+     "stop": 256.16,
+     "target": 280.76
     },
     "sell": {
-     "price": 262.57,
+     "price": 266.0,
      "vol_pct": 1.9,
-     "stop": 272.6,
-     "target": 247.53
+     "stop": 275.84,
+     "target": 251.24
     }
    }
   },
@@ -676,9 +711,9 @@
    "ticker": "META",
    "name": "מטא (פייסבוק)",
    "direction": "up",
-   "confidence": 51,
-   "score": 1.1,
-   "alert": true,
+   "confidence": 53,
+   "score": 1.25,
+   "alert": false,
    "signals": [
     {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
@@ -687,7 +722,7 @@
      "agent": "מסחר"
     },
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (7 מול 1)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (7 מול 2)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/META",
      "agent": "רשתות"
@@ -705,33 +740,33 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/META",
-     "agent": "רשתות"
     }
    ],
    "price": {
-    "price": 657.72,
-    "date": "2026-12-15",
-    "chg": -0.22,
-    "chg5": -0.36,
-    "vol_ratio": 0.78,
+    "price": 677.91,
+    "date": "2026-12-16",
+    "chg": 3.07,
+    "chg5": 4.19,
+    "vol_ratio": 0.86,
     "rsi": 67.7,
-    "sma50": 650.94,
-    "sma200": 626.49,
-    "chg1y": 1.9
+    "sma50": 649.73,
+    "sma200": 626.62,
+    "chg1y": 3.5
    },
    "news": {
-    "news_24h": 14,
-    "news_per_day": 12.8,
-    "tone": 0.14
+    "news_24h": 15,
+    "news_per_day": 12.7,
+    "tone": 0.13
    },
    "headlines": [
     {
@@ -739,6 +774,12 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWNjbWl1UnozdGVTZGktM0pzOFJ3U2NTQ0RlS0dwTEYxU3lKMGtqZTFFeXJCTnBDV1J2TFJCc3hqdFBfN01ocC1pTS03NHJ5MW9vTUkxX1NZMXJHaFpxS3hKZHVRczlmN0lhSXlFQnNPOEU2QkptMGs4MjkyS0lBUFlsUWRpMmdQLTJFQ0VHSHp5SE1WNG4yaVVRRU9TY19BODFIU3VmZUVKeVhzRHBrNGNHWVY3bHUxSkhoYkNMSQ?oc=5",
      "source": "TradingView",
      "tone": 0.5
+    },
+    {
+     "title": "Meta Platforms Stock (META) Climbs Amid New Teen Safety Rules Rollout - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2lXbVlsU3ZfTlBjeFhEOE92QXJGZFc1WTNTVlZrRW45RTFsY2VZUm5oNVQ3akdrbDlLZjN4LUxMT0dOWlBJTUdGZGYzUmZyZUJ3SGRXZm81bnlYcGFVQks1MkVVMjFIQlhvR2d4NzA3cnJuQmdUanN6eGs1ZjVUYzZvVEpKOGJjNnJxb0NZeDEwNFNzaUl3R2I5RF9ydw?oc=5",
+     "source": "TipRanks",
+     "tone": 0
     },
     {
      "title": "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta - shattered.io",
@@ -763,12 +804,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGdRSjRBbXdGaFlrZW9oU2dqRDJDR2JqbEVERDRzM3pqQWFsTjJqT0RGOXlvTW9weTFrNWcxZFNzekJ2cXRBNGhLeUN4aWU4VVNrR2EzdkliU3FQcUo1VmZablY4UmFqanBlUnB4NGk0T2lBRExQbXo1VjVvNW9YdDR2SWs3Nk0xclM0cWRFT3J6Vk9RS0VhNnRqWnVhOG9TeklFSnc0OXAyZVU?oc=5",
      "source": "Yahoo Finance",
      "tone": 0
-    },
-    {
-     "title": "Is AI A Bubble? Meta's Cash Has A Clue - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXpnLXBlalFCaGVuUi14TFRCX2FsRTFjMDllQmhkLWpBRVJwZDhqV0pDdXIwbUViVE1HZWZYT0MyLVdJZWJxUWd1Q1JQbVdZRHI5eF9lYmVVTUc3VTRtR2ppR2VLU1k2Q1EtcVNpR2VKZ3NzRXhrM2txclZEbktlUGJZMklUVGNJbzM1VmN4Nlo0RWc?oc=5",
-     "source": "Yahoo Finance",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -781,21 +816,21 @@
     "profit_growth": -3.1,
     "eps": 23.49,
     "debt_to_equity": 0.27,
-    "pe": 28.0,
+    "pe": 28.9,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 657.72,
-     "vol_pct": 2.2,
-     "stop": 629.24,
-     "target": 700.44
+     "price": 677.91,
+     "vol_pct": 2.1,
+     "stop": 648.88,
+     "target": 721.46
     },
     "sell": {
-     "price": 657.72,
-     "vol_pct": 2.2,
-     "stop": 686.2,
-     "target": 615.0
+     "price": 677.91,
+     "vol_pct": 2.1,
+     "stop": 706.94,
+     "target": 634.36
     }
    }
   },
@@ -803,15 +838,15 @@
    "ticker": "TSLA",
    "name": "טסלה",
    "direction": "neutral",
-   "confidence": 47,
-   "score": -0.0,
+   "confidence": 49,
+   "score": 0.25,
    "alert": true,
    "signals": [
     {
-     "text": "נפתחה בקפיצה של +3.6% לעומת היום הקודם",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/TSLA/overview",
-     "agent": "מסחר"
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (6 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/TSLA",
+     "agent": "רשתות"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -823,6 +858,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -839,19 +880,19 @@
     }
    ],
    "price": {
-    "price": 366.18,
-    "date": "2026-12-15",
-    "chg": 1.0,
-    "chg5": 0.41,
-    "vol_ratio": 0.87,
-    "rsi": 43.6,
-    "sma50": 381.62,
-    "sma200": 379.43,
-    "chg1y": -23.0
+    "price": 363.56,
+    "date": "2026-12-16",
+    "chg": -0.72,
+    "chg5": 4.17,
+    "vol_ratio": 0.74,
+    "rsi": 44.2,
+    "sma50": 381.28,
+    "sma200": 379.28,
+    "chg1y": -25.8
    },
    "news": {
     "news_24h": 16,
-    "news_per_day": 11.3,
+    "news_per_day": 11.0,
     "tone": 0.3
    },
    "headlines": [
@@ -875,7 +916,7 @@
     },
     {
      "title": "Tesla (TSLA) Stock Heads for First Annual Decline in Four Years - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelNxa1dWNXBzOFVsOGt4Z3BzNklnVW1RcDh4cTVUU3lyVllGckg2djRUWHdIdXZwVjBMSzZKWlM5MDd2TTBWYXBhSWw4NmxDaDZoMFRvaDdBak1vNnIyOUV5SUwyQ05GSkJ5cVNnclVSMlBYUzJLSF8zTnFWdURGMEVlT2xSdnI2bUNwSXRFcUVIOXVkajlXQWJiRjNiQW5lX0E?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPd0JwQkpWdFdqc3BmV2M0Yk44dldDUXNJajA0U3RQRHprRGtjNGZEM0tQMzJ4bTdRQUU3VkVyTlBMLV81RlZVczR2RGtlYkdvZWVnR3ZJX2hXald3Z1JLUTJJdkxXWUZiTThETUNLSE9URTE0VUdjYjFZX1JfT2JvbUcxM2hhT3FjQ1RTTTVEcTdxcEZSejMzUFhsc3BjaUR0aERzUXBnMjJ2eVVzTHNsaDFqMWp3QmhYazZnMVNnaXJlVWxOVUJzTEc5bndhSzVfQV9hQk83eDNiWDRmUzFKZ2VvSTZZbnd3SjJhX0hvSEpCVF8yVnY1eU51YjJyaC1ScHRCdEkxQ3UtOHJtbzRqNzJza3BIcG9idTZSa0FHa0lKOFg1TE1lXzBHSWNfLXdFd3J1VS05S1JZY0FHQnpaOWR3VUQ3a0lGTHJzYm5PeEkwUDNBUV9B?oc=5",
      "source": "GuruFocus",
      "tone": 0
     },
@@ -902,37 +943,49 @@
     "profit_growth": -46.5,
     "eps": 1.08,
     "debt_to_equity": 0.08,
-    "pe": 339.1,
+    "pe": 336.6,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 366.18,
+     "price": 363.56,
      "vol_pct": 2.6,
-     "stop": 346.85,
-     "target": 395.17
+     "stop": 344.61,
+     "target": 391.98
     },
     "sell": {
-     "price": 366.18,
+     "price": 363.56,
      "vol_pct": 2.6,
-     "stop": 385.51,
-     "target": 337.19
+     "stop": 382.51,
+     "target": 335.14
     }
    }
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "direction": "neutral",
-   "confidence": 47,
-   "score": 0.1,
+   "direction": "up",
+   "confidence": 53,
+   "score": 1.25,
    "alert": true,
    "signals": [
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (18 מול 1)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (16 מול 1)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/AMD",
      "agent": "רשתות"
+    },
+    {
+     "text": "זזה +9.3% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/AMD/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "נפתחה בקפיצה של +7.0% לעומת היום הקודם",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/AMD/overview",
+     "agent": "מסחר"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -944,6 +997,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -966,20 +1025,20 @@
     }
    ],
    "price": {
-    "price": 415.79,
-    "date": "2026-12-15",
-    "chg": 1.78,
-    "chg5": -0.76,
-    "vol_ratio": 0.68,
-    "rsi": 50.5,
-    "sma50": 502.86,
-    "sma200": 447.94,
-    "chg1y": 100.3
+    "price": 454.45,
+    "date": "2026-12-16",
+    "chg": 9.3,
+    "chg5": 3.79,
+    "vol_ratio": 0.86,
+    "rsi": 58.4,
+    "sma50": 498.96,
+    "sma200": 449.25,
+    "chg1y": 117.3
    },
    "news": {
     "news_24h": 28,
-    "news_per_day": 10.7,
-    "tone": 0.01
+    "news_per_day": 10.8,
+    "tone": 0.1
    },
    "headlines": [
     {
@@ -1029,21 +1088,21 @@
     "profit_growth": 164.2,
     "eps": 2.65,
     "debt_to_equity": 0.04,
-    "pe": 156.9,
+    "pe": 171.5,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 415.79,
-     "vol_pct": 4.2,
-     "stop": 381.14,
-     "target": 467.77
+     "price": 454.45,
+     "vol_pct": 4.7,
+     "stop": 411.68,
+     "target": 518.61
     },
     "sell": {
-     "price": 415.79,
-     "vol_pct": 4.2,
-     "stop": 450.44,
-     "target": 363.81
+     "price": 454.45,
+     "vol_pct": 4.7,
+     "stop": 497.22,
+     "target": 390.29
     }
    }
   },
@@ -1051,8 +1110,8 @@
    "ticker": "NFLX",
    "name": "נטפליקס",
    "direction": "down",
-   "confidence": 63,
-   "score": -2.1,
+   "confidence": 62,
+   "score": -1.95,
    "alert": false,
    "signals": [
     {
@@ -1062,7 +1121,7 @@
      "agent": "מסחר"
     },
     {
-     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (13 מול 7)",
+     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (13 מול 8)",
      "weight": -0.6,
      "source": "https://stocktwits.com/symbol/NFLX",
      "agent": "רשתות"
@@ -1080,6 +1139,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -1087,15 +1152,15 @@
     }
    ],
    "price": {
-    "price": 58.57,
-    "date": "2026-12-15",
-    "chg": -1.41,
-    "chg5": -1.5,
-    "vol_ratio": 1.05,
-    "rsi": 48.9,
-    "sma50": 63.47,
-    "sma200": 78.2,
-    "chg1y": -37.5
+    "price": 59.6,
+    "date": "2026-12-16",
+    "chg": 1.76,
+    "chg5": -0.57,
+    "vol_ratio": 1.3,
+    "rsi": 50.7,
+    "sma50": 63.28,
+    "sma200": 78.01,
+    "chg1y": -37.0
    },
    "news": {
     "news_24h": 4,
@@ -1138,21 +1203,21 @@
     "profit_growth": 26.1,
     "eps": 2.53,
     "debt_to_equity": 0.51,
-    "pe": 23.2,
+    "pe": 23.6,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 58.57,
-     "vol_pct": 1.6,
-     "stop": 56.69,
-     "target": 61.4
+     "price": 59.6,
+     "vol_pct": 1.7,
+     "stop": 57.61,
+     "target": 62.58
     },
     "sell": {
-     "price": 58.57,
-     "vol_pct": 1.6,
-     "stop": 60.45,
-     "target": 55.74
+     "price": 59.6,
+     "vol_pct": 1.7,
+     "stop": 61.59,
+     "target": 56.62
     }
    }
   },
@@ -1160,8 +1225,8 @@
    "ticker": "JPM",
    "name": "ג'יי.פי מורגן",
    "direction": "neutral",
-   "confidence": 48,
-   "score": 0.2,
+   "confidence": 49,
+   "score": 0.35,
    "alert": false,
    "signals": [
     {
@@ -1183,6 +1248,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -1196,22 +1267,28 @@
     }
    ],
    "price": {
-    "price": 290.41,
-    "date": "2026-12-15",
-    "chg": -1.25,
-    "chg5": -6.78,
-    "vol_ratio": 1.83,
-    "rsi": 21.6,
-    "sma50": 328.38,
-    "sma200": 323.74,
-    "chg1y": -7.5
+    "price": 292.01,
+    "date": "2026-12-16",
+    "chg": 0.55,
+    "chg5": -6.61,
+    "vol_ratio": 1.33,
+    "rsi": 24.4,
+    "sma50": 327.59,
+    "sma200": 323.72,
+    "chg1y": -5.7
    },
    "news": {
-    "news_24h": 13,
-    "news_per_day": 8.5,
+    "news_24h": 14,
+    "news_per_day": 8.7,
     "tone": 0.0
    },
    "headlines": [
+    {
+     "title": "Bank of America vs. JPMorgan Stock: Which Banking Giant Has Weathered the Selloff Better? - Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTRKejI4NG5VMmlmVW1WRnBrTVh6U2Nud0ZUbGlQTVc2QkIwSmhDcHNjTlB2LUllU18wNDVrZEpRMk9hVXdOV01NMkdVVVZua09SSDNRUGdhMl9UcjRiMXFiZmNBYVF1T2FiRU12b0hkT2hqWlJyVEt4SnlqdV9wVko0Tl8ybWljZXVQNFJ3S3RpdU9rQ21FS3drenA2MWp6eFN4RmJVeDdJLVRRSlhpZkd5Z1R2Zw?oc=5",
+     "source": "Coinpaper",
+     "tone": 0
+    },
     {
      "title": "JP Morgan Chase & (JPM): Trigger PLUS notes tied to Broadcom stock, 2-year term - Quantisnow",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjUwX0lQTmpYdGI2RGRWMHZZQ1NkeDBlTVVvWGFlUHpFWmhTNV95OTd1OW9PMWt6MnI3bEM3TllwU1MteEtGcVRLcWlJQWpUQ0VJOGFELUlNTnd3OGlBU3RHbDlCRlB1NVVhbHlaVVR1T1M1Y0F0eExiMktSTWQ1Umx6bzFLY0QzUTBN?oc=5",
@@ -1241,12 +1318,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU1ZPV1VGVUlRM0luektPa3NpaXhCaTFTUUM4d3I1LXg0V1JaOVVrYk9pSXlCRDllZ3BfODh3MzM4cmFVdGhfaVg0S2FNcGpLVkItdW1pOW9XbmMzSzgxWkhrN3ZuZ0pTWk5ZOVcwS194QkIzWGpLTTFzMG44R2w3clAweU13UQ?oc=5",
      "source": "Quantisnow",
      "tone": 0
-    },
-    {
-     "title": "JP Morgan Chase & (JPM): 15-month S&P 500 buffered note with 125% upside cap - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzh1U0paZzZuYk9Ta3l3dmtQRXRueFg1dWxiYjMzelM5dGZYUVFqZ3c2OFpWcnZMcDVkdzh3MDItSXFhNFRoWlB2Yl9HLUgzTThGZUtQamdfUVljODRVc0ZkWk5OUDZ2NTRKMVh1aVpWc01DRk5Dd0hmRDgzUFNKLVphMjhsRklBempV?oc=5",
-     "source": "Quantisnow",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -1258,21 +1329,21 @@
     "margin": 31.3,
     "profit_growth": -2.4,
     "eps": 20.02,
-    "pe": 14.5,
+    "pe": 14.6,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 290.41,
+     "price": 292.01,
      "vol_pct": 1.1,
-     "stop": 284.17,
-     "target": 299.78
+     "stop": 285.55,
+     "target": 301.7
     },
     "sell": {
-     "price": 290.41,
+     "price": 292.01,
      "vol_pct": 1.1,
-     "stop": 296.65,
-     "target": 281.04
+     "stop": 298.47,
+     "target": 282.32
     }
    }
   },
@@ -1280,8 +1351,8 @@
    "ticker": "XOM",
    "name": "אקסון מוביל",
    "direction": "neutral",
-   "confidence": 55,
-   "score": -0.5,
+   "confidence": 53,
+   "score": -0.35,
    "alert": false,
    "signals": [
     {
@@ -1297,6 +1368,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -1304,28 +1381,22 @@
     }
    ],
    "price": {
-    "price": 146.63,
-    "date": "2026-12-15",
-    "chg": -3.04,
-    "chg5": -9.9,
-    "vol_ratio": 1.15,
-    "rsi": 27.5,
-    "sma50": 167.48,
-    "sma200": 155.83,
-    "chg1y": 27.8
+    "price": 146.9,
+    "date": "2026-12-16",
+    "chg": 0.18,
+    "chg5": -10.05,
+    "vol_ratio": 1.45,
+    "rsi": 28.4,
+    "sma50": 167.15,
+    "sma200": 155.82,
+    "chg1y": 31.5
    },
    "news": {
-    "news_24h": 8,
-    "news_per_day": 6.8,
+    "news_24h": 7,
+    "news_per_day": 7.8,
     "tone": -0.36
    },
    "headlines": [
-    {
-     "title": "XOM Dec 2026 215.000 put (XOM261218P00215000) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TeXJtSG0wN3NLWjNVZkgzUk4xc2VGQ1VNbk1EbDNVMFZ4eE9IV29MTXZqYTI4d09lYlEzWUVkaXpmWC1mZHk1dzRHRnMwVnVXbXR3NWh3ZllOSDMzSDhsOHNjb2dDS3NXRzdVRA?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "tone": 0
-    },
     {
      "title": "XOM Dec 2027 270.000 call (XOM271217C00270000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95MGd0Qzk5YUI3ZDZSQmtHQU5EanlMU3pRRXBiVzFGR0RBVXFoTDhLN3dIcmp5MF9tTFZsSWF6ZFRBVm1hWTIwU0daNHdxektTdWVGNkNBOXIxV1U4SGN4TWhwRmI?oc=5",
@@ -1345,8 +1416,14 @@
      "tone": 0
     },
     {
-     "title": "XOM Jul 2027 170.000 put (XOM270716P00170000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZzRRWjk3emJzbDFuVERSbDBWUUZXTkxaaVppR3ZleHlBa2ZJckVQNnlpRHJJX1l6cHEyUWF3eXc4TjV3UFdSRzZuMDZER0lHRXItQWlkdzlLUFJLMnRNSVFQcVdqZXl3UmkzaA?oc=5",
+     "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQT0NSTGM0VG93dEdPQ0NKakJNbEVjZkFJTjRzOGRhOUJ4SF8xN3ducFhSMi01YXRTaXg0N054c3NYbmcxVHo1YkxaVl9Td1FLNm9oT1RabW9EMHpXSjdIWVAwV3NYSEdyVTdleHROeHhvdnZwODlSaGxJLWY4SWQzY013SkdzMnprdXp1S3U1MHY3ODRWQXdkR0xWbzFyVFdoMVppMHJaQjN2OHhWLV80RE5wS1JXanBIOFg0cmhYdk9rNXhHalFGbFF1VUdUUTUzRGRlSm1JTE1DWmExZW0ydjVsNkMzZVZjZ0RUeXBYeG5IemUxRW53bkpqS3ZwWXNOYWFSMUtXUWE4QTVrSmlJdU5zd1ZHZnhIMldYYzhycmRtSWhjM0Q2RVhybjQza2s?oc=5",
+     "source": "TradingView",
+     "tone": -1.7999999999999998
+    },
+    {
+     "title": "XOM Jul 2027 170.000 put (XOM270716P00170000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QeldqTnhzODU1bUtET2tURzA4dktucE5ETVZRX0ZZRUtKQmptSXRJdE9xSHAtTGVNNU9PcEFVbWhwX1RrRW5kWm1rUUg3YWZYVWNTbFR4YzZRUDR5MVFEOHlfb3I?oc=5",
      "source": "Yahoo! Finance Canada",
      "tone": 0
     },
@@ -1371,16 +1448,16 @@
    },
    "risk": {
     "buy": {
-     "price": 146.63,
+     "price": 146.9,
      "vol_pct": 1.2,
-     "stop": 143.24,
-     "target": 151.72
+     "stop": 143.48,
+     "target": 152.03
     },
     "sell": {
-     "price": 146.63,
+     "price": 146.9,
      "vol_pct": 1.2,
-     "stop": 150.02,
-     "target": 141.54
+     "stop": 150.32,
+     "target": 141.77
     }
    }
   },
@@ -1388,8 +1465,8 @@
    "ticker": "KO",
    "name": "קוקה קולה",
    "direction": "neutral",
-   "confidence": 56,
-   "score": -0.7,
+   "confidence": 55,
+   "score": -0.55,
    "alert": true,
    "signals": [
     {
@@ -1411,6 +1488,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -1418,19 +1501,19 @@
     }
    ],
    "price": {
-    "price": 93.33,
-    "date": "2026-12-15",
-    "chg": -0.11,
-    "chg5": -3.83,
-    "vol_ratio": 0.77,
-    "rsi": 31.1,
-    "sma50": 93.97,
-    "sma200": 84.2,
-    "chg1y": 34.8
+    "price": 93.14,
+    "date": "2026-12-16",
+    "chg": -0.2,
+    "chg5": -3.06,
+    "vol_ratio": 0.9,
+    "rsi": 30.6,
+    "sma50": 94.12,
+    "sma200": 84.27,
+    "chg1y": 35.7
    },
    "news": {
     "news_24h": 1,
-    "news_per_day": 3.8,
+    "news_per_day": 3.7,
     "tone": 0.0
    },
    "headlines": [
@@ -1450,34 +1533,40 @@
     "margin": 27.3,
     "profit_growth": 23.3,
     "eps": 3.04,
-    "pe": 30.7,
+    "pe": 30.6,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 93.33,
-     "vol_pct": 0.7,
-     "stop": 91.95,
-     "target": 95.4
+     "price": 93.14,
+     "vol_pct": 0.8,
+     "stop": 91.74,
+     "target": 95.24
     },
     "sell": {
-     "price": 93.33,
-     "vol_pct": 0.7,
-     "stop": 94.71,
-     "target": 91.26
+     "price": 93.14,
+     "vol_pct": 0.8,
+     "stop": 94.54,
+     "target": 91.04
     }
    }
   },
   {
    "ticker": "PLTR",
    "name": "פלנטיר",
-   "direction": "neutral",
-   "confidence": 47,
-   "score": 0.1,
+   "direction": "up",
+   "confidence": 53,
+   "score": 1.25,
    "alert": true,
    "signals": [
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (16 מול 1)",
+     "text": "כבר כמה חודשים במגמת עלייה יציבה",
+     "weight": 1.0,
+     "source": "https://www.tiingo.com/PLTR/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (13 מול 2)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/PLTR",
      "agent": "רשתות"
@@ -1495,13 +1584,19 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (20 כתבות ביממה, בדרך כלל כ-6)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (17 כתבות ביממה, בדרך כלל כ-6)",
      "weight": 0.0,
      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRU5mXzEwSmxPLWpYb2FlWVd2bmhCcGtQVnhVX0ZPNGhjOW5xd3NacTZPYnlFWC16WUZwOHdiR3ExTDkzZlplekxoYm1ZYXpTS1AwRTN6MFRMcnNGZHdVMWJLSDVPcG5BWXl6WVNhR0MtUmJJOVNad1JrSFgxRUZLMkhfWkpnQ3lhODZZ?oc=5",
      "agent": "חדשות"
@@ -1514,19 +1609,19 @@
     }
    ],
    "price": {
-    "price": 177.96,
-    "date": "2026-12-15",
-    "chg": 1.18,
-    "chg5": -3.5,
-    "vol_ratio": 0.63,
-    "rsi": 63.5,
-    "sma50": 180.62,
-    "sma200": 157.21,
-    "chg1y": -2.9
+    "price": 182.96,
+    "date": "2026-12-16",
+    "chg": 2.81,
+    "chg5": -2.89,
+    "vol_ratio": 0.86,
+    "rsi": 65.0,
+    "sma50": 180.43,
+    "sma200": 157.39,
+    "chg1y": -2.6
    },
    "news": {
-    "news_24h": 20,
-    "news_per_day": 5.8,
+    "news_24h": 17,
+    "news_per_day": 6.2,
     "tone": -0.02
    },
    "headlines": [
@@ -1576,21 +1671,21 @@
     "margin": 36.3,
     "profit_growth": 251.6,
     "eps": 0.63,
-    "pe": 282.5,
+    "pe": 290.4,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 177.96,
-     "vol_pct": 2.5,
-     "stop": 168.96,
-     "target": 191.46
+     "price": 182.96,
+     "vol_pct": 2.6,
+     "stop": 173.36,
+     "target": 197.35
     },
     "sell": {
-     "price": 177.96,
-     "vol_pct": 2.5,
-     "stop": 186.96,
-     "target": 164.46
+     "price": 182.96,
+     "vol_pct": 2.6,
+     "stop": 192.56,
+     "target": 168.57
     }
    }
   },
@@ -1598,8 +1693,8 @@
    "ticker": "INTC",
    "name": "אינטל",
    "direction": "neutral",
-   "confidence": 50,
-   "score": -0.9,
+   "confidence": 49,
+   "score": 0.25,
    "alert": true,
    "signals": [
     {
@@ -1609,10 +1704,22 @@
      "agent": "מסחר"
     },
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (14 מול 1)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (10 מול 1)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/INTC",
      "agent": "רשתות"
+    },
+    {
+     "text": "זזה +4.5% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/INTC/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "נפתחה בקפיצה של +5.3% לעומת היום הקודם",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/INTC/overview",
+     "agent": "מסחר"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -1627,33 +1734,33 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/INTC",
-     "agent": "רשתות"
     }
    ],
    "price": {
-    "price": 51.32,
-    "date": "2026-12-15",
-    "chg": -1.04,
-    "chg5": -7.28,
-    "vol_ratio": 0.84,
-    "rsi": 44.5,
-    "sma50": 71.64,
-    "sma200": 88.39,
-    "chg1y": 36.8
+    "price": 53.65,
+    "date": "2026-12-16",
+    "chg": 4.54,
+    "chg5": -6.78,
+    "vol_ratio": 0.95,
+    "rsi": 48.8,
+    "sma50": 70.46,
+    "sma200": 88.44,
+    "chg1y": 43.8
    },
    "news": {
-    "news_24h": 7,
-    "news_per_day": 7.3,
-    "tone": 0.03
+    "news_24h": 6,
+    "news_per_day": 7.7,
+    "tone": 0.15
    },
    "headlines": [
     {
@@ -1675,6 +1782,12 @@
      "tone": 1
     },
     {
+     "title": "INTC Price Target Cut to $60 by Cantor Fitzgerald - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFA5dWJkRi1iem9lcC1Gekk5MHdLSlNQdkExeWZ5Yzh3YkJEelZSa1BHbTR5ck1xcmh0MUl0WnF5T3NwMkp1ZmlCSjlhSkdEU0RwRGdFWWMzS2d3U09wNmJXLXJaUEZrM2ltOURyeWdpR0l6bVJ3cjR1UkhIenc3NUtqN0xnRldLbTVwdmc4cXo?oc=5",
+     "source": "GuruFocus",
+     "tone": -0.8
+    },
+    {
      "title": "Intel (NASDAQ:INTC) Stock Price Target Lowered at Cantor Fitzgerald - MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOTlJZnZuV1hfM3ZNWnlhMUZ1YWFyRlhjeVphWUFYbWFPLUFpYVIwdjRrOG12MThVRDJoVFRvTGlYVXcxTHE4czRZUk1OaGxWOW5tODdqTElCdXZUOU9zRDRVUWpYM2VLSWI5YlN1MVJXZzQ4MEo4Q0RmUUtHSlBQc0kwemJyUDJ5VFQzV1F2ZWFHVUVNbmZMczdhS2FBdHlwUGZ6SzNHVjhiTENjTVJkYlFtX0Y5X0dEQmtkLXdHR1M1Vk5ZOVE?oc=5",
      "source": "MarketBeat",
@@ -1684,12 +1797,6 @@
      "title": "Intel (INTC) Stock Price Prediction: $52.66 tests support as analyst targets stay wide and CPU demand outpaces supply - Blockchain News",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGtGc1M1SE5PUFZneHFlbmZCMDRaTERtaUtaeWZTWkhVcE9XNlhSZDJLRmVJQkZoT1JnbnJ6WVZxcjR5dUd0YTVJbkFZNkh0ejQ2S0RkV0Y1bFBzMkhieW1NTlhGakdfbTllMnl2bGdmcHhZUXRqTWlldGZFSzUxZ29ubEU3ek1aRnBZdDFQaW05bHdtTXdvVElpNTVGUQ?oc=5",
      "source": "Blockchain News",
-     "tone": 0
-    },
-    {
-     "title": "What Intel Doubters Overlooked - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczZtbGR6MlBUOVUydDFiY25MQk1FWHAwQzY0ZEFGYjVhTmxCc1ZiVWotckNfNTl6UXQ1aFRNd1gyUi1UMTMzUDM3MUg0d0k2a0lHelZaRmVpZGthSmxxZVE0djNaRVNfM1ZYdkQ5WjlKcWZTSmVSel94bzJZc1Nxc0x4dWdwS1R2X0dsSlBweG5ENjFx?oc=5",
-     "source": "Yahoo Finance",
      "tone": 0
     }
    ],
@@ -1706,16 +1813,16 @@
    },
    "risk": {
     "buy": {
-     "price": 51.32,
-     "vol_pct": 3.9,
-     "stop": 47.29,
-     "target": 57.37
+     "price": 53.65,
+     "vol_pct": 4.2,
+     "stop": 49.13,
+     "target": 60.43
     },
     "sell": {
-     "price": 51.32,
-     "vol_pct": 3.9,
-     "stop": 55.35,
-     "target": 45.27
+     "price": 53.65,
+     "vol_pct": 4.2,
+     "stop": 58.17,
+     "target": 46.87
     }
    }
   },
@@ -1723,8 +1830,8 @@
    "ticker": "TEVA",
    "name": "טבע",
    "direction": "neutral",
-   "confidence": 55,
-   "score": -0.5,
+   "confidence": 53,
+   "score": -0.35,
    "alert": true,
    "signals": [
     {
@@ -1737,6 +1844,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -1753,15 +1866,15 @@
     }
    ],
    "price": {
-    "price": 38.94,
-    "date": "2026-12-15",
-    "chg": 0.93,
-    "chg5": -0.97,
-    "vol_ratio": 1.07,
-    "rsi": 43.1,
+    "price": 39.08,
+    "date": "2026-12-16",
+    "chg": 0.36,
+    "chg5": 1.69,
+    "vol_ratio": 0.91,
+    "rsi": 45.3,
     "sma50": 40.59,
-    "sma200": 35.66,
-    "chg1y": 29.2
+    "sma200": 35.7,
+    "chg1y": 29.8
    },
    "news": {
     "news_24h": 8,
@@ -1794,9 +1907,9 @@
      "tone": 0
     },
     {
-     "title": "TEVA Dec 2026 39.500 call (TEVA261218C00039500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JaUdtd08wd3lKa21VckJfWmNNdDNRYzNGb25KWTFNRmJwSW90eFd3T0YxWWJoRzVGWEhyTnV6eVY0aEw3aVptaXA0cW1zRDBfcWRzbXlsbzZibGZGLWQ4eHZjQjdOeDV2ekJud3J3?oc=5",
-     "source": "Yahoo! Finance Canada",
+     "title": "TEVA Jun 2027 49.000 put (TEVA270617P00049000) interactive stock chart - Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yYzR4RlN0SDJjRVIyUVoybzZBdktsb0dVSURIcy1qMkhUOXJ6cGQ4MWxYYVdxMlJRM09IcTdfa1pRWDhWUFhjWXZ2V3RJMlhyc3p3aGRwbVY0UzJwVEJEUXpNRDhXbExQbHA3VDVB?oc=5",
+     "source": "Yahoo Finance Australia",
      "tone": 0
     },
     {
@@ -1814,21 +1927,21 @@
     "profit": 1410000000,
     "margin": 8.2,
     "eps": 1.21,
-    "pe": 32.2,
+    "pe": 32.3,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 38.94,
+     "price": 39.08,
      "vol_pct": 1.5,
-     "stop": 37.75,
-     "target": 40.73
+     "stop": 37.89,
+     "target": 40.86
     },
     "sell": {
-     "price": 38.94,
+     "price": 39.08,
      "vol_pct": 1.5,
-     "stop": 40.13,
-     "target": 37.15
+     "stop": 40.27,
+     "target": 37.3
     }
    }
   },
@@ -1836,8 +1949,8 @@
    "ticker": "ANT",
    "name": "אנתרופיק",
    "direction": "neutral",
-   "confidence": 51,
-   "score": -0.5,
+   "confidence": 49,
+   "score": -0.35,
    "alert": true,
    "signals": [
     {
@@ -1850,6 +1963,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -1867,8 +1986,8 @@
    ],
    "price": {},
    "news": {
-    "news_24h": 21,
-    "news_per_day": 12.5,
+    "news_24h": 22,
+    "news_per_day": 12.3,
     "tone": -0.01
    },
    "headlines": [
@@ -1885,10 +2004,10 @@
      "tone": 0
     },
     {
-     "title": "What Happens To Anthropic In 2027: TheTechTalk Podcast Episode 4 (NASDAQ:ANT) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWJXRFA5bGZkLUIzVlk4MmtmdW5Cb1BxdklZM29maUhFUjNoLVRZYnIzZmE3STExeVhHN1ZXZzM4ZmNGYzNrS1kzMXByNl8tY1BVLW8zemRCamNqRXdRZFFPaHNCWU8yUTJ3cGE4ZFZuYzlxUFVST1lUcmtOWjd1WXRDRTJpcFVkMFJjVTRaSmxUdG5GZEc0MEdOdWdKSk9mRGthWlVWYw?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
+     "title": "Anthropic Stock $129: Record Close After Share Unlock - FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzVwNnFDOGw1N0NYTGhKSjZ3TlZnME45MG5vR3RYR2VZUzV2UkE2SHhHUE4yWGNvZlNDaGdycnp5N3hYV2k0aGxjTVA3eDltTGZXU21qSEMzdHM4NGgzUUpCc2ZYUjA0Uy1kQ3lLWGJXVDBFVnMzLWU3NnZGZFNUd3p3SFp4bmxvWUlYSFQ1MTdGdlRSME1FaS1LcXBkYmJvV2FCM0xhb3dFTkVBQWc?oc=5",
+     "source": "FinanceFeeds",
+     "tone": 0.8
     },
     {
      "title": "Anthropic: The Ride Has Just Begun (NASDAQ:ANT) - Seeking Alpha",
@@ -1924,9 +2043,9 @@
   {
    "ticker": "ABSI",
    "name": "Absci",
-   "direction": "down",
-   "confidence": 63,
-   "score": -2.5,
+   "direction": "up",
+   "confidence": 52,
+   "score": 1.65,
    "alert": true,
    "signals": [
     {
@@ -1936,20 +2055,20 @@
      "source": ""
     },
     {
-     "text": "קנו ומכרו אותה פי 18.6 מהרגיל, משהו קורה",
-     "weight": -1.0,
+     "text": "קנו ומכרו אותה פי 2.7 מהרגיל, משהו קורה",
+     "weight": 1.0,
      "source": "https://www.tiingo.com/ABSI/overview",
      "agent": "מסחר"
     },
     {
-     "text": "זזה -33.3% ביום אחד, תזוזה חריגה",
-     "weight": -0.5,
+     "text": "זזה +14.8% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
      "source": "https://www.tiingo.com/ABSI/overview",
      "agent": "מסחר"
     },
     {
-     "text": "נפתחה בקפיצה של -39.2% לעומת היום הקודם",
-     "weight": -0.5,
+     "text": "נפתחה בקפיצה של +4.4% לעומת היום הקודם",
+     "weight": 0.5,
      "source": "https://www.tiingo.com/ABSI/overview",
      "agent": "מסחר"
     },
@@ -1966,13 +2085,19 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (18 כתבות ביממה, בדרך כלל כ-4)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (17 כתבות ביממה, בדרך כלל כ-4)",
      "weight": 0.0,
      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOWVaY2FXYXVfUDFJaUFzd0x6RzJPZVJocExkbDl5VEVMZzVxZHNtazUxTkZfR3RxVHk5M25NYmQxa2VNSDVFMmJsN2RURHBleGlORHNmU3lIODNYMXI0MmVxSGs5UGhwbXdqOXlRSnhhVEVYUDhlZHVPYVBZTHg3cFFGc2VjU0lrTTVBM29Jbjk2ejRfcDRQM3RvcUxnanBHVnRqeGt2X2JNYTg?oc=5",
      "agent": "חדשות"
@@ -1985,19 +2110,19 @@
     }
    ],
    "price": {
-    "price": 6.86,
-    "date": "2026-12-15",
-    "chg": -33.32,
-    "chg5": -32.53,
-    "vol_ratio": 18.6,
-    "rsi": 36.0,
-    "sma50": 9.59,
-    "sma200": 7.53,
-    "chg1y": 102.2
+    "price": 7.87,
+    "date": "2026-12-16",
+    "chg": 14.81,
+    "chg5": -25.96,
+    "vol_ratio": 2.73,
+    "rsi": 43.8,
+    "sma50": 9.55,
+    "sma200": 7.56,
+    "chg1y": 121.7
    },
    "news": {
-    "news_24h": 18,
-    "news_per_day": 3.5,
+    "news_24h": 17,
+    "news_per_day": 3.8,
     "tone": -0.05
    },
    "headlines": [
@@ -2026,16 +2151,16 @@
      "tone": 0
     },
     {
+     "title": "ABSI Jan 2027 12.000 put (ABSI270115P00012000) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuWE9FZDBLUHcyR0N4eTJTY1k3d3NoM0xNNXJZRjFWNEZkNXJ4VVVhYzN0OGRzMUJrRzBrOGpVakxEY2g1dmdCWnBkeFJJZXMwVUVMcGFteEZCTVZCY1k3Y1pkV3pGR2psa2w0LUdB?oc=5",
+     "source": "Yahoo Finance UK",
+     "tone": 0
+    },
+    {
      "title": "Avoiding Lag: Real-Time Signals in (ABSI) Movement - Stock Traders Daily",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDBGRktaRUQwcGZ4ZzZMYnV4R0hBOXFjb1RoRGl1b0FsQVRPUVVOVUtrc0RUVDdTZFp4NFdnYTlUYWdSVlN4UUtkbnkweHNOOUpNT2VkcWZ5cHg4eE1IYkY1a3BrTGJoendhUmthcENObXBHZTFMM0xJNUFrdUU5TGFfX3lzUHBpOHBKT0xqUUx3RGJMbUlOckNXcThfVVcxbGh2bk9BNWxPQ0RQWHY2aUFtY2x2QzRpUFpLVjg2WWdZTnJIX0lUNw?oc=5",
      "source": "Stock Traders Daily",
      "tone": 0
-    },
-    {
-     "title": "Absci's (ABSI) \"Buy\" Rating Reaffirmed at HC Wainwright - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0ktRGlFMFl3QWg4RjYyY3pxTF9jU29DVlZ6ZC0wRFlJMTNxQkdFUmhoWHBFRWh1R3VPcXdFY3lFaC1JLTNwQUZCVzNocG5mTGszN3I0SnJfaG5BZy12ZVdVYlJzZW9DelFBQ1hvVDZJaFZBZTJtZktPMXBIMXg0X3loNGFyZWhGclRyRWhwd0o3aEhpUENYc0gya2NwdDlidGxkMmxLUWJjRl9FRjZCMWVn?oc=5",
-     "source": "MarketBeat",
-     "tone": 0.5
     }
    ],
    "errors": {},
@@ -2050,16 +2175,16 @@
    },
    "risk": {
     "buy": {
-     "price": 6.86,
-     "vol_pct": 5.8,
-     "stop": 6.06,
-     "target": 8.05
+     "price": 7.87,
+     "vol_pct": 6.7,
+     "stop": 6.81,
+     "target": 9.46
     },
     "sell": {
-     "price": 6.86,
-     "vol_pct": 5.8,
-     "stop": 7.65,
-     "target": 5.66
+     "price": 7.87,
+     "vol_pct": 6.7,
+     "stop": 8.93,
+     "target": 6.28
     }
    },
    "scan": {
@@ -2072,9 +2197,9 @@
   {
    "ticker": "SLS",
    "name": "SELLAS Life Sciences Group",
-   "direction": "down",
-   "confidence": 51,
-   "score": -1.0,
+   "direction": "neutral",
+   "confidence": 53,
+   "score": -0.85,
    "alert": true,
    "signals": [
     {
@@ -2084,7 +2209,7 @@
      "source": ""
     },
     {
-     "text": "זזה -19.6% ביום אחד, תזוזה חריגה",
+     "text": "זזה -5.8% ביום אחד, תזוזה חריגה",
      "weight": -0.5,
      "source": "https://www.tiingo.com/SLS/overview",
      "agent": "מסחר"
@@ -2102,6 +2227,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2115,20 +2246,20 @@
     }
    ],
    "price": {
-    "price": 11.38,
-    "date": "2026-12-15",
-    "chg": -19.6,
-    "chg5": -31.86,
-    "vol_ratio": 1.17,
-    "rsi": 43.5,
-    "sma50": 12.37,
-    "sma200": 9.95,
-    "chg1y": 457.8
+    "price": 10.72,
+    "date": "2026-12-16",
+    "chg": -5.8,
+    "chg5": -39.16,
+    "vol_ratio": 0.61,
+    "rsi": 42.9,
+    "sma50": 12.36,
+    "sma200": 9.98,
+    "chg1y": 387.3
    },
    "news": {
-    "news_24h": 13,
-    "news_per_day": 6.7,
-    "tone": -0.1
+    "news_24h": 14,
+    "news_per_day": 6.5,
+    "tone": -0.14
    },
    "headlines": [
     {
@@ -2138,33 +2269,33 @@
      "tone": -0.5
     },
     {
+     "title": "SLS Dec 2026 32.000 call (SLS261224C00032000) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eVVQbE5PSV9wVkJNMUt2Vkt5VElHaVZUd1N4UXFDZjJwWlFHV1BsZEFyRFpXaGh0dkptR09ZX1JkRjVJcVRxeDRyN18yVjVwVmY5UUd3TjNibncweWlhb19DNjFBbnZQbllqag?oc=5",
+     "source": "Yahoo Finance UK",
+     "tone": 0
+    },
+    {
+     "title": "SLS Dec 2026 14.500 put (SLS261224P00014500) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BaUp4TlMwRUJlRzFfRGprYlR2bWpBMURlYkE3WmZUdGlvV2dBa1h4LUZzeUJYRFNjNENabVE0T092N1dKSXBNT3ZrdUdHMDBOYVZFdlRDVXVCb1IzQVRSUUwtSkVzNm1rY0E1bQ?oc=5",
+     "source": "Yahoo Finance UK",
+     "tone": 0
+    },
+    {
      "title": "Why Did SELLAS Life Sciences Group (NASDAQ:SLS) Drop 19.6% to USD 11.38 After New Phase 2 Leukemia Data? - kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVC16UlNLZU54dk93TUVPOER3VVlTMEctMkxISGhyb1l3T2ZSOEJrV0tNNm9OSVVvYnRLZUlXdzlObG03dmRNZXVVMlE4UnRRTWFZZzdqUldDZ3FpQi05dUlVWDJINk5OR3NaTllhWl9jVnNYb3Z5aGotbUpVUEJkUDdtLWEzSWhlY1AwU3c0WXE2dkJ3bTVCMl9zbG1HTXNRQmR3WGtXZkNyb3ZIdUFxNUlfSXVSYlVfMXFIdGxNQ0QzejVhazV6MTlNaXRNUQ?oc=5",
      "source": "kalkine.com",
      "tone": -0.8
     },
     {
-     "title": "SLS Jan 2027 25.000 call (SLS270108C00025000) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fX2ktay1sa3JUcWFqRHB1RnQwRWY5VzNZQm9YcE5zcjh3X3h1SFpORHEtR1ljODlLbEs4aFJOb3cxTEpCS3ZQUmNlNkpYVE9ST1ZsZlV2U04wVlFoNkJvVXNJOVBSUHVvZXUzdw?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "tone": 0
-    },
-    {
-     "title": "SLS Dec 2026 22.000 put (SLS261224P00022000) interactive stock chart - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hd1NEejFwTlNjQ2w4WFljS3BvVHJleWthNWZQRUZ3cWFiQjItV3BuLXNsX3pkREEzelJtNk9sQm9wZU1MZG16WC1tbXE1WmRIUDZnMHJILTlpV1ozWk43MmVFeXZBdEUtQ3o1Xw?oc=5",
+     "title": "SLS Jan 2027 11.000 put (SLS270108P00011000) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mMk91XzdoTjQ0blZJWW9iQXB4aHJEMDAyUnB4dXRLd2MzYklXLVVBeXBYM2gwVXJpNldxT0lsNEdkNDFGVW9HMFFyWmtqQzRqcy1EZmRhX1VSOU5HRTE0cnZ0ekttYzhLWDk2Ng?oc=5",
      "source": "Yahoo Finance UK",
      "tone": 0
     },
     {
-     "title": "SLS Dec 2026 21.500 call (SLS261224C00021500) stock price, news, quote and history - Yahoo Finance Australia",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uLUw5VGtVYXZBb3hpMnNQbUxkM0hkbEMyYnpfOU9OTENIS19vR21faEl5ajl3YzJPdThndW40LVA1cjFDeXkzRHdYdXQ3YXhPem8zNS1kMXN3VHNlelROLU9pdzU?oc=5",
-     "source": "Yahoo Finance Australia",
-     "tone": 0
-    },
-    {
-     "title": "SLS Dec 2026 19.500 call (SLS261224C00019500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZaDZXX0J6Zkw5Z1F1dkV1aFZsZ05FRG00WEMwNDRFOERMMHRRUk9pVTFXQjFwaG1LSl9RemlkbkFTS1BMZ2R1SG9QTjJrcG5PdGE5bjVyTzlkTW5kbldVTUxTemQ?oc=5",
-     "source": "Yahoo! Finance Canada",
+     "title": "SLS Jun 2027 12.000 call (SLS270617C00012000) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vQkhDcTZCTkpKVGw1cTdKbjNZZDQtdWI1cVZvcWVXbE5CZ0FtMVRtSFRseVpxMDJudnN2dm9vZ1JuMUFFOEdxbVRjdGJlSDhxSnc4YTRUdDhjNVBwNjlhYVhWcG5vZm5rUDg4WA?oc=5",
+     "source": "Yahoo Finance UK",
      "tone": 0
     }
    ],
@@ -2180,16 +2311,16 @@
    },
    "risk": {
     "buy": {
-     "price": 11.38,
-     "vol_pct": 6.7,
-     "stop": 9.86,
-     "target": 13.66
+     "price": 10.72,
+     "vol_pct": 6.8,
+     "stop": 9.26,
+     "target": 12.92
     },
     "sell": {
-     "price": 11.38,
-     "vol_pct": 6.7,
-     "stop": 12.9,
-     "target": 9.1
+     "price": 10.72,
+     "vol_pct": 6.8,
+     "stop": 12.18,
+     "target": 8.52
     }
    },
    "scan": {
@@ -2202,28 +2333,16 @@
   {
    "ticker": "XNDU",
    "name": "Xanadu Quantum Technologies Li",
-   "direction": "up",
-   "confidence": 47,
-   "score": 1.0,
-   "alert": true,
+   "direction": "neutral",
+   "confidence": 53,
+   "score": -0.35,
+   "alert": false,
    "signals": [
     {
      "text": "מניה פחות מוכרת שזזה חזק (+17% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
-    },
-    {
-     "text": "קנו ומכרו אותה פי 2.4 מהרגיל, משהו קורה",
-     "weight": 1.0,
-     "source": "https://www.tiingo.com/XNDU/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "זזה +17.6% ביום אחד, תזוזה חריגה",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/XNDU/overview",
-     "agent": "מסחר"
     },
     {
      "text": "הלחץ בשוק עולה (מדד הפחד 25)",
@@ -2238,6 +2357,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2245,22 +2370,28 @@
     }
    ],
    "price": {
-    "price": 3.08,
-    "date": "2026-12-15",
-    "chg": 17.56,
-    "chg5": 32.19,
-    "vol_ratio": 2.43,
-    "rsi": 72.1,
-    "sma50": 2.75,
-    "sma200": 9.88,
+    "price": 3.12,
+    "date": "2026-12-16",
+    "chg": 1.3,
+    "chg5": 28.93,
+    "vol_ratio": 1.05,
+    "rsi": 71.7,
+    "sma50": 2.71,
+    "sma200": 9.85,
     "chg1y": null
    },
    "news": {
-    "news_24h": 5,
+    "news_24h": 6,
     "news_per_day": 4.2,
     "tone": 0.0
    },
    "headlines": [
+    {
+     "title": "Top Xanadu Quantum Technologies Limited Class B Subordinate Voting Shares (XNDU) Competitors 2026 - MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVQ1TWtkeGY4TFU4Mm5tYURvM3QtRE9FbV9Fd0txWU5EZ3RBRVZDcUpUZVd6QkplUjF1MlBibmFVa3FFSXpOWlVCTHlEQzdHNGY0Q2Jycnhvazk2eVYyc0U2MXRhcWRDd2NqTkpKRTlPZy0yWVBjWWx4ZzRtZFVPLQ?oc=5",
+     "source": "MarketBeat",
+     "tone": 0
+    },
     {
      "title": "Xanadu Quantum Technologies (TSX:XNDU) Unveils PennyLane 2.0 For Fault Tolerant Quantum Computing - Simply Wall St",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnl1VkpsUUNOWTgzV3gyLUhhQU56dzZ2ZGVSajQ2dlR5SDZOYXBYdDNwQmxWTmREajcxX0FCVmFuT3N5MU0tMXR5VVRNeEd2ZXZVLUpzcnB0Q1VoYWVVOHAxMFp1R3JPeEpyb0RWQUxnWmZUWUJncDRuS0pEVWZOWmxvOEpXSUw0RFR5WmF0MllEVTlEN0dlc0I1Z2dIOTd4U2tXbjh6YmJxYlRXYjFldEdsZ0V1Ml8wOThMWmNPRktUdF9rOHptT0prUlAxMjhpYzJtUU1fVEZhWnNicWVrU2NKSzjSAeoBQVVfeXFMTjIyeHVSSkFxRGl2SDd2cWlVUm03aGdRcmZmTmstNDFoTmlocjBhT29hTXZmQ0NKT0NON0dQTDhvNHFlQ28xNERoWEUya1RzUjNDbjJPalROWWxNSW9QZm1kbl9HME9IV2tOcGFjaDhwVHNVenVJRl9NWUVpTUxTaENvY29HdldpU2hDMHplTkVWOVNrZUdNeDJrUUpmWjZCM0pmYVBmX0ctS3pJQ2RIaXAwS09aVGtmZGE3ZHRycGJMSnZrTWRSbHRZLXhvZEYxU29PR2RxajZjNWdFc0F4UEp4RHhYYUlwZHFB?oc=5",
@@ -2286,9 +2417,9 @@
      "tone": 0
     },
     {
-     "title": "Top Xanadu Quantum Technologies Limited Class B Subordinate Voting Shares (XNDU) Competitors 2026 - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVQ1TWtkeGY4TFU4Mm5tYURvM3QtRE9FbV9Fd0txWU5EZ3RBRVZDcUpUZVd6QkplUjF1MlBibmFVa3FFSXpOWlVCTHlEQzdHNGY0Q2Jycnhvazk2eVYyc0U2MXRhcWRDd2NqTkpKRTlPZy0yWVBjWWx4ZzRtZFVPLQ?oc=5",
-     "source": "MarketBeat",
+     "title": "XNDU Jan 2028 2.000 put (XNDU280121P00002000) stock price, news, quote and history - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhVkNTMUNVRFMtZFVjVUFKM1lPUEdFdFhHOTdWZFlJT2lOcEJOUThpenhWeFBjdDl4Vk5GdmdjcHpKNm1hdHhNV1ZDSjBHTWxvRnMwRWdGRkVvYTdYdElvY1kycE41QQ?oc=5",
+     "source": "Yahoo Finance UK",
      "tone": 0
     }
    ],
@@ -2299,16 +2430,16 @@
    },
    "risk": {
     "buy": {
-     "price": 3.08,
-     "vol_pct": 7.1,
-     "stop": 2.64,
-     "target": 3.74
+     "price": 3.12,
+     "vol_pct": 6.9,
+     "stop": 2.69,
+     "target": 3.77
     },
     "sell": {
-     "price": 3.08,
-     "vol_pct": 7.1,
-     "stop": 3.52,
-     "target": 2.42
+     "price": 3.12,
+     "vol_pct": 6.9,
+     "stop": 3.55,
+     "target": 2.47
     }
    },
    "scan": {
@@ -2322,21 +2453,15 @@
    "ticker": "RLAY",
    "name": "Relay Therapeutics",
    "direction": "up",
-   "confidence": 72,
-   "score": 3.72,
-   "alert": true,
+   "confidence": 52,
+   "score": 1.17,
+   "alert": false,
    "signals": [
     {
      "text": "מניה פחות מוכרת שזזה חזק (+16% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
-    },
-    {
-     "text": "קנו ומכרו אותה פי 4.3 מהרגיל, משהו קורה",
-     "weight": 1.0,
-     "source": "https://www.tiingo.com/RLAY/overview",
-     "agent": "מסחר"
     },
     {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
@@ -2351,14 +2476,8 @@
      "agent": "חדשות"
     },
     {
-     "text": "זזה +16.5% ביום אחד, תזוזה חריגה",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/RLAY/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "נפתחה בקפיצה של +9.8% לעומת היום הקודם",
-     "weight": 0.5,
+     "text": "עלתה מהר מדי לאחרונה, לפעמים אחרי זה מגיעה ירידה קטנה",
+     "weight": -0.7,
      "source": "https://www.tiingo.com/RLAY/overview",
      "agent": "מסחר"
     },
@@ -2381,6 +2500,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2400,15 +2525,15 @@
     }
    ],
    "price": {
-    "price": 22.81,
-    "date": "2026-12-15",
-    "chg": 16.5,
-    "chg5": 27.89,
-    "vol_ratio": 4.26,
-    "rsi": 74.0,
-    "sma50": 18.33,
-    "sma200": 16.55,
-    "chg1y": 169.0
+    "price": 23.56,
+    "date": "2026-12-16",
+    "chg": 3.29,
+    "chg5": 22.52,
+    "vol_ratio": 1.83,
+    "rsi": 75.6,
+    "sma50": 18.43,
+    "sma200": 16.62,
+    "chg1y": 177.8
    },
    "news": {
     "news_24h": 5,
@@ -2423,8 +2548,8 @@
      "tone": 0
     },
     {
-     "title": "Relay Therapeutics Stock: FDA Progress Adds Another Catalyst For 2027 (NASDAQ:RLAY) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmlyeDBlRFhHMi1qYklmVndXUklVU3dKaXB2VG5PX1UzMkU2ZDN6UHE3c0dVcUg1T1JLeGJSdGkyby1FbjI3OURwVThaMXh3Wkx3a0t3RzNBbDE2blpyNERkS1k2bXpFWWprZmJFcVN3bUdkMDdQTlZHUEppSzJRR2VxOW1SX0hadzRyVUN2Rmp0dDNPeWdmUnhqRk5mSk1mQ25YQzJ0WlplbnlFQUhYQTVjNC1WOW1ZZng3TlZHRQ?oc=5",
+     "title": "Relay Therapeutics: FDA Progress Adds Another Catalyst For 2027 - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3NmZXFkMFF3R19yRTMwM0t3VDBoVi1KcTJ5WjZiRHRsWmVnX193TkpzY1dPWm5NSy1OajV2THh2X2JDdFFISkhBWi1vaTVmVzdqS0EwN3R0V2JQVWp0ODRORnh0M3RLZk9EeTh0aWVKNUFTa3JVZU9lYmZMUjctZE1zMmZpWmRGMlBmemlBM1NjLXpvRElVVVVOSFkyQXlUSU1JcUNR?oc=5",
      "source": "Seeking Alpha",
      "tone": 0
     },
@@ -2459,16 +2584,16 @@
    },
    "risk": {
     "buy": {
-     "price": 22.81,
-     "vol_pct": 3.7,
-     "stop": 21.14,
-     "target": 25.31
+     "price": 23.56,
+     "vol_pct": 3.8,
+     "stop": 21.75,
+     "target": 26.28
     },
     "sell": {
-     "price": 22.81,
-     "vol_pct": 3.7,
-     "stop": 24.48,
-     "target": 20.31
+     "price": 23.56,
+     "vol_pct": 3.8,
+     "stop": 25.37,
+     "target": 20.84
     }
    },
    "scan": {
@@ -2481,9 +2606,9 @@
   {
    "ticker": "KMTS",
    "name": "Kestra Medical Technologies",
-   "direction": "down",
-   "confidence": 63,
-   "score": -2.5,
+   "direction": "neutral",
+   "confidence": 53,
+   "score": -0.85,
    "alert": true,
    "signals": [
     {
@@ -2493,19 +2618,7 @@
      "source": ""
     },
     {
-     "text": "קנו ומכרו אותה פי 10.1 מהרגיל, משהו קורה",
-     "weight": -1.0,
-     "source": "https://www.tiingo.com/KMTS/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "זזה -14.2% ביום אחד, תזוזה חריגה",
-     "weight": -0.5,
-     "source": "https://www.tiingo.com/KMTS/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "נפתחה בקפיצה של -14.4% לעומת היום הקודם",
+     "text": "זזה -8.3% ביום אחד, תזוזה חריגה",
      "weight": -0.5,
      "source": "https://www.tiingo.com/KMTS/overview",
      "agent": "מסחר"
@@ -2520,6 +2633,12 @@
      "text": "השוק האמריקאי כולו ירד 5.0% השבוע",
      "weight": -0.2,
      "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
      "agent": "מאקרו"
     },
     {
@@ -2542,19 +2661,19 @@
     }
    ],
    "price": {
-    "price": 24.54,
-    "date": "2026-12-15",
-    "chg": -14.23,
-    "chg5": -13.22,
-    "vol_ratio": 10.09,
-    "rsi": 40.3,
-    "sma50": 27.98,
-    "sma200": 24.23,
-    "chg1y": -7.3
+    "price": 22.51,
+    "date": "2026-12-16",
+    "chg": -8.27,
+    "chg5": -17.0,
+    "vol_ratio": 1.72,
+    "rsi": 35.6,
+    "sma50": 27.88,
+    "sma200": 24.22,
+    "chg1y": -16.6
    },
    "news": {
     "news_24h": 4,
-    "news_per_day": 4.3,
+    "news_per_day": 4.2,
     "tone": 0.0
    },
    "headlines": [
@@ -2595,16 +2714,16 @@
    },
    "risk": {
     "buy": {
-     "price": 24.54,
-     "vol_pct": 3.0,
-     "stop": 23.07,
-     "target": 26.75
+     "price": 22.51,
+     "vol_pct": 3.5,
+     "stop": 20.95,
+     "target": 24.85
     },
     "sell": {
-     "price": 24.54,
-     "vol_pct": 3.0,
-     "stop": 26.01,
-     "target": 22.33
+     "price": 22.51,
+     "vol_pct": 3.5,
+     "stop": 24.07,
+     "target": 20.17
     }
    },
    "scan": {
@@ -2617,10 +2736,10 @@
   {
    "ticker": "MANE",
    "name": "Veradermics Incorporated",
-   "direction": "up",
-   "confidence": 59,
-   "score": 2.5,
-   "alert": true,
+   "direction": "neutral",
+   "confidence": 48,
+   "score": 0.15,
+   "alert": false,
    "signals": [
     {
      "text": "מניה פחות מוכרת שזזה חזק (+14% ביום האחרון)",
@@ -2629,26 +2748,14 @@
      "source": ""
     },
     {
-     "text": "קנו ומכרו אותה פי 2.9 מהרגיל, משהו קורה",
-     "weight": 1.0,
-     "source": "https://www.tiingo.com/MANE/overview",
-     "agent": "מסחר"
-    },
-    {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
      "weight": 1.0,
      "source": "https://www.tiingo.com/MANE/overview",
      "agent": "מסחר"
     },
     {
-     "text": "זזה +14.3% ביום אחד, תזוזה חריגה",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/MANE/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "נפתחה בקפיצה של +5.2% לעומת היום הקודם",
-     "weight": 0.5,
+     "text": "נפתחה בקפיצה של -3.0% לעומת היום הקודם",
+     "weight": -0.5,
      "source": "https://www.tiingo.com/MANE/overview",
      "agent": "מסחר"
     },
@@ -2665,6 +2772,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2672,32 +2785,26 @@
     }
    ],
    "price": {
-    "price": 147.17,
-    "date": "2026-12-15",
-    "chg": 14.31,
-    "chg5": 15.71,
-    "vol_ratio": 2.87,
-    "rsi": 61.6,
-    "sma50": 130.69,
-    "sma200": 104.4,
+    "price": 144.99,
+    "date": "2026-12-16",
+    "chg": -1.48,
+    "chg5": 11.79,
+    "vol_ratio": 1.11,
+    "rsi": 67.5,
+    "sma50": 131.41,
+    "sma200": 104.9,
     "chg1y": null
    },
    "news": {
-    "news_24h": 15,
-    "news_per_day": 6.7,
-    "tone": 0.2
+    "news_24h": 10,
+    "news_per_day": 7.8,
+    "tone": 0.25
    },
    "headlines": [
     {
      "title": "Al-Fayha FC vs. Al-Nassr FC - Final Score - December 16, 2026 - FOX Sports",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYS1oVnJTZEpYV2J1eVQyYUhfUVRBcHBwaHMyeGRHZksxTmtBZGdUaUJxWDktSnhiYThnNnNDXzBCVzJYbFc2NU1UMFl2WjEzb1VMZTltX3JVX01MLUFyQS1PSmV3MEo0eHFiNFZ1am10UHM3a1R6SnpZZXlmalEzdVVxaWJ5RUNjZ3d6MlpoUTNFNGZVMHdtWGJHc1ZBSEJEaUpzOS1XYXNUeFZ5ekdB?oc=5",
      "source": "FOX Sports",
-     "tone": 0
-    },
-    {
-     "title": "MANE Dec 2026 125.000 put (MANE261218P00125000) stock price, news, quote and history - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zM1Fza3RZd2RmNUx0cVZNOVRaa0o0S2Y0TGJoRUp3YWlZZmJtNHBuaU1nUjFWTE5TcE9wQWh0M0lSNGgtRTVaWDRzRWhmcENyLU9VZExxOWFEVjVHODZEdGdBNHBxUQ?oc=5",
-     "source": "Yahoo Finance UK",
      "tone": 0
     },
     {
@@ -2723,6 +2830,12 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3RHeFJvQ2tGMEQzWUZMdlJhbEMxcXNZRjVSQ1JuNm1qRXhXT25fajdrUVZJUnFyUWdYRnItaWtfbzVjazNETlFPblphWlJ0UDgtSWlkczZKNVlIckRDSGMySVlGb2JKc050TE84Ni1lNU1UZ1FiWUNrcVlvTDBSZzZQbnRDRGhSaUQ5S3FLOWZXVWQ3?oc=5",
      "source": "Quiver Quantitative",
      "tone": 0
+    },
+    {
+     "title": "MANE Reiterated Buy at Needham, Price Target Raised to $182 - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHRxT0xwaGtMNHVyalZhNVNpZ2JaOU5ybVE5cFpSN2w3LVllWV8zdnRTTEQyMGJzQ2l3LVhiNGJpYktENXhyMC05WXNWenFuVHItSlo3b3pGc0dwQXpsMWJjbTR2cG1TRzhpdkkwQzMtOUpSbW9sY2cyN0Exd1JxbW5iWFlnWjRJSVpxVkE3aVdBTXR1RG9xaFV3b3k?oc=5",
+     "source": "GuruFocus",
+     "tone": 1.5
     }
    ],
    "errors": {},
@@ -2732,16 +2845,16 @@
    },
    "risk": {
     "buy": {
-     "price": 147.17,
-     "vol_pct": 3.3,
-     "stop": 137.55,
-     "target": 161.6
+     "price": 144.99,
+     "vol_pct": 3.0,
+     "stop": 136.34,
+     "target": 157.97
     },
     "sell": {
-     "price": 147.17,
-     "vol_pct": 3.3,
-     "stop": 156.79,
-     "target": 132.74
+     "price": 144.99,
+     "vol_pct": 3.0,
+     "stop": 153.64,
+     "target": 132.01
     }
    },
    "scan": {
@@ -2755,8 +2868,8 @@
    "ticker": "USAR",
    "name": "USA Rare Earth",
    "direction": "down",
-   "confidence": 71,
-   "score": -3.02,
+   "confidence": 69,
+   "score": -2.87,
    "alert": true,
    "signals": [
     {
@@ -2778,7 +2891,7 @@
      "agent": "חדשות"
     },
     {
-     "text": "זזה -13.3% ביום אחד, תזוזה חריגה",
+     "text": "זזה -4.9% ביום אחד, תזוזה חריגה",
      "weight": -0.5,
      "source": "https://www.tiingo.com/USAR/overview",
      "agent": "מסחר"
@@ -2808,6 +2921,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2827,19 +2946,19 @@
     }
    ],
    "price": {
-    "price": 4.69,
-    "date": "2026-12-15",
-    "chg": -13.31,
-    "chg5": -26.43,
-    "vol_ratio": 1.9,
-    "rsi": 34.6,
-    "sma50": 8.61,
-    "sma200": 16.74,
-    "chg1y": -68.5
+    "price": 4.46,
+    "date": "2026-12-16",
+    "chg": -4.9,
+    "chg5": -36.92,
+    "vol_ratio": 1.28,
+    "rsi": 33.9,
+    "sma50": 8.42,
+    "sma200": 16.67,
+    "chg1y": -70.3
    },
    "news": {
     "news_24h": 6,
-    "news_per_day": 6.5,
+    "news_per_day": 6.2,
     "tone": -0.55
    },
    "headlines": [
@@ -2891,16 +3010,16 @@
    },
    "risk": {
     "buy": {
-     "price": 4.69,
-     "vol_pct": 6.9,
-     "stop": 4.05,
-     "target": 5.66
+     "price": 4.46,
+     "vol_pct": 7.1,
+     "stop": 3.82,
+     "target": 5.41
     },
     "sell": {
-     "price": 4.69,
-     "vol_pct": 6.9,
-     "stop": 5.33,
-     "target": 3.72
+     "price": 4.46,
+     "vol_pct": 7.1,
+     "stop": 5.1,
+     "target": 3.51
     }
    },
    "scan": {
@@ -2913,9 +3032,9 @@
   {
    "ticker": "WOLF",
    "name": "Wolfspeed",
-   "direction": "down",
-   "confidence": 51,
-   "score": -1.0,
+   "direction": "neutral",
+   "confidence": 53,
+   "score": -0.35,
    "alert": true,
    "signals": [
     {
@@ -2931,7 +3050,13 @@
      "agent": "מסחר"
     },
     {
-     "text": "זזה +13.1% ביום אחד, תזוזה חריגה",
+     "text": "זזה +6.1% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/WOLF/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "נפתחה בקפיצה של +8.3% לעומת היום הקודם",
      "weight": 0.5,
      "source": "https://www.tiingo.com/WOLF/overview",
      "agent": "מסחר"
@@ -2949,6 +3074,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2962,15 +3093,15 @@
     }
    ],
    "price": {
-    "price": 20.4,
-    "date": "2026-12-15",
-    "chg": 13.08,
-    "chg5": 11.11,
-    "vol_ratio": 1.39,
-    "rsi": 57.0,
-    "sma50": 23.2,
+    "price": 21.64,
+    "date": "2026-12-16",
+    "chg": 6.08,
+    "chg5": 10.41,
+    "vol_ratio": 1.14,
+    "rsi": 61.1,
+    "sma50": 23.0,
     "sma200": 30.81,
-    "chg1y": 15.0
+    "chg1y": 21.2
    },
    "news": {
     "news_24h": 8,
@@ -3028,16 +3159,16 @@
    },
    "risk": {
     "buy": {
-     "price": 20.4,
-     "vol_pct": 5.7,
-     "stop": 18.06,
-     "target": 23.91
+     "price": 21.64,
+     "vol_pct": 6.1,
+     "stop": 19.02,
+     "target": 25.58
     },
     "sell": {
-     "price": 20.4,
-     "vol_pct": 5.7,
-     "stop": 22.74,
-     "target": 16.89
+     "price": 21.64,
+     "vol_pct": 6.1,
+     "stop": 24.26,
+     "target": 17.7
     }
    },
    "scan": {
@@ -3051,8 +3182,8 @@
    "ticker": "XXI",
    "name": "Twenty One Capital",
    "direction": "down",
-   "confidence": 51,
-   "score": -1.0,
+   "confidence": 57,
+   "score": -1.85,
    "alert": true,
    "signals": [
     {
@@ -3068,8 +3199,8 @@
      "agent": "מסחר"
     },
     {
-     "text": "זזה +12.0% ביום אחד, תזוזה חריגה",
-     "weight": 0.5,
+     "text": "זזה -4.1% ביום אחד, תזוזה חריגה",
+     "weight": -0.5,
      "source": "https://www.tiingo.com/XXI/overview",
      "agent": "מסחר"
     },
@@ -3086,6 +3217,12 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -3093,15 +3230,15 @@
     }
    ],
    "price": {
-    "price": 4.38,
-    "date": "2026-12-15",
-    "chg": 12.02,
-    "chg5": 25.86,
-    "vol_ratio": 1.58,
-    "rsi": 51.8,
-    "sma50": 5.04,
-    "sma200": 6.0,
-    "chg1y": -60.6
+    "price": 4.2,
+    "date": "2026-12-16",
+    "chg": -4.11,
+    "chg5": 10.82,
+    "vol_ratio": 1.33,
+    "rsi": 44.7,
+    "sma50": 4.99,
+    "sma200": 5.99,
+    "chg1y": -60.2
    },
    "news": {
     "news_24h": 0,
@@ -3116,16 +3253,16 @@
    },
    "risk": {
     "buy": {
-     "price": 4.38,
-     "vol_pct": 5.5,
-     "stop": 3.9,
-     "target": 5.1
+     "price": 4.2,
+     "vol_pct": 5.4,
+     "stop": 3.75,
+     "target": 4.88
     },
     "sell": {
-     "price": 4.38,
-     "vol_pct": 5.5,
-     "stop": 4.86,
-     "target": 3.66
+     "price": 4.2,
+     "vol_pct": 5.4,
+     "stop": 4.65,
+     "target": 3.52
     }
    },
    "scan": {
@@ -3139,8 +3276,8 @@
    "ticker": "ACI",
    "name": "Albertsons Companies",
    "direction": "down",
-   "confidence": 69,
-   "score": -3.3,
+   "confidence": 52,
+   "score": -1.15,
    "alert": true,
    "signals": [
     {
@@ -3148,12 +3285,6 @@
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
-    },
-    {
-     "text": "קנו ומכרו אותה פי 2.3 מהרגיל, משהו קורה",
-     "weight": -1.0,
-     "source": "https://www.tiingo.com/ACI/overview",
-     "agent": "מסחר"
     },
     {
      "text": "כבר כמה חודשים במגמת ירידה",
@@ -3164,18 +3295,6 @@
     {
      "text": "ירדה מהר מדי לאחרונה, לפעמים אחרי זה מגיעה קפיצה חזרה",
      "weight": 0.7,
-     "source": "https://www.tiingo.com/ACI/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "זזה -11.2% ביום אחד, תזוזה חריגה",
-     "weight": -0.5,
-     "source": "https://www.tiingo.com/ACI/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "נפתחה בקפיצה של -3.8% לעומת היום הקודם",
-     "weight": -0.5,
      "source": "https://www.tiingo.com/ACI/overview",
      "agent": "מסחר"
     },
@@ -3198,35 +3317,47 @@
      "agent": "מאקרו"
     },
     {
+     "text": "הריבית בארה\"ב ירדה השבוע, וזה בדרך כלל עוזר למניות",
+     "weight": 0.15,
+     "source": "https://fred.stlouisfed.org/series/DGS10",
+     "agent": "מאקרו"
+    },
+    {
      "text": "השוק כולו במגמה שלילית החודש",
      "weight": -0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (15 כתבות ביממה, בדרך כלל כ-6)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (16 כתבות ביממה, בדרך כלל כ-6)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDBvTWpSSEJVRmhPcDZtZEpNeXg0TVdOc1VlVVM1bVdwdXYzU0g3WlI5cGxjWEpLYmJUX2hsQnpzQmVqdzM3aHRLUFhXZnZtUzdsa0hub3dQX2VNaVd4T3NPUVozbzV1SERVWGlmbE1qR3A2MWVtZW91LWZHTU9tU1l6ZHhtS3puRXBzSkxNYVl6U2xhV0dOZTRHeXlEY1hlNFJDaUE5dU9lelNxZndQVnR0WENSU0E?oc=5",
+     "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDlzeVItQkZPM2I5OWJHUVdjUm84WEhaaWpXbTZrdnNLbV94Ym5YUHBBcHJnWlh2MUQ4ZkU1enZBeldxVGNCY2hYSUxfWm9ZcUdRRUJ5UFhCWmZ5b1NiMmJZZWZDUl8tcUFsSE9wclNIM3ptdjByZ1c4bjRFbjBfN2xjbTdJWVdBVW92bjlCZno?oc=5",
      "agent": "חדשות"
     }
    ],
    "price": {
-    "price": 10.58,
-    "date": "2026-12-15",
-    "chg": -11.24,
-    "chg5": -14.54,
-    "vol_ratio": 2.29,
-    "rsi": 23.7,
-    "sma50": 12.7,
-    "sma200": 13.88,
-    "chg1y": -36.1
+    "price": 10.16,
+    "date": "2026-12-16",
+    "chg": -3.97,
+    "chg5": -18.46,
+    "vol_ratio": 1.69,
+    "rsi": 19.4,
+    "sma50": 12.67,
+    "sma200": 13.85,
+    "chg1y": -39.1
    },
    "news": {
-    "news_24h": 15,
+    "news_24h": 16,
     "news_per_day": 5.8,
     "tone": -0.07
    },
    "headlines": [
+    {
+     "title": "Albertsons Companies, Inc. (ACI) Stock Forecasts - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDlzeVItQkZPM2I5OWJHUVdjUm84WEhaaWpXbTZrdnNLbV94Ym5YUHBBcHJnWlh2MUQ4ZkU1enZBeldxVGNCY2hYSUxfWm9ZcUdRRUJ5UFhCWmZ5b1NiMmJZZWZDUl8tcUFsSE9wclNIM3ptdjByZ1c4bjRFbjBfN2xjbTdJWVdBVW92bjlCZno?oc=5",
+     "source": "Yahoo Finance",
+     "tone": 0
+    },
     {
      "title": "Albertsons Stock Is Down to $10.58. Is the 6.4% Dividend Yield Worth Buying? - 24/7 Wall St.",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDBvTWpSSEJVRmhPcDZtZEpNeXg0TVdOc1VlVVM1bVdwdXYzU0g3WlI5cGxjWEpLYmJUX2hsQnpzQmVqdzM3aHRLUFhXZnZtUzdsa0hub3dQX2VNaVd4T3NPUVozbzV1SERVWGlmbE1qR3A2MWVtZW91LWZHTU9tU1l6ZHhtS3puRXBzSkxNYVl6U2xhV0dOZTRHeXlEY1hlNFJDaUE5dU9lelNxZndQVnR0WENSU0E?oc=5",
@@ -3240,6 +3371,12 @@
      "tone": -1.5
     },
     {
+     "title": "ACI Dec 2026 12.000 put (ACI261211P00012000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uMDZRaWlNbEs1NWUtQnRuM180NG0xb1Bma21MMmFzRnFVTHpwZVhXZThVbWFtWHltX285ZUtBZkdIS2xkSEpZX1Q5cnZKMzJNLXFXaXE1QThxbzdwei1hOEkxb0Y?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "tone": 0
+    },
+    {
      "title": "How Much More Could You Lose In Albertsons Stock? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGJzNnNDNWVFeVEtUm1mUllUa29neW5aWU9DZnJnTVluTVZSVXluUC1jWHFQa3pmdGtoNXpqUzRRNzZWZ3lCcGhhNWwwbnRIVHo1QnlZU1A5dVBYNENwcXF5cm9FRkYzRk5tRTREODBLU2ZjSkJvWm8xOVoydFJCNVFQM0hQNEExcU9tSHlLaDNobTMzN1lvSTVvckFFdVJTTTIxV2htWGE2SDR6?oc=5",
      "source": "Trefis",
@@ -3249,18 +3386,6 @@
      "title": "ACI270416P00018000 interactive stock chart | ACI Apr 2027 18.000 put stock - Yahoo Finance Australia",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vSERuUXBJVG9nM0R1UXpyNWIyUE1NaXNzSy1vMlpHOHdRcTExbEo1cFBnNEhneE1faE1hbktWamlsSnBMVTc4NDJ5bGxZTkkyTlYxRG5MT0M4Q3EzVVdMb2NqY1c?oc=5",
      "source": "Yahoo Finance Australia",
-     "tone": 0
-    },
-    {
-     "title": "ACI Apr 2027 18.000 put (ACI270416P00018000) interactive stock chart - Yahoo Finance Australia",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ea1lEYTdKNTZ5enFYSFdZWGlCN1ZJMkpXT1dPbWJ5bTVsNGdRdGEzU3k0V2xGNDZweTJtVWhoOUdSYUpJMUl2R3JnTWlPcE90OV80VXJ0SEJtbjdDTUhnYjNjNVhMX1ZLaUpwYw?oc=5",
-     "source": "Yahoo Finance Australia",
-     "tone": 0
-    },
-    {
-     "title": "ACI261231C00015000 interactive stock chart | ACI Dec 2026 15.000 call stock - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwNmhXN1JXdVdwaVNZQVEzYUlRZVNfTnl4WlcydTFCZmtTeVhMVHRUSEN1V012bDlFNDkwVVFZY3RwODAwWHBmUFBGRC1YOHh0OUlobjNFM2xpSDlOYWNfMnpoUQ?oc=5",
-     "source": "Yahoo Finance UK",
      "tone": 0
     }
    ],
@@ -3273,21 +3398,21 @@
     "margin": 0.3,
     "profit_growth": -77.3,
     "eps": 0.4,
-    "pe": 26.4,
+    "pe": 25.4,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 10.58,
-     "vol_pct": 2.4,
-     "stop": 10.07,
-     "target": 11.35
+     "price": 10.16,
+     "vol_pct": 2.6,
+     "stop": 9.62,
+     "target": 10.97
     },
     "sell": {
-     "price": 10.58,
-     "vol_pct": 2.4,
-     "stop": 11.09,
-     "target": 9.81
+     "price": 10.16,
+     "vol_pct": 2.6,
+     "stop": 10.7,
+     "target": 9.35
     }
    },
    "scan": {
