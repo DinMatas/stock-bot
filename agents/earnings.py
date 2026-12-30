@@ -1,4 +1,4 @@
-"""מתי הדוח הרבעוני הבא (כמו /earnings-check): לוח הדוחות של נאסד"ק, חינמי.
+"""מתי הדוח הרבעוני הבא (כמו /earnings-check): מהסורק הציבורי של TradingView, חינמי.
 ביום דוח מניה יכולה לקפוץ או לצנוח 10% ויותר, אז מזהירים מראש. מרעננים פעם ביום.
 """
 import datetime as dt, json, os
@@ -10,20 +10,19 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/
 
 
 def _refresh():
+    """כל החברות האמריקאיות שיש להן דוח ב-10 הימים הקרובים (מהסורק של TradingView)."""
+    import time
     today = dt.date.today()
+    now = time.time()
+    d = net.post_json("https://scanner.tradingview.com/america/scan", {
+        "filter": [{"left": "earnings_release_next_date", "operation": "in_range", "right": [now - 86400, now + 10 * 86400]},
+                   {"left": "type", "operation": "equal", "right": "stock"}],
+        "columns": ["name", "earnings_release_next_date"], "markets": ["america"], "range": [0, 3000]})
     cal = {}
-    for i in range(0, 10):
-        d = today + dt.timedelta(days=i)
-        if d.weekday() >= 5:
-            continue
-        try:
-            j = net.get_json(f"https://api.nasdaq.com/api/calendar/earnings?date={d.isoformat()}", ua=UA, min_gap=0.7, timeout=12, retries=0)
-            for r in ((j.get("data") or {}).get("rows") or []):
-                sym = (r.get("symbol") or "").strip()
-                if sym and sym not in cal:
-                    cal[sym] = {"date": d.isoformat(), "time": r.get("time", "")}
-        except Exception as e:
-            print("לוח דוחות:", d, e)
+    for row in d.get("data", []):
+        sym, ts = row["d"]
+        if sym and ts:
+            cal[sym.replace(".", "-")] = {"date": dt.datetime.utcfromtimestamp(ts).date().isoformat(), "time": ""}
     data = {"fetched": today.isoformat(), "cal": cal}
     json.dump(data, open(PATH, "w"), ensure_ascii=False)
     return data
@@ -32,9 +31,13 @@ def _refresh():
 def _data():
     if os.path.exists(PATH):
         d = json.load(open(PATH))
-        if d.get("fetched") == dt.date.today().isoformat():
+        if d.get("fetched") == dt.date.today().isoformat() and d.get("cal"):
             return d
-    return _refresh()
+    try:
+        return _refresh()
+    except Exception as e:
+        print("לוח דוחות נכשל:", e)
+        return {"cal": {}}
 
 
 def next_report(ticker):

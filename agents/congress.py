@@ -64,7 +64,11 @@ def refresh():
                                  "traded": t.group(4), "filed": f["filed"], "min_usd": int(t.group(6).replace(",", "")),
                                  "link": url})
     cutoff = (today - dt.timedelta(days=60)).isoformat()
-    db["trades"] = [t for t in db["trades"] if t["filed"] >= cutoff]
+    uniq = {}
+    for t in db["trades"]:
+        if t["filed"] >= cutoff:
+            uniq[(t["ticker"], t["kind"], t["who"], t["traded"], t["min_usd"])] = t
+    db["trades"] = list(uniq.values())
     db["done"] = sorted(done)[-3000:]
     db["checked"] = today.isoformat()
     json.dump(db, open(PATH, "w"), ensure_ascii=False, indent=1)
