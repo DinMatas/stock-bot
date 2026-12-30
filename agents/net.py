@@ -14,6 +14,9 @@ def get(url, ua="MatasStockWatch personal-research", min_gap=0.25, timeout=20, r
         headers = {"Accept-Encoding": "identity"}
         if ua:
             headers["User-Agent"] = ua
+        if "nasdaq.com" in host:  # נאסד"ק "נתקע" בלי הכותרות של דפדפן רגיל
+            headers.update({"Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9",
+                            "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
         req = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
