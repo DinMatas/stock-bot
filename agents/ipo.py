@@ -1,5 +1,5 @@
 """רדאר הנפקות: חברות גדולות שעומדות להתחיל להיסחר בבורסה האמריקאית.
-מקור: לוח ההנפקות של נאסד"ק (חינמי, לא רשמי). מתריעים פעם אחת על כל הנפקה גדולה.
+מקור: לוח ההנפקות של Finnhub (חינמי עם מפתח), וגיבוי מנאסד"ק. מתריעים פעם אחת על כל הנפקה גדולה.
 """
 import datetime as dt, json, os, re
 from . import net
@@ -15,8 +15,18 @@ def _money(s):
 
 
 def upcoming():
+    """מקור ראשי: לוח ההנפקות של Finnhub (מפתח חינמי). גיבוי: נאסד"ק."""
     out = []
     today = dt.date.today()
+    if config.FINNHUB_KEY:
+        d = net.get_json(f"https://finnhub.io/api/v1/calendar/ipo?from={today}&to={today + dt.timedelta(days=60)}"
+                         f"&token={config.FINNHUB_KEY}", min_gap=1.1)
+        for r in d.get("ipoCalendar") or []:
+            usd = r.get("totalSharesValue") or 0
+            if usd >= MIN_USD and r.get("status") in ("expected", "filed", None):
+                out.append({"ticker": r.get("symbol") or "?", "name": r.get("name"), "date": r.get("date"),
+                            "price": r.get("price") or "?", "usd": usd})
+        return out
     for m in {today.strftime("%Y-%m"), (today.replace(day=1) + dt.timedelta(days=32)).strftime("%Y-%m")}:
         d = net.get_json(f"https://api.nasdaq.com/api/ipo/calendar?date={m}",
                          ua="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36",

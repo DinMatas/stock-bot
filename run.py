@@ -58,6 +58,7 @@ def main():
     watch.check(results, hist)
     log_debate(results)
     try:
+        print("רדאר הנפקות: בודק")
         for txt in ipo.new_alerts():
             notify.send(txt + "\n\nלא ייעוץ השקעות.")
     except Exception as e:
