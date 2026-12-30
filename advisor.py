@@ -156,7 +156,7 @@ def message(planned, macro, stats, title="מה עושים היום", sims=None, 
         if cg:
             L.append("🏛 מה חברי הקונגרס דיווחו שקנו (14 יום, הדיווח מאחר עד 45 יום):")
             for t, k, usd, who in cg:
-                L.append(f"• {t}: {k} חברי קונגרס" + (f" (למשל {who})" if k == 1 else "") + f", לפחות {usd:,}$")
+                L.append(f"• {t}: " + (f"חבר קונגרס אחד ({who})" if k == 1 else f"{k} חברי קונגרס") + f", לפחות {usd:,}$")
             L.append("")
     except Exception:
         pass

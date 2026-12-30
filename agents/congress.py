@@ -84,7 +84,7 @@ def for_ticker(ticker, days=45):
     out = {"ok": True, "score": 0.0, "signals": [], "alert": False, "data": {"buyers": len(buyers), "sellers": len(sellers)}}
     if buyers:
         link = next(t["link"] for t in xs if t["kind"] == "buy")
-        out["signals"].append({"text": f"{len(buyers)} חברי קונגרס דיווחו שקנו אותה ב-45 הימים האחרונים", "weight": 0.3 if len(buyers) == 1 else 0.6, "source": link})
+        out["signals"].append({"text": ("חבר קונגרס אחד דיווח שקנה אותה" if len(buyers) == 1 else f"{len(buyers)} חברי קונגרס דיווחו שקנו אותה") + " ב-45 הימים האחרונים", "weight": 0.3 if len(buyers) == 1 else 0.6, "source": link})
     if len(sellers) >= 2:
         link = next(t["link"] for t in xs if t["kind"] == "sell")
         out["signals"].append({"text": f"{len(sellers)} חברי קונגרס דיווחו שמכרו אותה", "weight": -0.3, "source": link})
