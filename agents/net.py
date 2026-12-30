@@ -32,3 +32,9 @@ def get(url, ua="MatasStockWatch personal-research", min_gap=0.25, timeout=20, r
 
 def get_json(url, **kw):
     return json.loads(get(url, **kw))
+
+
+def get_bytes(url, ua="MatasStockWatch personal-research", timeout=40):
+    req = urllib.request.Request(url, headers={"User-Agent": ua})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()

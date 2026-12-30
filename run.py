@@ -3,8 +3,8 @@
 """
 import datetime as dt, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import config, central, tracker, dashboard, advisor, notify, watch, risk
-from agents import prices, news, filings, macro, social, xfeed, fundamentals, ipo, scanner
+import config, central, tracker, dashboard, advisor, notify, watch, risk, simulate, paper
+from agents import prices, news, filings, macro, social, xfeed, fundamentals, ipo, scanner, earnings, congress
 
 
 def main():
@@ -22,6 +22,11 @@ def main():
             scanned[x["ticker"]] = x
     except Exception as e:
         print("הסורק נכשל:", e)
+    try:
+        db = congress.refresh()
+        print(f"קונגרס: {len(db['trades'])} עסקאות מדווחות ב-60 הימים האחרונים")
+    except Exception as e:
+        print("קונגרס נכשל:", e)
     for t, name in tickers.items():
         print(f"{t}...", flush=True)
         p = prices.analyze(t)
@@ -30,7 +35,8 @@ def main():
         n = news.analyze(t, name)
         f = filings.analyze(t)
         s = social.analyze(t)
-        r = central.combine(t, name, p, n, f, mac, s, xfeed.analyze(t))
+        r = central.combine(t, name, p, n, f, mac, s, xfeed.analyze(t), extra={"קונגרס": congress.for_ticker(t)})
+        r["earnings"] = earnings.next_report(t)
         r["fund"] = fundamentals.analyze(t, r["price"].get("price"))
         r["risk"] = {"buy": risk.levels(hist.get(t), "buy"), "sell": risk.levels(hist.get(t), "sell")}
         if t in scanned:
@@ -45,7 +51,9 @@ def main():
               ensure_ascii=False, indent=1, default=str)
     planned = advisor.plan(results)
     path = dashboard.write(planned, mac, stats, run_time)
-    send_messages(planned, mac, stats, run_time)
+    sims = make_sims(planned, hist)
+    send_messages(planned, mac, stats, run_time, sims)
+    update_paper(hist)
     send_weekly(preds, run_time)
     watch.check(results, hist)
     log_debate(results)
@@ -61,7 +69,34 @@ def main():
         print("סוכנים עם תקלות:", ", ".join(broken))
 
 
-def send_messages(planned, mac, stats, run_time):
+def make_sims(planned, hist):
+    """הדמיה של 10,000 פעמים לכל "קנה" (גם מהוויכוח וגם מהבוט)."""
+    sims = {}
+    for d in advisor._debate():
+        if d.get("action") == "buy" and d.get("stop") and d.get("target") and hist.get(d["ticker"]):
+            entry = hist[d["ticker"]][-1]["close"]
+            sims[d["ticker"]] = simulate.run(hist[d["ticker"]], entry, d["stop"], d["target"])
+    for p in planned:
+        lv = (p.get("risk") or {}).get("buy")
+        if p["short"]["action"] == "buy" and lv and p["ticker"] not in sims:
+            sims[p["ticker"]] = simulate.run(hist.get(p["ticker"]), lv["price"], lv["stop"], lv["target"])
+    return sims
+
+
+def update_paper(hist):
+    try:
+        need = {x["ticker"] for x in paper._load()["open"]} - set(hist)
+        for t in need:
+            p = prices.analyze(t)
+            if p.get("rows"):
+                hist[t] = p["rows"]
+        spy = prices.analyze("SPY").get("rows")
+        paper.update(hist, spy)
+    except Exception as e:
+        print("תיק וירטואלי נכשל:", e)
+
+
+def send_messages(planned, mac, stats, run_time, sims=None):
     """הודעת בוקר אחת ביום + התראה דחופה כשמשהו חדש וחזק קורה."""
     from zoneinfo import ZoneInfo
     il_now = dt.datetime.fromisoformat(run_time).astimezone(ZoneInfo("Asia/Jerusalem"))
@@ -72,8 +107,10 @@ def send_messages(planned, mac, stats, run_time):
         sent = {"date": today, "daily": False, "alerts": []}
     try:
         if not sent["daily"] and morning:
-            if notify.send(advisor.message(planned, mac, stats, f"בוקר טוב דין, מה עושים היום ({il_now:%d/%m})")):
+            msg, buys = advisor.message(planned, mac, stats, f"בוקר טוב דין, מה עושים היום ({il_now:%d/%m})", sims=sims, with_buys=True)
+            if notify.send(msg):
                 sent["daily"] = True
+                paper.add_signals(buys, today)
         elif sent["daily"] or not morning:
             for p in planned:
                 act = p["short"]["action"]
@@ -119,7 +156,7 @@ def send_weekly(preds, run_time):
     if done.get("week") == week:
         return
     try:
-        if notify.send(tracker.weekly_text(preds, il_now.date().isoformat())):
+        if notify.send(tracker.weekly_text(preds, il_now.date().isoformat()) + "\n\n" + "\n".join(paper.summary())):
             json.dump({"week": week}, open(path, "w"))
     except Exception as e:
         print("שליחת הציון השבועי נכשלה:", e)

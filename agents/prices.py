@@ -11,17 +11,19 @@ def _yahoo(ticker):
     r = d["chart"]["result"][0]
     q = r["indicators"]["quote"][0]
     rows = []
-    for t, c, v, o in zip(r["timestamp"], q["close"], q["volume"], q["open"]):
+    for t, c, v, o, h, l in zip(r["timestamp"], q["close"], q["volume"], q["open"], q["high"], q["low"]):
         if c is None or v is None:
             continue
-        rows.append({"date": dt.datetime.utcfromtimestamp(t).date().isoformat(), "close": c, "open": o or c, "volume": v})
+        rows.append({"date": dt.datetime.utcfromtimestamp(t).date().isoformat(), "close": c, "open": o or c,
+                     "high": h or c, "low": l or c, "volume": v})
     return rows, f"https://finance.yahoo.com/quote/{ticker}"
 
 
 def _tiingo(ticker):
     start = (dt.date.today() - dt.timedelta(days=380)).isoformat()
     d = net.get_json(f"https://api.tiingo.com/tiingo/daily/{ticker}/prices?startDate={start}&token={config.TIINGO_KEY}")
-    rows = [{"date": x["date"][:10], "close": x["adjClose"], "open": x["adjOpen"], "volume": x["adjVolume"]} for x in d]
+    rows = [{"date": x["date"][:10], "close": x["adjClose"], "open": x["adjOpen"],
+             "high": x.get("adjHigh") or x["adjClose"], "low": x.get("adjLow") or x["adjClose"], "volume": x["adjVolume"]} for x in d]
     return rows, f"https://www.tiingo.com/{ticker}/overview"
 
 

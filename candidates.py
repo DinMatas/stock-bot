@@ -27,7 +27,8 @@ for p in cands[:5]:
         "headlines": [h["title"] for h in p.get("headlines", [])[:6]],
         "company": {k: v for k, v in (p.get("fund") or {}).items() if k not in ("ok", "fetched")},
         "twitter": x.get(p["ticker"]), "risk_default": (p.get("risk") or {}).get(act),
-        "long_term": p["long"],
+        "long_term": p["long"], "earnings_next": p.get("earnings"),
+        "congress": [s["text"] for s in p["signals"] if s.get("agent") == "קונגרס"],
     })
 print(json.dumps({"data_time": d["run_time"], "market": [s["text"] for s in d["macro"].get("signals", [])],
                   "candidates": out}, ensure_ascii=False, indent=1))

@@ -97,9 +97,13 @@ def _debate():
         return []
 
 
-def message(planned, macro, stats, title="מה עושים היום"):
-    """הודעה קצרה לטלגרם: רק מה לקנות ומה למכור, ומתי. בלי סיכומים."""
-    import risk
+def message(planned, macro, stats, title="מה עושים היום", sims=None, with_buys=False):
+    """הודעה קצרה לטלגרם: רק מה לקנות ומה למכור, ומתי. בלי סיכומים.
+    with_buys=True מחזיר גם את רשימת ה"קנה" (בשביל התיק הווירטואלי)."""
+    import risk, simulate
+    from agents import earnings, congress
+    sims = sims or {}
+    paper_buys = []
     trial, n = is_trial(stats)
     L = [f"☀️ {title}", ""]
     debate = [d for d in _debate() if d.get("action") in ("buy", "sell")]
@@ -115,6 +119,13 @@ def message(planned, macro, stats, title="מה עושים היום"):
                 pct = d.get("size_pct") or risk.size_pct(d["confidence"])
                 L.append(f"💰 כמה: עד {pct}% מכסף המשחק (~{config.PLAY_MONEY_ILS * pct / 100:,.0f} ₪) · "
                          f"🛑 לצאת אם יורדת ל-{d['stop']}$ · 🎯 לממש ב-{d['target']}$")
+                if sims.get(d["ticker"]):
+                    L.append(simulate.line(sims[d["ticker"]]))
+                paper_buys.append({"ticker": d["ticker"], "name": d["name"], "stop": d["stop"], "target": d["target"],
+                                   "size_pct": pct, "source": "ויכוח"})
+            w = earnings.warn(d["ticker"])
+            if w:
+                L.append(w)
             L.append(f"⏳ להחזיק: {d.get('horizon', 'כמה ימים עד שבועיים')} · מתי: בפתיחת המסחר (16:30)\n")
     buys = sorted([p for p in planned if p["short"]["action"] == "buy" and p["ticker"] not in done], key=lambda p: -p["confidence"])
     sells = sorted([p for p in planned if p["short"]["action"] == "sell" and p["ticker"] not in done], key=lambda p: -p["confidence"])
@@ -124,8 +135,13 @@ def message(planned, macro, stats, title="מה עושים היום"):
         L.append("📋 עוד איתותים (בלי ויכוח, פחות בדוק):")
     buys, sells = buys[:4], sells[:3]
     for p in buys:
-        rl = risk.line(p, p["confidence"], (p.get("risk") or {}).get("buy"))
-        L.append(f"🟢 קנה {p['name']} · ביטחון {p['confidence']}%\nלמה: {p['short']['why']}" + (f"\n{rl}" if rl else "") + "\n")
+        lv = (p.get("risk") or {}).get("buy")
+        rl = risk.line(p, p["confidence"], lv)
+        extra = [x for x in (rl, simulate.line(sims.get(p["ticker"])), earnings.warn(p["ticker"])) if x]
+        L.append(f"🟢 קנה {p['name']} · ביטחון {p['confidence']}%\nלמה: {p['short']['why']}" + "".join("\n" + x for x in extra) + "\n")
+        if lv:
+            paper_buys.append({"ticker": p["ticker"], "name": p["name"], "stop": lv["stop"], "target": lv["target"],
+                               "size_pct": risk.size_pct(p["confidence"]), "source": "בוט"})
     for p in sells:
         L.append(f"🔴 מכור {p['name']} (אם יש לך) · ביטחון {p['confidence']}%\nלמה: {p['short']['why']}\n")
     if longs:
@@ -135,7 +151,17 @@ def message(planned, macro, stats, title="מה עושים היום"):
         L.append("")
     if not debate and not buys and not sells and not longs:
         L += ["⚪ היום לא עושים כלום. חכה.", ""]
+    try:
+        cg = congress.top_buys()
+        if cg:
+            L.append("🏛 מה חברי הקונגרס דיווחו שקנו (14 יום, הדיווח מאחר עד 45 יום):")
+            for t, k, usd, who in cg:
+                L.append(f"• {t}: {k} חברי קונגרס" + (f" (למשל {who})" if k == 1 else "") + f", לפחות {usd:,}$")
+            L.append("")
+    except Exception:
+        pass
     if trial:
         L.append(f"⚠️ תקופת ניסיון: עוד לא הוכחנו שהבוט צודק ({n} בדיקות). לא לשים כסף גדול.")
     L.append("לא ייעוץ השקעות, ההחלטה שלך.")
-    return "\n".join(L)
+    txt = "\n".join(L)
+    return (txt, paper_buys) if with_buys else txt
