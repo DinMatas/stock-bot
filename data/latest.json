@@ -1,5 +1,5 @@
 {
- "run_time": "2026-12-31T16:51:26+00:00",
+ "run_time": "2026-12-31T20:42:26+00:00",
  "macro": {
   "ok": true,
   "score": 0.2,
@@ -24,14 +24,14 @@
   {
    "ticker": "AAPL",
    "name": "אפל",
-   "direction": "neutral",
-   "confidence": 56,
-   "score": -0.2,
-   "alert": true,
+   "direction": "up",
+   "confidence": 55,
+   "score": 1.0,
+   "alert": false,
    "signals": [
     {
-     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (6 מול 3)",
-     "weight": -0.6,
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (18 מול 1)",
+     "weight": 0.6,
      "source": "https://stocktwits.com/symbol/AAPL",
      "agent": "רשתות"
     },
@@ -52,12 +52,6 @@
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/AAPL",
-     "agent": "רשתות"
     }
    ],
    "price": {
@@ -72,46 +66,46 @@
     "chg1y": 24.9
    },
    "news": {
-    "news_24h": 50,
-    "news_per_day": 32.8,
-    "tone": 0.06
+    "news_24h": 44,
+    "news_per_day": 34.0,
+    "tone": 0.05
    },
    "headlines": [
+    {
+     "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+     "link": "https://finnhub.io/api/news?id=b9ce2e0f848a460360b087a5088e0ce194015bc8573f10aca5468235d93428a2",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+     "link": "https://finnhub.io/api/news?id=cda7ba0dd1133061fe285102497f590f69dc59e8966753c675e673a2b47b3b02",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Apple Stock (AAPL) Slips amid Reports of Hackers Focusing on iOS Exploits - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajdpZE1pUXFmazRaNzhLOWlsd1BENU1NZlJuM0FMV2MydExkcFdTUlZGMnlkLWJJeTUydTBES08zUE9SYk04ay0wVExaRXhTRUtiTmFXR0Z2WUc3Yk5yb245VjNJNnJMekhSLW9tSXZwQWp4bElWcHRYNzNkLWJRXzYxSU0yMFNRaG9UTjE0TjZQOUJ2M0dOWlY4SkV4d29QQlJR?oc=5",
+     "source": "TipRanks",
+     "tone": 0
+    },
+    {
+     "title": "Snap Stock's Real Test Is Its February Ad Sales",
+     "link": "https://finnhub.io/api/news?id=6926cb9e06fcefca8a94e674e0be843b2ef7403340a9a1cc4884e7e3831eba55",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Apple Near Its High: Too Late To Buy?",
+     "link": "https://finnhub.io/api/news?id=3e015276043ee071deb2bb395b5d84379b4e872261c29793b421863a82450a77",
+     "source": "Yahoo",
+     "tone": 0.5
+    },
     {
      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
      "link": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
      "source": "Yahoo",
      "tone": 0
-    },
-    {
-     "title": "Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXlyWjJZSnV1SGhnNmdUNV8wR0xvQUgzak5NRWd2bHFXMjllelpJbmdzY2VuMFZaZkRrbW9lb0JZZUt6Q0lza1FNa3o1X0xja254MGQ3OE5ZZHF3SGsyM29MYVZPclc0cTdnbWNwbno2eENfbktkaEZMQ3UwQVdqUElHcm9fRzA2SklUOFgtWTV1cVpOdV9UZnFwODlKOEc4NzJtR2hBdHlMUklRdnptcEU5SkNnemhMVTFCb0NR?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
-    },
-    {
-     "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-     "link": "https://finnhub.io/api/news?id=3d6d94bd7ea7b6ded9b22738894a3e63d2ee9ea0f9b06605b42318877c79745f",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
-     "link": "https://finnhub.io/api/news?id=86eb0091babda721d11c939a203c01b764e5db121a8e86d8f5c4fffe3d9f974c",
-     "source": "Yahoo",
-     "tone": 0.5
-    },
-    {
-     "title": "Verizon hiking prices on 11 cellphone plans starting next week — some families could pay $240 more a year",
-     "link": "https://finnhub.io/api/news?id=3bff43c36b08ef50e9d9b8752eafce7255e03c70891ed8c4a10dd7ca5d79148e",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-     "link": "https://finnhub.io/api/news?id=7ddfecaad07a94f86f59ab7eb8dfff18d0eb656329476e89055489718c1dee3e",
-     "source": "Yahoo",
-     "tone": -1.1
     }
    ],
    "errors": {},
@@ -182,46 +176,46 @@
     "chg1y": -4.4
    },
    "news": {
-    "news_24h": 69,
-    "news_per_day": 45.2,
+    "news_24h": 78,
+    "news_per_day": 44.2,
     "tone": 0.15
    },
    "headlines": [
     {
-     "title": "Why SentinelOne's Losses Matter More Than Its Jump",
-     "link": "https://finnhub.io/api/news?id=5b7c5a135623ee6702b5f4919594dcf8a032e1924d67cf0687a7db6a7d1fc0b2",
-     "source": "Yahoo",
-     "tone": 0.19999999999999996
-    },
-    {
-     "title": "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows",
-     "link": "https://finnhub.io/api/news?id=07b53919c191a8d66371c4df2c481cee696114373f760ecd7257867bd6531212",
-     "source": "Yahoo",
+     "title": "MSFT Shares Slip $7.05 as Options Show Rising Hedging Demand - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzBUOXc2SmRHcVJCV0tuNEU4V3JnQnFMeUF2UmM0MUNBeFFQUVBUQnZxSlpDb3VOY2VkZnIwRUY3SWZDRkRyU1Y3R1cyN29kYTlDUXlSbmJPb1ZLSzItcGtEZDhFU0otQmdweHloRTktdjlRc1d0ZjFsT0phV0NiQ0IxOERpdXA5ckJ4aC1tSGhqZ3RhRFlDWW5YS3Rjdw?oc=5",
+     "source": "GuruFocus",
      "tone": 0
     },
     {
-     "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGVBRUhCRGJDM1dlUVJYZ0RKT1BtXzI2WGdYMHpkRWx5SGpSQUJIcHJnN3FXZ0tITmhLV3R2bE5pSS1Ha1BVV2tlRnBVUi1YSmh1VVhwVVNDektleERFSy1JQzl3ZnVIRU5ubVE5S0l3VEFIb1lxcmdGSnVIbklfVVI2TVZ6ZXNlNDhMbERxSlRxbWVFQlBUdkJoN2p0NmllWXhHUE1B?oc=5",
-     "source": "Yahoo Finance",
-     "tone": 0
-    },
-    {
-     "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?",
-     "link": "https://finnhub.io/api/news?id=13c13528631454cace700a72468585aa2a1854eccd3ed069042e7fc8aa4bacf2",
+     "title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+     "link": "https://finnhub.io/api/news?id=1b975085a13d521df84378eefca703a93da20a537d385cf08c042b4bd8d4ccbe",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Microsoft (MSFT) Stock Still Looks Like a Bargain Despite a 52% Run - Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVPUWpDTTdRdzUwQ2dtd0FmQ1JGS0RNajVmbDBaQnFrMTlWSmRubXdPTkpleUZyN2J6cDVOM1Jrb01HVXBjRTlJUWl6RTFBUmE1RzVVQXVqeGhubFczZ2FhcDdiQ2dpaEUwcU50THVJTjlFV2hUQ3lzYnh6aTJCZTVpamNTbG9QR3RQa3czWm9mZ2FvSEUwdnM3MXQtS1l3QWdqbHd1eG1mUzV2UmJ1TUJjQVBveWNVc2F1MWZ4N3plQ0szbHdJ0gHMAUFVX3lxTFBWd19OQ0tGdXNxS0xGMVdyS25NV3VDNWV1SzNoTDRTM1NaRUgzREJ3QmZxak1wTEZxdUpnMXFDU3Q4RVBvYUkyd2lYS1JpcUpJeWpfUGZDMEVzZ0Z2OVRKc3lObFI5amJVa21lb01TZUtaOWszUjI3NmFoU1JiOU05YUYxeGZLUVpYdW81Y0t5TXZzWWVTM0phSmtWbk91ZC1FNVZfelFXc1UwM3NWazRaV29ZUDZWR1Mwa1ZpVGNSY2VxaFFwUVpqaHdCeA?oc=5",
-     "source": "Simply Wall St",
+     "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+     "link": "https://finnhub.io/api/news?id=46db7dc8cb0101f94cdddc678e2a4d2ba27131acc4b18102d0cda4287a7687fa",
+     "source": "Yahoo",
+     "tone": 0.8
+    },
+    {
+     "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+     "link": "https://finnhub.io/api/news?id=ceb670cb998d788b6a1ef1ceae784a3075487bdc6f71a7413d5c9041c830491f",
+     "source": "Yahoo",
+     "tone": 1.5
+    },
+    {
+     "title": "MSFT Dec 2026 387.500 put (MSFT261231P00387500) interactive stock chart - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FQ3BzeGNDZzBQSGNSMzh3cjBfbmFfLTh1UzdndXJKQXd4QTdISVNIU25PY1Rzc1UxMG5BODF5UUJLclRQZXdiT0NqMEEyemJkR05FTTNrRXRjb3h0S29DN3pZZjc0NEwzbTJuWFFn?oc=5",
+     "source": "Yahoo Finance UK",
      "tone": 0
     },
     {
-     "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-     "link": "https://finnhub.io/api/news?id=8c56027833d9eb6d578c7a1c7b5abf450847c98aeb9cc3b3b9a7d4452072a5d6",
+     "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+     "link": "https://finnhub.io/api/news?id=95108bbd157895c2baced7a438ef53d0d48c7fb4893ebbb726a62e69f4ed7f24",
      "source": "Yahoo",
-     "tone": 1.2
+     "tone": 0
     }
    ],
    "errors": {},
@@ -257,8 +251,8 @@
    "ticker": "NVDA",
    "name": "אנבידיה",
    "direction": "neutral",
-   "confidence": 51,
-   "score": -0.0,
+   "confidence": 59,
+   "score": -0.6,
    "alert": true,
    "signals": [
     {
@@ -266,12 +260,6 @@
      "weight": -1.0,
      "source": "https://www.tiingo.com/NVDA/overview",
      "agent": "מסחר"
-    },
-    {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (12 מול 1)",
-     "weight": 0.6,
-     "source": "https://stocktwits.com/symbol/NVDA",
-     "agent": "רשתות"
     },
     {
      "text": "3 חברי קונגרס דיווחו שקנו אותה ב-45 הימים האחרונים",
@@ -292,9 +280,9 @@
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (157 כתבות ביממה, בדרך כלל כ-28)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (167 כתבות ביממה, בדרך כלל כ-27)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEdzVzZBcy12TzNpdzFCQVcyQ0pBakJFREJrUS1Yd0JpdVBSWHZYd3FyQXhLc3MzZFVBaVV5cTROdHRXRTN3NDd1WTVCUHQyOVl0RWJWcU5ubWQyWUNMSjNYS1Y2TlNldTFPTFJBQkducDBrRnA2TnhMQ3hTQk5SRW1wVER1Q3djNk4zeWlvYjVBQk1LMjhyajFGYmx2OXFr?oc=5",
+     "source": "https://finnhub.io/api/news?id=df487d04ee7052437894d006b99f549eb7d65c62f7b576f3e4134c6ecf91626c",
      "agent": "חדשות"
     },
     {
@@ -316,46 +304,46 @@
     "chg1y": -26.8
    },
    "news": {
-    "news_24h": 157,
-    "news_per_day": 28.5,
-    "tone": 0.09
+    "news_24h": 167,
+    "news_per_day": 27.3,
+    "tone": 0.11
    },
    "headlines": [
     {
-     "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEdzVzZBcy12TzNpdzFCQVcyQ0pBakJFREJrUS1Yd0JpdVBSWHZYd3FyQXhLc3MzZFVBaVV5cTROdHRXRTN3NDd1WTVCUHQyOVl0RWJWcU5ubWQyWUNMSjNYS1Y2TlNldTFPTFJBQkducDBrRnA2TnhMQ3hTQk5SRW1wVER1Q3djNk4zeWlvYjVBQk1LMjhyajFGYmx2OXFr?oc=5",
-     "source": "Yahoo Finance",
-     "tone": 0
-    },
-    {
-     "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-     "link": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
+     "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
+     "link": "https://finnhub.io/api/news?id=df487d04ee7052437894d006b99f549eb7d65c62f7b576f3e4134c6ecf91626c",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Your 'Safe' NRG Stock Now Falls With Nvidia",
-     "link": "https://finnhub.io/api/news?id=f0968104fc698b5c3a9e9661b9ab9b29eed1ef6e6105f86547e1fac93b50a827",
-     "source": "Yahoo",
-     "tone": -0.7
+     "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5",
+     "source": "Seeking Alpha",
+     "tone": 1.2
     },
     {
-     "title": "BC-Most Active Stocks",
-     "link": "https://finnhub.io/api/news?id=57815b0f039ac5008317e1c78ac9ad0fcf6822dc361c7a5c33fd681d6604a1bd",
+     "title": "In 2026, geopolitics took a front seat for investors",
+     "link": "https://finnhub.io/api/news?id=15327f59090c459686855f84f84cf56349134d1e404e62052dfce29c758be2ba",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+     "link": "https://finnhub.io/api/news?id=05c9baaa55f3ee6e27ec51e49440fe63041e554a15d4b92ea9a965a22191b6cb",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Is Nvidia Stock a Buy Below $145? - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5",
-     "source": "The Motley Fool",
-     "tone": 0.5
+     "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+     "link": "https://finnhub.io/api/news?id=46db7dc8cb0101f94cdddc678e2a4d2ba27131acc4b18102d0cda4287a7687fa",
+     "source": "Yahoo",
+     "tone": 0.8
     },
     {
-     "title": "Micron Is Staring Down Its Longest Losing Streak of 2026 While Analysts Defend It—I’m Buying",
-     "link": "https://finnhub.io/api/news?id=7002824acd09d1251e5e7970723a5a2ac8e5993bdfe5e777c304a5a5dd3ea65c",
+     "title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
+     "link": "https://finnhub.io/api/news?id=bc713da0e9708db770d39ba888fb3f7e69833d923b802974d2206a8077fda961",
      "source": "Yahoo",
-     "tone": 0
+     "tone": -1.1
     }
    ],
    "errors": {},
@@ -393,7 +381,7 @@
    "direction": "up",
    "confidence": 67,
    "score": 2.0,
-   "alert": true,
+   "alert": false,
    "signals": [
     {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
@@ -424,12 +412,6 @@
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/AMZN",
-     "agent": "רשתות"
     }
    ],
    "price": {
@@ -444,44 +426,44 @@
     "chg1y": 16.9
    },
    "news": {
-    "news_24h": 69,
-    "news_per_day": 37.8,
-    "tone": 0.18
+    "news_24h": 68,
+    "news_per_day": 38.0,
+    "tone": 0.13
    },
    "headlines": [
     {
-     "title": "Amazon Stock (AMZN) Slips amid a Highlight of the E-commerce Giant’s Investments in Wyoming - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFdfYzFNQ0ZZc2w2dWtLWktWNDNEdTZPZ19fZURLeWRfMVoxSGRmdUw4QUZfeVhaZTJZakc2VFc0Z3BhMWxRcWg5S2RUbk5TTXRwV2VBT0xRN0pKYXlJeTU3ZDRsblprTGFZYVE1YXo4QXhOb1RPQllMaE00SS1FOTN2QWo4Y3BCeXRZWkdrLVdiLURYS3ZpVTYxTVBCY29oZ1dacnkzZ19yMFF1T0V2ZFc4ak1KdzVGd3c?oc=5",
-     "source": "TipRanks",
-     "tone": 0
-    },
-    {
-     "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-     "link": "https://finnhub.io/api/news?id=8c56027833d9eb6d578c7a1c7b5abf450847c98aeb9cc3b3b9a7d4452072a5d6",
-     "source": "Yahoo",
-     "tone": 1.2
-    },
-    {
-     "title": "RGA Investment Advisors Outlines Amazon.com (AMZN) Value Creation in AI Application Layer",
-     "link": "https://finnhub.io/api/news?id=2c640ceeb4ce650d53923a42c795664fea0b1078899d7b48fc5309433471040a",
+     "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
+     "link": "https://finnhub.io/api/news?id=2b50f0b563af1064184e71284c59b373e63b4da2f774d9f80acd312b708e7810",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-     "link": "https://finnhub.io/api/news?id=b7e1cce23bcc0dab4acc5cf5bf6d8582181fb18e2f0217038a393ddbdcff6e6d",
+     "title": "Netflix Stock At Half Off Was Never The Bottom",
+     "link": "https://finnhub.io/api/news?id=c4fdf9ccf082f4c3604150bda2cd0c63f004ece381f392417aa378c13da05c7c",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
-     "link": "https://finnhub.io/api/news?id=c1ad773c1d2c408a777ab5304f23e5a65e231665fa4015d2c594a9bd92eab903",
+     "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+     "link": "https://finnhub.io/api/news?id=ceb670cb998d788b6a1ef1ceae784a3075487bdc6f71a7413d5c9041c830491f",
      "source": "Yahoo",
-     "tone": 0.7
+     "tone": 1.5
     },
     {
-     "title": "Who Will Use The 100,000 Robots Made Next Year?",
-     "link": "https://finnhub.io/api/news?id=c26dabd7bdd8872be8dc98de026b2cf2e06b78275843bcd6be33dc5530d7320f",
+     "title": "Plug Power Is Sliding 5% Today and Has Lost 49% in 2026 as It Hovers Near $1. What Will It Take to Get PLUG Stock Back to $1.50?",
+     "link": "https://finnhub.io/api/news?id=a4fe9ef542ec6d6bca39fe86ee8629b2fd36a1d4f00d795cbd07ce5c96924310",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMTRIX0Z5eTJWWDdjZE90UGtUMS1SZnpVSlZXU0tJZHZCMXhsdjJuaXVTZHROVUdndl9acy1LR0JiU0JjdHhheU5hZWNSVGNhNVU4QVBreXotdWFLSUJSb3BSQmtsWFhXMDh0eDROVGtMOWN4S25BaDN5TzFJblZWbHpYR2ZJczYyc252eDgtN3Z4Rk1iSTNzZFd6VDRhZ1BUZnpDRHpvME1MNHZua1JWSDFYWnpNMUlqbm9TcldXUzlQTGFJRmtrQlNPOTI0R19sMHA0eC1kTUpSeFVmajYzYlBwT2NaYWdyN1JkOTZHSQ?oc=5",
+     "source": "The Globe and Mail",
+     "tone": 0
+    },
+    {
+     "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+     "link": "https://finnhub.io/api/news?id=0030e0da9397a4fbba4ab74d722acdbbf250f693cef16e54dfdc62ed5dc0b6e7",
      "source": "Yahoo",
      "tone": 0
     }
@@ -548,9 +530,9 @@
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (135 כתבות ביממה, בדרך כלל כ-35)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (133 כתבות ביממה, בדרך כלל כ-35)",
      "weight": 0.0,
-     "source": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
+     "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhNY05hdlFRem42MlJHRWhIYkJYbnBUVGF6MXZPRzJYa0RDTDNkSVlVdDJhVU5vN3BzSS1UeVlCVnM0cFB3dHBjc2luMXBYdlpmNEhUMmZyWHVfSVQza0FrRXE2YXlIRk5xcy1yc2szZHlacW80Qy1LZTVhamtoRXlNOEp0X1ZmR2RWRlNWbXVkd0xrV2VIanRHYWMyRlM5NW8tUEl1MXc3YUxYWEo2eGZQTDRlaEtsaDJQMjZjeTJMcVHSAcgBQVVfeXFMTWlpMTVnbkpKRnZrTXBHZGEtNmN0WDl1OE9XV0tDNTAxWjdSX1NkeHQ3Zldjd0IyR29ka2YybEw3WXZ2Mm95aUNmMUdlTldtRTdaanQyeW5xUDdiYXVPcURyc1Y0TWx0dVg3YkdNak5qLVpfRU11Vnk3YXd2dnlEVkRhQzBtMkNNNGt2eVFGWkc4bWlVV1JaMUgxaFdSRDhTQWF0VFBybGNZcG92Qkh1Rmg2NGstOWhrRm0wS0pOa3ExdFFwdGNLRXM?oc=5",
      "agent": "חדשות"
     },
     {
@@ -572,46 +554,46 @@
     "chg1y": -9.9
    },
    "news": {
-    "news_24h": 135,
-    "news_per_day": 34.7,
-    "tone": 0.08
+    "news_24h": 133,
+    "news_per_day": 34.8,
+    "tone": 0.1
    },
    "headlines": [
     {
-     "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-     "link": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
+     "title": "Alphabet (GOOGL), What Is Behind The Fresh Attention On The Stock? - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhNY05hdlFRem42MlJHRWhIYkJYbnBUVGF6MXZPRzJYa0RDTDNkSVlVdDJhVU5vN3BzSS1UeVlCVnM0cFB3dHBjc2luMXBYdlpmNEhUMmZyWHVfSVQza0FrRXE2YXlIRk5xcy1yc2szZHlacW80Qy1LZTVhamtoRXlNOEp0X1ZmR2RWRlNWbXVkd0xrV2VIanRHYWMyRlM5NW8tUEl1MXc3YUxYWEo2eGZQTDRlaEtsaDJQMjZjeTJMcVHSAcgBQVVfeXFMTWlpMTVnbkpKRnZrTXBHZGEtNmN0WDl1OE9XV0tDNTAxWjdSX1NkeHQ3Zldjd0IyR29ka2YybEw3WXZ2Mm95aUNmMUdlTldtRTdaanQyeW5xUDdiYXVPcURyc1Y0TWx0dVg3YkdNak5qLVpfRU11Vnk3YXd2dnlEVkRhQzBtMkNNNGt2eVFGWkc4bWlVV1JaMUgxaFdSRDhTQWF0VFBybGNZcG92Qkh1Rmg2NGstOWhrRm0wS0pOa3ExdFFwdGNLRXM?oc=5",
+     "source": "Simply Wall St",
+     "tone": 0
+    },
+    {
+     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "link": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90",
+     "source": "Yahoo",
+     "tone": -0.7
+    },
+    {
+     "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXMyUFR5ZHhmbTJIeE9ueFBaWnViM1lBaER1YngtTXBDQ2oycF9pQ29hTFpPMFY1Q3doNkxxanNGU1U5aE5XRVFfM2xnVHJKTjRpTXlKby1TbjFrVGxuUDcyQnNqUzNhQUluSWk5T25udG1URGtERkFjWXhteFl4YzNlcURXTzVSMmJNM2V4M0t1aE9MVC1VVHdQZklrZXhyTDVsXzY3N1Q4alFWaUFVWFpXS3cxTVVYbEE?oc=5",
+     "source": "Seeking Alpha",
+     "tone": 1.5
+    },
+    {
+     "title": "What Moved BlackBerry Stock On Wednesday?",
+     "link": "https://finnhub.io/api/news?id=12b6d48606baeb595e63b2a0488a48352aae80aeae5b9c1a6c6135353ceb5df6",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-     "link": "https://finnhub.io/api/news?id=f3887e8afdcb3d6b299aa146ac5b30f7c13a6968146c3bfcad012d6e28ec8ff3",
+     "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+     "link": "https://finnhub.io/api/news?id=6baa7ca4c9acb3531245b1b4fc46e6b84eccdadefabc0d5651946a2c2cace24a",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Why Google's Gemini 4 security breach matters",
-     "link": "https://finnhub.io/api/news?id=63e03b574943c926327b3647b55ff0c60916f537b68847aabcf747f4dcf5bfb4",
+     "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+     "link": "https://finnhub.io/api/news?id=ceb670cb998d788b6a1ef1ceae784a3075487bdc6f71a7413d5c9041c830491f",
      "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-     "link": "https://finnhub.io/api/news?id=3d6d94bd7ea7b6ded9b22738894a3e63d2ee9ea0f9b06605b42318877c79745f",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-     "link": "https://finnhub.io/api/news?id=7a769a9ba50567176146ad428ec898546ea4c5bcda51e58b52a1133256ef8e05",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats",
-     "link": "https://finnhub.io/api/news?id=1d232d3cc810822b411d2a862ac95da250dfff0bef93506fb42ae616194a92ae",
-     "source": "Yahoo",
-     "tone": 1
+     "tone": 1.5
     }
    ],
    "errors": {},
@@ -647,15 +629,21 @@
    "ticker": "META",
    "name": "מטא (פייסבוק)",
    "direction": "up",
-   "confidence": 60,
-   "score": 1.7,
-   "alert": true,
+   "confidence": 69,
+   "score": 2.3,
+   "alert": false,
    "signals": [
     {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
      "weight": 1.0,
      "source": "https://www.tiingo.com/META/overview",
      "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (6 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/META",
+     "agent": "רשתות"
     },
     {
      "text": "2 חברי קונגרס דיווחו שקנו אותה ב-45 הימים האחרונים",
@@ -668,12 +656,6 @@
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/META",
-     "agent": "רשתות"
     }
    ],
    "price": {
@@ -688,44 +670,44 @@
     "chg1y": 6.2
    },
    "news": {
-    "news_24h": 66,
+    "news_24h": 65,
     "news_per_day": 43.3,
-    "tone": 0.03
+    "tone": 0.04
    },
    "headlines": [
     {
-     "title": "Meta’s Capex Should Hit About 68 Cents of Every Revenue Dollar Next Year, vs. 20 Cents in 2023 - TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQThzM2FPaVJWakNHWl9ZVnFBWDhnNi1Pc19SamJMWWJadGVTMDQ5ekdGZUc1WVgwZ1YtSThrUm5Ja19ZYnFNbU9wVjNJeEhxQUtOdXVWVm5obTBiV3F1U1hzN0NZdUJaZXBvQTk0XzltQnNGZUd2bGgwREZPZTdjd1d2QWdiTEFvZ0pLbS1MaTRVRmI1ank3djYwVnJQTlRoQ2gxbWpLVUplb1o2ellaZGQzbXRnV2VSanc?oc=5",
-     "source": "TIKR.com",
-     "tone": 0
+     "title": "Meta: Too Much CapEx, Too Little Monetization (Downgrade) (NASDAQ:META) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWQzV2JFNXUzNFpNWU5KUUhSVzdBWE9kYTM4U3FJbDhkLUxhMkhna2lBY0lGX0pYU0dNYU5FM2dUOW9aYzBULW5mS0NNcnNhNXRqZk41UkhRTFQ3NmpRVENiRG5NXzF6aDI0SUtJdUhOM0tBd3lpeVBoQ3ZRRHk2SEszVnpjWnBrYUtoYzFYaGhhdnV2am52aU1n?oc=5",
+     "source": "Seeking Alpha",
+     "tone": -1.5
     },
     {
-     "title": "Snap Agreed to Pay Up to $500 Million, and Its Stock Gained $550 Million the Same Day",
-     "link": "https://finnhub.io/api/news?id=ed40d65ef40826262890b13fd57890d20473a09c322fd9e8756e94a8d8f79a97",
+     "title": "Netflix Stock At Half Off Was Never The Bottom",
+     "link": "https://finnhub.io/api/news?id=c4fdf9ccf082f4c3604150bda2cd0c63f004ece381f392417aa378c13da05c7c",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Anthropic stock is off to the best start of any giant US IPO since 1999",
-     "link": "https://finnhub.io/api/news?id=c1263a63ca8425833788e3b228f036709aeb78b41385c78fa66cfd7e7fa90daf",
+     "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+     "link": "https://finnhub.io/api/news?id=ceb670cb998d788b6a1ef1ceae784a3075487bdc6f71a7413d5c9041c830491f",
+     "source": "Yahoo",
+     "tone": 1.5
+    },
+    {
+     "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+     "link": "https://finnhub.io/api/news?id=1d06c7a4d170c5fc37883b3ddb5090ce74b27716affc215a7ca59f70f4e6128f",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-     "link": "https://finnhub.io/api/news?id=241376b17e198edce8cd62e9d66fef76e67a0b648a0a9719777f5c5acf65c99e",
+     "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
+     "link": "https://finnhub.io/api/news?id=c788435e88686e02fde45b104f5ce9b2e0cb51a9ca0da1a02a594d7c996278b6",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-     "link": "https://finnhub.io/api/news?id=8c56027833d9eb6d578c7a1c7b5abf450847c98aeb9cc3b3b9a7d4452072a5d6",
-     "source": "Yahoo",
-     "tone": 1.2
-    },
-    {
-     "title": "Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges",
-     "link": "https://finnhub.io/api/news?id=f0feb8e6824adf14f525ca486c935b8f8c21f4ad6ef8ff43723552acf6abc3de",
+     "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+     "link": "https://finnhub.io/api/news?id=95108bbd157895c2baced7a438ef53d0d48c7fb4893ebbb726a62e69f4ed7f24",
      "source": "Yahoo",
      "tone": 0
     }
@@ -763,8 +745,8 @@
    "ticker": "TSLA",
    "name": "טסלה",
    "direction": "up",
-   "confidence": 55,
-   "score": 1.0,
+   "confidence": 63,
+   "score": 1.6,
    "alert": true,
    "signals": [
     {
@@ -778,6 +760,12 @@
      "weight": -0.7,
      "source": "https://www.tiingo.com/TSLA/overview",
      "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (9 מול 3)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/TSLA",
+     "agent": "רשתות"
     },
     {
      "text": "2 חברי קונגרס דיווחו שקנו אותה ב-45 הימים האחרונים",
@@ -810,46 +798,46 @@
     "chg1y": -14.7
    },
    "news": {
-    "news_24h": 62,
-    "news_per_day": 40.2,
-    "tone": -0.11
+    "news_24h": 67,
+    "news_per_day": 39.7,
+    "tone": -0.05
    },
    "headlines": [
     {
-     "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles - Barchart.com",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX05KMUZxb1h5VWFPbnNEU3NPMjhUVmxwUnB0amFjSW1wbVBnNDY5WmxKTkNrWF9BZ1B3TDJjS0hwOUNQWHhtTU5hX18yT2VKTmh5cUZRYkZhaG5ZUVRsZ2l0ODVsWjZ0RzVLT01Wc1lYSk9RQ2NVZHhCWlRxYjhneHltazNWUF9QeVNvdUlfSnhEQm11NF9fV3Nra1pZZDFfbkhkRFczT0dQdFBDNFJ4TXRteHpmMHNVNmhWVi1XQ1E4ekVuYmVNOFB5Y1NWMDJGTXQxTVdSclMwVnJlMkltNmg5SFRuYWVhNllN?oc=5",
-     "source": "Barchart.com",
-     "tone": -2.1
-    },
-    {
-     "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-     "link": "https://finnhub.io/api/news?id=f3887e8afdcb3d6b299aa146ac5b30f7c13a6968146c3bfcad012d6e28ec8ff3",
+     "title": "Tesla debuts Optimus V3 in action",
+     "link": "https://finnhub.io/api/news?id=27c25bafad20a7f566039197a36d40b3176d65c5aa1a928bef4dfdbb19dba1aa",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That’s Bad News for Ford",
-     "link": "https://finnhub.io/api/news?id=424325b7101cfdc863e56ff82d63f217bc9b49686a053ae7df75e8ca3369ddda",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Lyft Stock at 8 Times Forward Earnings, With 21% of Shares Shorted: Buy the Dip?",
-     "link": "https://finnhub.io/api/news?id=d08cf48d422b5e20f1f5ee9754b6d4d0c1720cb6ff307ffdc096b5140f6f696f",
-     "source": "Yahoo",
+     "title": "'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026 - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekFIM2dSdXhHUm5rZVUzeUNwQk5OWnZGd2d1YTdnTnRsc1AzZi1JN2NDajFGeXVMcTljeGdYQzV4US1qODJSQjNHMGJOTE9uRU1lT2xUbi1hOHNyXzBHSkk2dGhyQ2VfNkdRYnk2V0g3cWx3RzFTV1ctdXlCV0ZaZzJKblFidGVJZmR5MVMtM3hkN01NRDNMWW9tN3Y2OVJUVXAwOEhXWmFYbGpwS25qbVUya25ZZ2V6bUV4dzAzWm42clZONzhJRVdUbUdXQ21uSkxFcEREN0tHUXREVE5GVmFmLVpLNnI0SjVMZkcyNkgzRnZGVGJQN244TU1RWGVjSTFtag?oc=5",
+     "source": "24/7 Wall St.",
      "tone": 0.5
     },
     {
-     "title": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
-     "link": "https://finnhub.io/api/news?id=e4333047515961462d090df810b83d914229ef84a4e6e37be1d80a2df793ef9b",
+     "title": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early",
+     "link": "https://finnhub.io/api/news?id=0d4e18abeaa7e91351195157f5558d9a1581730be60128d697f146f20e808ad3",
      "source": "Yahoo",
-     "tone": -1.3
+     "tone": 0
     },
     {
-     "title": "China Knows How To Sell EVs. The US Doesn’t",
-     "link": "https://finnhub.io/api/news?id=83b883d8d189f58757733f2d8bbe67bdebbfcd74554b680a20afc348b6ea4c2c",
+     "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla",
+     "link": "https://finnhub.io/api/news?id=6cc9eec913052590f068e93e60085d5328ac1165b1add02d14c9c78471c20aa2",
      "source": "Yahoo",
-     "tone": -0.5
+     "tone": 0
+    },
+    {
+     "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+     "link": "https://finnhub.io/api/news?id=95108bbd157895c2baced7a438ef53d0d48c7fb4893ebbb726a62e69f4ed7f24",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+     "link": "https://finnhub.io/api/news?id=605b1a0a23cf70ca6fa7d0bd6f6d945af35c0ef93161e1d4d91acf8cf489158b",
+     "source": "Yahoo",
+     "tone": 0.5
     }
    ],
    "errors": {},
@@ -884,11 +872,17 @@
   {
    "ticker": "AMD",
    "name": "AMD",
-   "direction": "neutral",
-   "confidence": 60,
-   "score": 0.7,
+   "direction": "up",
+   "confidence": 57,
+   "score": 1.3,
    "alert": true,
    "signals": [
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (8 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/AMD",
+     "agent": "רשתות"
+    },
     {
      "text": "3 חברי קונגרס דיווחו שקנו אותה ב-45 הימים האחרונים",
      "weight": 0.6,
@@ -920,45 +914,45 @@
     "chg1y": 119.7
    },
    "news": {
-    "news_24h": 46,
-    "news_per_day": 35.7,
+    "news_24h": 50,
+    "news_per_day": 34.8,
     "tone": 0.05
    },
    "headlines": [
     {
-     "title": "AMD Dec 2026 492.500 call (AMD261231C00492500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83dUY5T3ZsdXZoVWVSVGxfemRwZlBsOU9yMl9xTGwxZmdqZDNUcFBWdXBiVTlHakhGbWFPcmFkTGJJYld5WXJBUFVFLWtUajZWS0tReVg5RnY1ejEycmFRTEI0V0g?oc=5",
+     "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGlrSEFSR0d4XzI3dHRYX1RpSmZrT0w2dDRHYnJqR2dzZ0pOWVlSMHgzY1ByY3kxMWEyUXdBNWtRYWk4VGFlQ3l3ZV9uOV90VFVDQUdmRzJUQlFDZDBILWlKN2lrclZJRjZRVUJ1RFJnUHh4SjZRdnYxRDZNVmpLTTlteVFwa1RZUVF5cFc3R1RTUTV0V1VsYmR3?oc=5",
+     "source": "The Motley Fool",
+     "tone": 0.5
+    },
+    {
+     "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+     "link": "https://finnhub.io/api/news?id=936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "AMD Stock Down Over 25% Below Its October High: What's Going On? - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGlYd3Vfdmo0aTNBLWNTaUFfNXFfa2ZlU2dTX0hOX0RDTFdVa1BpNExjQjExYWtrWmV0QUdScnJfbW5jSTI0YjV0NVlodXdPN2NzRmw1ZC10bXFSUTdHbHp1dWVKeFcta1FuMzhxSUhCdmJaQ2NLNDNLTE1kQzd0eG8weDUyOWJ6dFFZVnZ4WUdyQjFhZkVXQ2lyVXNXY0dfcS1YamQwMFpwbHNCX3dPNDNWTXZWanllY0hsRg?oc=5",
+     "source": "Benzinga",
+     "tone": 0
+    },
+    {
+     "title": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkpWRFRibjhFRmd1OS1EeF9qcnBEa1BacGp6Q05pZ2hta0t4VmMzaHhlaGhEdkNsM0FTM0dqR3BkQUtWcDNaa3ZBLWpqOFVWT0NyVFRRZEJJTE9QYnZzNHpSdkxfckZuaFJsV0RCQVhnOXhuZEJ5cWlzNC1Cc0poRFI1bTJpUHRISzNudHhpQm5EQmw0T1E?oc=5",
+     "source": "Yahoo Finance",
+     "tone": 0
+    },
+    {
+     "title": "AMD Dec 2026 482.500 call (AMD261231C00482500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52eTc2V0xFLU8zQXpfXzlfUkFRVkhiLVRkMHE3ZmZqd1dBVldpdHdyeHpPaG8yQnFjaUctMUctSE1CNXpvek5YRFdnZFhkcGUxUHVZeGZFM1lZeGNEYzJrc1BDMHY?oc=5",
      "source": "Yahoo! Finance Canada",
      "tone": 0
     },
     {
-     "title": "AMD Dec 2026 497.500 call (AMD261231C00497500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOVFAzSkpxWWZGYk9oV1pYQmdHTlFmUFU4QlQyTzZvN2F1U1ZjR1NNYy1VcG5salotcXBxRTU3ZnlCQzlkdDh4ZEZNcHk1QktmbmladTlTMXhFSXI2MWoxOHY2NnM?oc=5",
+     "title": "AMD Dec 2026 487.500 call (AMD261231C00487500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1V1pncURFSHZHODFMX2tDQnFJbnJnM0V3R2hzV2V0bTdYbjRKMzIxNTdLYzVHazVXVDZrT1l4SVYwOE82UEtmQTNNMW53LWlNbXVKc2o3T1UtMHd5bWlPblJqZWE?oc=5",
      "source": "Yahoo! Finance Canada",
-     "tone": 0
-    },
-    {
-     "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-     "link": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-     "link": "https://finnhub.io/api/news?id=7ddfecaad07a94f86f59ab7eb8dfff18d0eb656329476e89055489718c1dee3e",
-     "source": "Yahoo",
-     "tone": -1.1
-    },
-    {
-     "title": "3 AI Stocks That Could Double by 2028",
-     "link": "https://finnhub.io/api/news?id=14da2b1c570a2bb30fead8e5dc662ec16bb825fd39449f1ec2cc1a3701454647",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNTlpvWTVYaHMtRmpuZGRieWJ1RGZWNms1TmlnM2k0SG52dS1zY25NYUZBZTlUNmtwcTJyOHVpTHhxWXNCclZlcHZXWm96SHFXSnUzdk9YbGxEd1VfNXVSUm02SFBtWEh5Q1p3a2VBVWRUOVo3Z0JUbTM4d3B1WXo2Y2hhZTllZWFBQ2syQ292TkZhRkRBLUxMcEYxZVlYNExyU203S2VncmhSckI0UXJObEhJZnQ2SC1VbkpURFhXSjBmclExSmtnaW02Wkx5RW12Snl2QVFMdUF6c0NxeWNRcUFUTnJVQ3E4TFo3UFNMaUV2cFJOZGZSQTFicE1WaTktZ2lYQi1CMWtURm8taHI1RG4yTU9qUWl2WDdHMUVlNTNjal9MOTNGMzF3MFdjU0VsNDQ0OE0wdzZKUGVibk5YMXFfZzAwNFBiZGUxVWFPQQ?oc=5",
-     "source": "The Globe and Mail",
      "tone": 0
     }
    ],
@@ -994,11 +988,17 @@
   {
    "ticker": "NFLX",
    "name": "נטפליקס",
-   "direction": "neutral",
-   "confidence": 62,
-   "score": 0.4,
+   "direction": "up",
+   "confidence": 55,
+   "score": 1.0,
    "alert": false,
    "signals": [
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (12 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/NFLX",
+     "agent": "רשתות"
+    },
     {
      "text": "חבר קונגרס אחד דיווח שקנה אותה ב-45 הימים האחרונים",
      "weight": 0.3,
@@ -1024,11 +1024,29 @@
     "chg1y": -33.6
    },
    "news": {
-    "news_24h": 17,
-    "news_per_day": 14.5,
-    "tone": -0.02
+    "news_24h": 12,
+    "news_per_day": 14.7,
+    "tone": -0.07
    },
    "headlines": [
+    {
+     "title": "Netflix Stock At Half Off Was Never The Bottom",
+     "link": "https://finnhub.io/api/news?id=c4fdf9ccf082f4c3604150bda2cd0c63f004ece381f392417aa378c13da05c7c",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "Netflix Stock Slips 1.19% as Burry Warns on Content Costs - JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnVsSVdxY0ppWC1hNjhMaG9GX2pIdTk4U25aZWI4WDNTZkp0ZnJ1NHUxVUpDQWNXMkVaUGJHLXVJSWVlS1dNODk3QzIxSnF4RTM4OUp4RGQ0Y0NTa1FuOTZLeXFWUHR0UUplVnZZZlZ0TEpnZjctWU5HVUltS0xKVDEyNDB1czdpOVhzQUV3UV9QX1UxbERRTUwyRG41N1lLV0VDMmxCSVFlMnpqNUY3OFk5QkNQQQ?oc=5",
+     "source": "JournalArta",
+     "tone": -1.1
+    },
+    {
+     "title": "Record NFL streaming audience defies lawmakers' claims against paywalled games (NFLX) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3pDamkxNlltUG1vWU85NXAyZDRxQ1ZUQXAyeUlDaDEwT1gzYk9UZzhwV0ZTNXIzZHN3LWlYWUxMd1FVeEZCLTFPTUpTdUU5eFVSQ0xmUGxqMkdYSUU5WWdabUpyekxtQUlFaEJkYktyR2cyM0tvQzYxRVU0dWtGeGJHLWNlQWJiNzcwcU9ibUFGXzJ4YXA4YkdzaDhhMlktY29tRV91aDllV1J4Ykg5d3Itam1Bdw?oc=5",
+     "source": "Seeking Alpha",
+     "tone": 0.8
+    },
     {
      "title": "Netflix (NASDAQ:NFLX) Stock Edges Lower Premarket as Futures Slip Ahead of Fourth-Quarter Report - kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUx1VFpqeS1RWEdnTHdmRWw2M2ttVTRMdXRBTnh1SEVTZkIwckEzaFZxV01rZ2pZa0FPbXFORXhBY3U2NXN2d1QzV0Mwclk1YVVfRVdFdHA4SzVPRUZGUmJIcGZEdnNGLTl4ODVsbkxPeGY3aVd4MWpHS3J6N1NtS1BRc3RkUEJ5cDVNeVNHTDNuUk5UYk14TzhqSjFkdVRyREZtcW00bEh2TGFFTHZyZUo4cGNJeTVoOTF6Ull4ZzJpVmhMSVE?oc=5",
@@ -1046,24 +1064,6 @@
      "link": "https://finnhub.io/api/news?id=d0c6ad3767a49ef232da33b35c0a71cefd8d65d8d548d6a7f529cb5bc132a173",
      "source": "Yahoo",
      "tone": -0.30000000000000004
-    },
-    {
-     "title": "'Netflix And Chill' Doesn’t Apply To Investors For A While (NASDAQ:NFLX) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDBEODc4WUhTcGhKT1FKbVhWdTJraFZiVHVJUlFlTUU3ZTBDeTRSUXBUaFlsbmVpSHJxM1RyWWZ0ODhpR3poRi0xMG91Ync2d2J5emxzU2hUb3RlbkprME9JbDlXeDlSQVpMbTZ5SjJvRHkwZk1jeWVrTjFyT0kteEVLMzh3VVZqT3dvTHdGT0xPVzJQUlBZOV8wcE8?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
-    },
-    {
-     "title": "Netflix Makes NFL History with 36 Million Christmas Day Viewers — but NFLX Stock Faces Warning - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUpKa09DSXdmWEJhSTZTRnhIUnJoOFN1d1lFWEpEMEJsaWdMNXRxWFYyQVRtRThyRW0waTMyY1NGZENBNXd4U1QwbTRIUzZxUUFIZG92dDY5V2FxcEhQWURrNGNlMmlBTEVtQ2pCNmJtcHdxV1U0V1N6ZmVXNWRiaTVId1NXeTB6VkRqbVFveEJ3M2h2cGlQbE9xSENWMmo2M2UtcUtIcnhIblp4VkxvN0daVTc0QU4xNTM0VE9uNA?oc=5",
-     "source": "TipRanks",
-     "tone": -1
-    },
-    {
-     "title": "'Netflix And Chill' Doesn't Apply To Investors For A While",
-     "link": "https://finnhub.io/api/news?id=b45ec26e563d429dbb8409a81c85cfafc22afb7e0b806f915137df4ec07f68cf",
-     "source": "SeekingAlpha",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -1140,46 +1140,46 @@
     "chg1y": -2.9
    },
    "news": {
-    "news_24h": 33,
-    "news_per_day": 22.8,
-    "tone": 0.07
+    "news_24h": 28,
+    "news_per_day": 25.0,
+    "tone": 0.09
    },
    "headlines": [
+    {
+     "title": "JP Morgan Chase & (JPM): Structured notes tied to J.P. Morgan Multi-Asset Index due 2034 - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlZiT0YycWRfUG9HTy1JNEJXaHpSMTJ3VVliX0JjUmM1bGJMWU9WWGxuUE1RcW9EcE8wN09KWmNqYkpZQlF1TlpXR1IwVE8zNUg2NGx0ajY2TjdyZlpHeDZKRFAtZWhac3BZaHpYR3RQNnUwU2otbkctMTlwcUpFcWhORDVFbnp4a1Uxd0ln?oc=5",
+     "source": "Quantisnow",
+     "tone": 0
+    },
+    {
+     "title": "JP Morgan Chase & (JPM): Structured notes tied to S&P Global 100 index maturing January 2034 - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTlPQ2JDSkhoZEJ0cG8xNXBkMG5VMWktZVJBOWc5UGNxUXhGV3JlOERnempraGE2QUZSdU93ZFRBdDhKcnFYX0xxSlJBdjQ1aS1iSldWejdIaEpkanZsLWJGcG9fMGJsT3BjRzkxejRST0NPMjc5OFBCdTB1SXA3X3NQc25VSE5reVg3MV9R?oc=5",
+     "source": "Quantisnow",
+     "tone": 0
+    },
+    {
+     "title": "JP Morgan Chase & (JPM): JPMorgan notes tied to three indices, 5-year term, principal protected - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzJablVJU0t5RDVLamJlOS1oUk1GMjR1aDg3SDFqRWY4TGJXbmxqbHVHV19vUGlua3hxdVZ2RUdSN2QzZk00X2loR1NSdVYyYk5BSFVWa2t5blV6LWp2bFptM2U4b20xT0MwcXYyRDVUWG11MlJwQ2Z0ZHJ1MS1GWDBBakxTZw?oc=5",
+     "source": "Quantisnow",
+     "tone": 0
+    },
+    {
+     "title": "JP Morgan Chase & (JPM): JPMorgan notes tied to Nasdaq-100 Tech and Russell 2000, maturing 2030 - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREFLdXBlOHB5Y21vZ3RieGVqbXhFV3h2M09GNjZEcHRnTFRJcnFLbExWWmxQRnpPZHZONXp3dWNmOVFNTmQ3dW1RUThhdHJhREcwRTAzVXg5NjJQbFpMZjFmeURrU2o5VUUzVzVmVDVKUHhMVlc1dWx4OXA1eW52WnpDTlpDY0ZzNFN3?oc=5",
+     "source": "Quantisnow",
+     "tone": 0
+    },
+    {
+     "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+     "link": "https://finnhub.io/api/news?id=3784e782bbc6d43c4181a8fc2471f79136f30db662a1439db2b600c21456e71e",
+     "source": "Yahoo",
+     "tone": 0.4
+    },
     {
      "title": "JPMorgan Announces Estimated Cash Distributions for the JPMorgan ETFs",
      "link": "https://finnhub.io/api/news?id=5055edf66eebc46eb38010e884d8a7036011e3c4b8be165911a10e2d31c4f10a",
      "source": "Yahoo",
      "tone": 0
-    },
-    {
-     "title": "JPM: SEC Form FWP filed by JP Morgan Chase & Co. - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcUpZMzhubDRDYzNMZk8xcVpSengtVG1jZzFodlRFcDdDbldRYkhFd2lZV0xZSVBYVGRHejcxZFpOdTZYQ0dTemJrZmlDS2M1SXFfeFR1ZXZVRGRLcVpESkpscEdWZkxmbUVsbThwTmdGX3BkNWQ5LWpXcUQzbld2ak91SnkxVzBheGt3?oc=5",
-     "source": "Quantisnow",
-     "tone": 0
-    },
-    {
-     "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: NRG, Truist, PNC and More",
-     "link": "https://finnhub.io/api/news?id=9c863d6ad3e1eaf9b9227050bcbefcfc7d91ee29bbfec5234b5ddd87ac22cb02",
-     "source": "Yahoo",
-     "tone": 0.4
-    },
-    {
-     "title": "Visa Or JPMorgan Stock: Which Should You Buy?",
-     "link": "https://finnhub.io/api/news?id=60cee6bf2237733fb3153a82889fadd0da9342c5da3f64613050652f9eec12d8",
-     "source": "Yahoo",
-     "tone": 0.5
-    },
-    {
-     "title": "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027? - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmpIeWxhTDQ0d2hZbDE2Y3FfSWtLdVpmallfa0FnbHFsckVNZTlsSFpjNnBoVTNEcGE1ZWhMVE5fcWpEaGlYZEJ2V1h3WnR5enBkZXJ0Q2JVWHQyX0pIM1E5YV9sVkpjR3kwcjUwOTdXMFg4QjBWcHM3aGM4Y2Rjam5iOEk1ZGlTdFNYeUNtdkZSdzYzMEtFMEhIbno2RGNubTZNSEJoamlaY3dranRKWTNUWHNzZ01GSXc?oc=5",
-     "source": "TradingView",
-     "tone": 1
-    },
-    {
-     "title": "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027?",
-     "link": "https://finnhub.io/api/news?id=0e62c5f0e448a7da1f6fe57e2df8678ca178d3a19d21384152bf54a50e73f45e",
-     "source": "Yahoo",
-     "tone": 1
     }
    ],
    "errors": {},
@@ -1214,16 +1214,10 @@
    "ticker": "XOM",
    "name": "אקסון מוביל",
    "direction": "neutral",
-   "confidence": 61,
-   "score": 0.75,
+   "confidence": 59,
+   "score": 0.1,
    "alert": false,
    "signals": [
-    {
-     "text": "החדשות עליה ביממה האחרונה חיוביות",
-     "weight": 0.65,
-     "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazExc3BITUxxSktxVU5ZVzd3T1ZMM1hPNzNDRFVCd184Q1lrOHQ0Q2ozVmdtNTNKZjJWdG9hY1hFWUNzV3ZOejNBNjlhS1RUc1pPZXR5OHZFOFY3dGlfUzJZNUV2UzZfZG9RMXNTRWlnbUdxVGtmYlZHZVV4dlZQeXVSLVd2ZjRGNzlXX0puQjR4Ukg1S0hxS3NQWFFHYnhRYjRKRGxkejdGWmFabERTQ1JDOVlKWGJ6el9TOWdtNHdDbUVoM1BFWVhLTQ?oc=5",
-     "agent": "חדשות"
-    },
     {
      "text": "חבר קונגרס אחד דיווח שקנה אותה ב-45 הימים האחרונים",
      "weight": 0.3,
@@ -1255,46 +1249,46 @@
     "chg1y": 37.3
    },
    "news": {
-    "news_24h": 11,
-    "news_per_day": 10.8,
-    "tone": 0.44
+    "news_24h": 17,
+    "news_per_day": 10.5,
+    "tone": 0.35
    },
    "headlines": [
     {
-     "title": "ExxonMobil Advances As Oil Benchmarks Eye Biggest Annual Gains Since 2021 - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazExc3BITUxxSktxVU5ZVzd3T1ZMM1hPNzNDRFVCd184Q1lrOHQ0Q2ozVmdtNTNKZjJWdG9hY1hFWUNzV3ZOejNBNjlhS1RUc1pPZXR5OHZFOFY3dGlfUzJZNUV2UzZfZG9RMXNTRWlnbUdxVGtmYlZHZVV4dlZQeXVSLVd2ZjRGNzlXX0puQjR4Ukg1S0hxS3NQWFFHYnhRYjRKRGxkejdGWmFabERTQ1JDOVlKWGJ6el9TOWdtNHdDbUVoM1BFWVhLTQ?oc=5",
-     "source": "Benzinga",
-     "tone": 0.7
+     "title": "(XOM) Exxon Plans $1.9B Hydrocracker at Beaumont Refinery - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUJIU2NRX3RtQ2l3YXc4all4clBOSWp4anFPMmRUV01qSFdiYTlHMXZKd2dXcGxYWnVScERxSExNc3VycW5lOVBhSjVocHZxR29wWVV6YTdwQ3BDLVNXTDN3WlVVaWxyMVNrek9Zd1V5aEZpMkJYQ05PWEJSajRzS2ViQWppZVRpSUFhdUpnVmsyS05NSzBF?oc=5",
+     "source": "GuruFocus",
+     "tone": 0
     },
     {
-     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-     "link": "https://finnhub.io/api/news?id=9ef2a76b6b92b00d7054cd16111e416c9fc473dbd4adeea3eec298d1d98b722e",
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "link": "https://finnhub.io/api/news?id=de1677a90404157e0a6015b6962a2685b8baa86dbad28cd8e375cf96d0ff9677",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
-     "link": "https://finnhub.io/api/news?id=49c41bf929c081b6c9b7b1382a36e8a722248f54a4eadb34fefe4aa5a51ac5c0",
+     "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
+     "link": "https://finnhub.io/api/news?id=dfdca3b2d93bce4caf3053f0154355c23cef6ad33da1b937da099555b8778ad1",
      "source": "Yahoo",
-     "tone": 0
+     "tone": 0.5
     },
     {
-     "title": "Exxon Mobil Corporation Stocks - Oninvest",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EQ3dvWk9MUTdvZElEZnl2TC03R1FDUjFiYjJSTzBSTk9YNVFnTWEyUEc3WTZrcFphUkRqZmtnXzlkWmN5MDM1bWZ4RlZPQXh0anBrdlFaUnBreFRGRUYweFpR?oc=5",
-     "source": "Oninvest",
-     "tone": 0
+     "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
+     "link": "https://finnhub.io/api/news?id=b4d88fe4c3484689a5cc1f8a9cd544fa8335e70ed101faeebc4025e8cb262436",
+     "source": "Yahoo",
+     "tone": 1.3
     },
     {
-     "title": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
-     "link": "https://finnhub.io/api/news?id=d1a5530bca41fd06552a1d83ea9cc68e324819b1402b246689fd211f67eb3994",
+     "title": "FuelCell Energy Slides 4% a Day After Amending Its CEO’s Contract to Boost Severance, Extending a 34% One-Month Plunge",
+     "link": "https://finnhub.io/api/news?id=181fed9e43311203a5228fd3718c7664c5e8293cebc9418bacfe718c02b0b6c8",
      "source": "Yahoo",
-     "tone": 0
+     "tone": -0.5
     },
     {
-     "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-     "link": "https://finnhub.io/api/news?id=d3c1020bd2ceaf8d1f58792bf98f966c291cb7e39be4fa4777b9f562a02eef2b",
+     "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+     "link": "https://finnhub.io/api/news?id=3784e782bbc6d43c4181a8fc2471f79136f30db662a1439db2b600c21456e71e",
      "source": "Yahoo",
-     "tone": 0
+     "tone": 0.4
     }
    ],
    "errors": {},
@@ -1364,16 +1358,34 @@
     "chg1y": 37.7
    },
    "news": {
-    "news_24h": 15,
+    "news_24h": 17,
     "news_per_day": 14.2,
-    "tone": 0.39
+    "tone": 0.21
    },
    "headlines": [
+    {
+     "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+     "link": "https://finnhub.io/api/news?id=b9ce2e0f848a460360b087a5088e0ce194015bc8573f10aca5468235d93428a2",
+     "source": "Yahoo",
+     "tone": 0
+    },
+    {
+     "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That’s a Big Problem for Corporate Profits.",
+     "link": "https://finnhub.io/api/news?id=a40ea65d785a698cc7f771e218e34198248c383700d6456d07a1e2c79147149a",
+     "source": "Yahoo",
+     "tone": 0
+    },
     {
      "title": "KO Stock Dips as Options Traders Lean Modestly Bearish - GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVY2NHZGdFZ1ejZrbDhITTFfTmlkcDhkRlFHcHJCNnJhUUxXZ095d3gxeV9Fb01PSS1MSEhHYV9NT201Q2MybE0zcllKWUgxNkI5alJ0M3JNYXdfbVpSTzZRNTB4R2x1R0NKc3NBanhQWF91Zk1VY0tHcm5HTUEwVzFCMlI4SDNxUFNQZTYyd2RTMW0xel9UMA?oc=5",
      "source": "GuruFocus",
      "tone": -1
+    },
+    {
+     "title": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
+     "link": "https://finnhub.io/api/news?id=57c5dcdd2c4cb5e86b03eb6b746b04fa62648071151f58c03cf30dd2a103edeb",
+     "source": "Yahoo",
+     "tone": 0.4
     },
     {
      "title": "Coca-Cola (NYSE:KO): A Quality Stock With Strong Returns, Modest Growth and a Rich Valuation",
@@ -1386,24 +1398,6 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDhoY3ppWVJuUnhIN2pjVnUtalRrOGE5cjBMcHV1R0VCaUJkM2lrR0VWeUJTbU5fRkpoYURSbTlod2owd0tRRVVrdGFwZF9HT3Rid0MtdXhUNTVXcThpenVPNmJGbHNWOXRocVhJcW1fdHE4NDZpM0tEVWJPZXhpeEc5a1lFME1GZGc?oc=5",
      "source": "Seeking Alpha",
      "tone": 0.0
-    },
-    {
-     "title": "Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027.",
-     "link": "https://finnhub.io/api/news?id=0d820d2e028511ea4d6a98e54fcde5818b491992ae6e3939fc5698b88c006bbd",
-     "source": "Yahoo",
-     "tone": 0.5
-    },
-    {
-     "title": "If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHlLUzNWUTJRY1RmUExramt5QS0zWXVOVDIxamNIVEVxNGRlbzFoUVhiZ1JsOVJiX1lRelRwRkdmOEVZTFQxNUlZY0k1VjNZeHFJM2JVMTVad0xfaDNpaGZpNi1lMjFDLWlDRVdYMFFac1lRck9raGlrLVRKaUxVVC1qbG9XMnJqM0liVDR0RkcyMUV4?oc=5",
-     "source": "Yahoo Finance",
-     "tone": 0.4
-    },
-    {
-     "title": "Why PepsiCo Is One Of My Top Picks For A Flight To Safety In 2027",
-     "link": "https://finnhub.io/api/news?id=9852d2a43e5e223ce0e0647bfdda8e45580c3aee5dff586b9d2ac5b217309d99",
-     "source": "SeekingAlpha",
-     "tone": 0
     }
    ],
    "errors": {},
@@ -1438,8 +1432,8 @@
    "ticker": "PLTR",
    "name": "פלנטיר",
    "direction": "up",
-   "confidence": 62,
-   "score": 1.9,
+   "confidence": 71,
+   "score": 2.5,
    "alert": true,
    "signals": [
     {
@@ -1447,6 +1441,12 @@
      "weight": 1.0,
      "source": "https://www.tiingo.com/PLTR/overview",
      "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (8 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/PLTR",
+     "agent": "רשתות"
     },
     {
      "text": "במחיר הכי גבוה שלה בשנה האחרונה",
@@ -1487,9 +1487,27 @@
    "news": {
     "news_24h": 34,
     "news_per_day": 22.5,
-    "tone": 0.31
+    "tone": 0.3
    },
    "headlines": [
+    {
+     "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+     "link": "https://finnhub.io/api/news?id=46db7dc8cb0101f94cdddc678e2a4d2ba27131acc4b18102d0cda4287a7687fa",
+     "source": "Yahoo",
+     "tone": 0.8
+    },
+    {
+     "title": "Palantir (PLTR) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnVQa21OR1FpUHN2QWY4aWZ6dDRCUFZ4c0l4anNvV0dSMk1jUk1OWGFqRGREOXBRdkF6ZThHMTAyeF9NVmxUdkVuWS1BNEhIOGQ1UmV5bTREOU4tV1BFOXR6bFVKeFpiZkkwZ0NjSzRfWEs5MHVaVVQ2RWozb2w1azlTdWZrQQ?oc=5",
+     "source": "LiteFinance",
+     "tone": 0
+    },
+    {
+     "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+     "link": "https://finnhub.io/api/news?id=0216af883d983aa8dc0d3af50f656d3d85fd1c9ddfb360691a71fd9223b93707",
+     "source": "Yahoo",
+     "tone": 0.5
+    },
     {
      "title": "Palantir (PLTR) Hits Record High on Military AI Demand - GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWZpcldjeWV0UW5hTHV4Wm00R0VzcXBJdVVOWi1TRHVSYUFZVnJ6QWZmcldVWnU0c0hWRjJkRnZOcGExeXhHenJSLUItV2YzMUZIb3N4a25JUDI3dmpUVXRKV2REOFJfVjZhN1RNUFphU3JBSk5ldXBhMWwtdFFZRVFCakdQaUp2eDJkQ0lSOHJvRnIxcHc?oc=5",
@@ -1497,34 +1515,16 @@
      "tone": 0.8
     },
     {
+     "title": "How did Michael Burry’s predictions for 2026 fare against the stock market? - Finbold",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkNzZlFfYVUxdldkQVRLYl9pOC1mVnFDdkN0Qlk3SW5rYmpxNERhV2hHZFNleXRXZHBTMTJ6OWpoVFBVdkJOMzJDbUR0U2JvWVY3am1QdU5NZGctVFpPRHpBSkpWOEZCNXktaGFsaHZfd2RXQ2stR2NkLWUzTlZNWU9TSXdEdmNiTC1LYTJhRW5Cc2E2YmxjRmJB?oc=5",
+     "source": "Finbold",
+     "tone": 0
+    },
+    {
      "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits? - Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkE4SmozcVJpVUNfOUJHV1d5VGxiTGpGMEFndVdwUmRDZWdkZnJfOVhFLWZCNG9uU1VQRzFkSlM4eUxpYUZabDJleE5PNG9PN05RbTdHUHBQckw5Yndqeng1RUdzcWJ1Mm5fNnYwT2VzQmlieEkwNm1IY3lWNG54aGVTSjBmazBhTEUxVnhUY3JBZ3QwR2U5NG8tWFpWck84?oc=5",
      "source": "Yahoo Finance",
      "tone": 0
-    },
-    {
-     "title": "Palantir stock closes at a record high, up 20% this year",
-     "link": "https://finnhub.io/api/news?id=3a50350bac32f39b474bc330c5aef5536559626045fe1ac24150191b1bebab6e",
-     "source": "Yahoo",
-     "tone": 0.8
-    },
-    {
-     "title": "Palantir Technologies (NASDAQ:PLTR) Stock Edges Lower Premarket as Futures Slip on the Last Trading Day of 2026 - kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN1RLdXJZUzFndmNKbklMbUxYbUJCVUJDZzNwQTNzQnVFVUlyOU5pWThMMkhnRkJRcUI5M0lwcmFBcnllRzhVVmdIR2hrdkUtNWdCWEJLdkZUVG5leG54MkxmbVpkN0hnVkYxQmJYNlQxQXJlaEJMM3RQNGNwcWdoVFVYbDBOQVlybmpGOTI5N3VaN2J5ekx4aGhRdzJUY3M1YThZYVFnZHhTVm14bDlLM0x3bGk0OWE2R2hKZERhY0lHTXBLX0FwYVFIR2Rfckliamljc0t1Y01YZl9Q?oc=5",
-     "source": "kalkine.com",
-     "tone": -0.5
-    },
-    {
-     "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
-     "link": "https://finnhub.io/api/news?id=286c0e3e758e955765ac24be09dacca4f1ffc1ec0443c580106fb3cf354093b9",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
-     "source": "Yahoo Finance",
-     "tone": 2.0
     }
    ],
    "errors": {},
@@ -1559,8 +1559,8 @@
    "ticker": "INTC",
    "name": "אינטל",
    "direction": "neutral",
-   "confidence": 62,
-   "score": -0.9,
+   "confidence": 53,
+   "score": -0.3,
    "alert": false,
    "signals": [
     {
@@ -1568,6 +1568,12 @@
      "weight": -1.0,
      "source": "https://www.tiingo.com/INTC/overview",
      "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (9 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/INTC",
+     "agent": "רשתות"
     },
     {
      "text": "חבר קונגרס אחד דיווח שקנה אותה ב-45 הימים האחרונים",
@@ -1600,11 +1606,23 @@
     "chg1y": 51.7
    },
    "news": {
-    "news_24h": 23,
-    "news_per_day": 20.0,
-    "tone": 0.06
+    "news_24h": 17,
+    "news_per_day": 21.2,
+    "tone": 0.02
    },
    "headlines": [
+    {
+     "title": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
+     "link": "https://finnhub.io/api/news?id=b25ab38060c01021b85bc34136ba6dfc51b721cb4d4da266928c43e38715d0d5",
+     "source": "Yahoo",
+     "tone": 0.7
+    },
+    {
+     "title": "Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MGptU21XWDZrTzRVekxEZzEtVkFPeGQyNEQtWWt2cG8wV1VJa2hUY0RzTE1lN3lmYk5tTzd6eVFibUw5R050OUZYYzNicVE3Z0E?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "tone": 0
+    },
     {
      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
      "link": "https://finnhub.io/api/news?id=7ddfecaad07a94f86f59ab7eb8dfff18d0eb656329476e89055489718c1dee3e",
@@ -1626,18 +1644,6 @@
     {
      "title": "Server Supply, Not PCs, Could Lift Intel Stock",
      "link": "https://finnhub.io/api/news?id=faff4edf31b8222a9690d52dfe9de8f048af721a69470bf391fb3c754ea7302d",
-     "source": "Yahoo",
-     "tone": 0
-    },
-    {
-     "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
-     "link": "https://finnhub.io/api/news?id=1d458b3c938aa2efa37b43be895305fb81b439c9f7abcb92372362007dbf86c9",
-     "source": "Yahoo",
-     "tone": 0.5
-    },
-    {
-     "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
-     "link": "https://finnhub.io/api/news?id=d8d79cf46221d496c2f9a1d92e97810ad1b810b466214b15db475528a2854e84",
      "source": "Yahoo",
      "tone": 0
     }
@@ -1697,14 +1703,14 @@
    },
    "news": {
     "news_24h": 1,
-    "news_per_day": 2.8,
+    "news_per_day": 2.7,
     "tone": 0.0
    },
    "headlines": [
     {
-     "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027 - Proactive financial news",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2p3VEkyVkVYaHE2RlpMRkxLd3F1X0VYWlN0dWVUN3JVSnZZMTBwbllrdXNWbzdkSTZ3LW5kelRCclFsVEJqOE9VV3VwZkdlZ2hqSUdVcnlSay1lZWtLdV8zU3dYX1k0d1UyUS1pYTdyRU1hWDJ2eEJMTDZyWHR4SFVzVU1ERVBobDNXWnNvT3Bvd3JPMWNMSkh1Q0RCQ0V4eFVrYkluOThUU2g3Um9KVWV5cE9WYXZnc0ZtekpZNHFNUXZrOGFFZUVaaE5yZXFlb2VSTnktWWJEdDQ0NDFPYw?oc=5",
-     "source": "Proactive financial news",
+     "title": "TEVA Dec 2026 42.500 put (TEVA261231P00042500) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOGQwOXhOOXp5ZUstdTY5VWV1T2dNNkpLVmlnaHFEN1JkUXJva3JXU05kNmlIeUVqaVpLUzBfUl8tR05tR1BHX2tYNWRYYVlKdGxJWWhBVHNHZzNJckZ5U0RDZmY2Z2o1RnQ1UTg1TnFPYVJLeEE?oc=5",
+     "source": "Yahoo! Finance Canada",
      "tone": 0
     }
    ],
@@ -1744,7 +1750,7 @@
    "alert": true,
    "signals": [
     {
-     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (15 מול 1)",
+     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (14 מול 2)",
      "weight": -0.6,
      "source": "https://stocktwits.com/symbol/ANT",
      "agent": "רשתות"
@@ -1762,9 +1768,9 @@
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (109 כתבות ביממה, בדרך כלל כ-36)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (113 כתבות ביממה, בדרך כלל כ-36)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ENE82TldnZVBDUnhnNmN2cXpJWDRUV01ETUpZcTI5TEh4cEs2bXozV3UzbTlOR2RSYklmVWZmS3RSbm9Fb3k2Nmg2cFM5SmVHel8xbmV2ZDU0Q1BLeElIeVRGd3c?oc=5",
+     "source": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90",
      "agent": "חדשות"
     },
     {
@@ -1776,44 +1782,44 @@
    ],
    "price": {},
    "news": {
-    "news_24h": 109,
-    "news_per_day": 36.0,
-    "tone": -0.0
+    "news_24h": 113,
+    "news_per_day": 35.7,
+    "tone": 0.04
    },
    "headlines": [
     {
-     "title": "ANT Dec 2026 152.500 call (ANT261231C00152500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ENE82TldnZVBDUnhnNmN2cXpJWDRUV01ETUpZcTI5TEh4cEs2bXozV3UzbTlOR2RSYklmVWZmS3RSbm9Fb3k2Nmg2cFM5SmVHel8xbmV2ZDU0Q1BLeElIeVRGd3c?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "tone": 0
+     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "link": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90",
+     "source": "Yahoo",
+     "tone": -0.7
     },
     {
-     "title": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment (ANT) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2xCR1hsQzZvLWo0VUc5bzJ5M1pfMExuRGxTMnAwU3AtS0pkVW5OUTk2N19nb2lDQXh3SHhOdUcySkVLV1pjd2VuN2UtdzNEZlVieE1zY2MxZ2NsT3BkR2puYXprZlI0d2wyWks2Ti1SR0RQNkt2eTRxZ1NYaURfV2E1NTVJaW91azgzWV9kbWNTNnkyZVZPeHd3Wm5oU0lMdHY2NlBYT0RBcDJ1RkNHQUpfR1pBaDFSa0xUdg?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
-    },
-    {
-     "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-     "link": "https://finnhub.io/api/news?id=fe5749cf9ba5398869852798f9905f728a8631f84f7402af87a502b16f5db1b1",
+     "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
+     "link": "https://finnhub.io/api/news?id=2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-     "link": "https://finnhub.io/api/news?id=f3887e8afdcb3d6b299aa146ac5b30f7c13a6968146c3bfcad012d6e28ec8ff3",
+     "title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
+     "link": "https://finnhub.io/api/news?id=bc713da0e9708db770d39ba888fb3f7e69833d923b802974d2206a8077fda961",
+     "source": "Yahoo",
+     "tone": -1.1
+    },
+    {
+     "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
+     "link": "https://finnhub.io/api/news?id=d9d8630d4d0e3ecd9b4dab0f2004cb4e089c75f235ce87c327cd6cfd24973f29",
      "source": "Yahoo",
      "tone": 0
     },
     {
-     "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
-     "link": "https://finnhub.io/api/news?id=cb8dedd5fed16ba2a336a229ab56c6fe1762c5a41d7d8c476ef9342cc114babe",
+     "title": "Big investing ideas for 2027 & inflation will be the biggest headache for the new year",
+     "link": "https://finnhub.io/api/news?id=5148d3746a50f83d262dd0093f411694bc69ccbf045be1c88ac674c3c0bb6550",
      "source": "Yahoo",
-     "tone": 0.5
+     "tone": 0
     },
     {
-     "title": "Anthropic Soared to Close 2026. Can It Continue in 2027?",
-     "link": "https://finnhub.io/api/news?id=df3259436ede88b8025d843598c762b329d3d1e8ed841c670e01abf81bcf1905",
+     "title": "Can insurance liability be the path to AI regulation?",
+     "link": "https://finnhub.io/api/news?id=2a146a6d3590cb937ef849a2075026d18dd6cb2fe3cd98af565dbe06b9c75664",
      "source": "Yahoo",
      "tone": 0
     }
@@ -1832,161 +1838,11 @@
    }
   },
   {
-   "ticker": "JLHL",
-   "name": "Julong Holding Limited",
-   "direction": "up",
-   "confidence": 61,
-   "score": 1.82,
-   "alert": true,
-   "signals": [
-    {
-     "text": "מניה פחות מוכרת שזזה חזק (+43% ביום האחרון)",
-     "weight": 0.0,
-     "agent": "סורק",
-     "source": ""
-    },
-    {
-     "text": "החדשות עליה ביממה האחרונה חיוביות",
-     "weight": 1.02,
-     "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1Nyb0FfU0FrbkZOMDJicEFJN0RhbGRCYmpsT3N4N3pPZDJLa0hHOFI0YzluNzUzU1ZSUG9GdHVVTEZiWFJkVnNmek9YeURKZUd2STVpUHEyWG1INUQtV1dsTXk0YWdVVmdtVkJiQUVQQ0FiS09xSUNHR2NtQTRuS083Q2JjVy1jZmtQMTNB?oc=5",
-     "agent": "חדשות"
-    },
-    {
-     "text": "קנו ומכרו אותה פי 6.8 מהרגיל, משהו קורה",
-     "weight": 1.0,
-     "source": "https://www.tiingo.com/JLHL/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "עלתה מהר מדי לאחרונה, לפעמים אחרי זה מגיעה ירידה קטנה",
-     "weight": -0.7,
-     "source": "https://www.tiingo.com/JLHL/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "ברשתות החברתיות הרבה חושבים שהיא תרד (11 מול 4)",
-     "weight": -0.6,
-     "source": "https://stocktwits.com/symbol/JLHL",
-     "agent": "רשתות"
-    },
-    {
-     "text": "זזה +77.0% ביום אחד, תזוזה חריגה",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/JLHL/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "נפתחה בקפיצה של +53.6% לעומת היום הקודם",
-     "weight": 0.5,
-     "source": "https://www.tiingo.com/JLHL/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "השוק כולו במגמה חיובית החודש",
-     "weight": 0.1,
-     "source": "https://fred.stlouisfed.org/series/SP500",
-     "agent": "מאקרו"
-    },
-    {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (9 כתבות ביממה, בדרך כלל כ-1)",
-     "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1Nyb0FfU0FrbkZOMDJicEFJN0RhbGRCYmpsT3N4N3pPZDJLa0hHOFI0YzluNzUzU1ZSUG9GdHVVTEZiWFJkVnNmek9YeURKZUd2STVpUHEyWG1INUQtV1dsTXk0YWdVVmdtVkJiQUVQQ0FiS09xSUNHR2NtQTRuS083Q2JjVy1jZmtQMTNB?oc=5",
-     "agent": "חדשות"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/JLHL",
-     "agent": "רשתות"
-    }
-   ],
-   "price": {
-    "price": 19.12,
-    "date": "2026-12-30",
-    "chg": 77.04,
-    "chg5": 48.68,
-    "vol_ratio": 6.75,
-    "rsi": 76.3,
-    "sma50": 7.35,
-    "sma200": 10.18,
-    "chg1y": 401.2
-   },
-   "news": {
-    "news_24h": 9,
-    "news_per_day": 0.8,
-    "tone": 0.68
-   },
-   "headlines": [
-    {
-     "title": "JLHL Stock Surges 27% on Private Placement Plan - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1Nyb0FfU0FrbkZOMDJicEFJN0RhbGRCYmpsT3N4N3pPZDJLa0hHOFI0YzluNzUzU1ZSUG9GdHVVTEZiWFJkVnNmek9YeURKZUd2STVpUHEyWG1INUQtV1dsTXk0YWdVVmdtVkJiQUVQQ0FiS09xSUNHR2NtQTRuS083Q2JjVy1jZmtQMTNB?oc=5",
-     "source": "GuruFocus",
-     "tone": 1.2
-    },
-    {
-     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
-     "source": "Benzinga",
-     "tone": 0.5
-    },
-    {
-     "title": "Julong Holding (JLHL) Stock Jumps 18.6% in Premarket Trading Today - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWU04YXlvS3BiQ0pnY2x6MEkwaXNBTW1zN0hudlpINXJCcWNkRjF1Z1ZyQ2IyTzVxOW4xVDlPeEluZkVoSmJFQlQwUG1SMWNTVkVfQlVWWTZoZll5VmhSLVNzbHFnMEtjMUNsaTJEQ0dHUEdQVGFuZHJoVW5NM18zY2ZIMG9PczdlbXdLRHpBbXAtSkcwNUV2TVFGQlJWLU5DZzNz?oc=5",
-     "source": "GuruFocus",
-     "tone": 1
-    },
-    {
-     "title": "Julong Holding Limited Class A Ordinary Shares (JLHL) Stock Price and Data - Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RSTVZS2FBMEUwT1RRNXJnV3c1YnZzTDQwemRWTWtEUFRhcjVuXzZUN21LRmY5aTJVX01aMWNJQUlldDBmYjlLOGg2czdBWnlxYTc2N0NQeWVveWJPVUtwUzVkWjdNZHBw?oc=5",
-     "source": "Business Insider",
-     "tone": 0
-    },
-    {
-     "title": "Market Movers: Top Gainers and Losers in Today's US Session",
-     "link": "https://finnhub.io/api/news?id=716a0d01d704f487c3d89208dc305b391d65e8333f54355598fdf112e4dd0150",
-     "source": "ChartMill",
-     "tone": 0
-    },
-    {
-     "title": "Roma Green Finance (NASDAQ:ROMA), Julong Holding (NASDAQ:JLHL) or AMTD Digital (NYSE:HKD): Which Unexplained Small Cap Surge Seems Furthest Overextended? - kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRUotaDc1TDFhdWduaWR3R2QwOW51UnNlU3hKZUlHVlJvYS1acDc1NTktR01kTHIyTmVydzQ5cmZJSjRpWlRGOEVBWkItd3VMTGxHV0hveUdNaTQ5cEtsOVN0RHB2NGxWMUNoUlNLeXF6U3BtOEgtc0pDUHRhQkdRM0pNVlQ2VDlrdEEyRUNqaUhQQlVSMk5LQk9DVks5Z3N1b0RmSFlnQ0NJc0FQTldXWmg1Mm04aWZ4MEJ0RWpEUW8wRXBIdTBNTW45NTF4ZlhNYTNfWjVKRXhKV1RnYmdsazdzZmJ5WEluS3BTSm1ubzBid1BlNWJuYmY4UjBOSFVrR3dfV0ZRNTRmdw?oc=5",
-     "source": "kalkine.ca",
-     "tone": 1.2
-    }
-   ],
-   "errors": {},
-   "earnings": null,
-   "fund": {
-    "ok": false,
-    "error": "אין מספיק נתונים שנתיים"
-   },
-   "risk": {
-    "buy": {
-     "price": 19.12,
-     "vol_pct": 12.7,
-     "stop": 14.27,
-     "target": 26.39
-    },
-    "sell": {
-     "price": 19.12,
-     "vol_pct": 12.7,
-     "stop": 23.97,
-     "target": 11.85
-    }
-   },
-   "scan": {
-    "ticker": "JLHL",
-    "name": "Julong Holding Limited",
-    "pct": 43.1,
-    "cap": 467457869
-   }
-  },
-  {
    "ticker": "TGB",
    "name": "Trekor Metals Limited",
    "direction": "neutral",
-   "confidence": 58,
-   "score": -0.9,
+   "confidence": 48,
+   "score": -0.22,
    "alert": true,
    "signals": [
     {
@@ -2002,6 +1858,12 @@
      "agent": "מסחר"
     },
     {
+     "text": "החדשות עליה ביממה האחרונה חיוביות",
+     "weight": 0.68,
+     "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5ZaHNxanpmQVBzQUU3Y2l0cTJJVk8zTlppLVJUUXJuVHowa3pxSFduRVJNZUlieWdqN0lFbWNzbmpiWUhxMGt3bGh6bnRxWGlyN0twSm5DeHNzWFhMZVR3RVRWdHQ4b04zaW9RUUFTV3BRX1FxSGpLa0pSRDVkVjh5NjNSblhFZG94SW1qWVgwdmFzRG5xeWo2VTNfQ19sdE45M09oSndlcXF4UDZteg?oc=5",
+     "agent": "חדשות"
+    },
+    {
      "text": "השוק כולו במגמה חיובית החודש",
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
@@ -2010,7 +1872,7 @@
     {
      "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (8 כתבות ביממה, בדרך כלל כ-0)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGRxOW5vcEk2Z0IyOXlfQWROanVWLWNVbXg0TkhpYmhMNC00SHpFSjBIMk1yVVJUa3dubnhOOXRXenJheVdHajNKblJfcWgtUkR2aTlWMmNHbzRNaWZORTIwYzVla05qTW9DS1R5WVd4SUxULUxvWVlheThrQ0NJOHlpQzkwM1pTc1pBNGducUtPVWhCbGZ0TFNramYtY01LQWlXZWVrYnljQUhGUkE0X1ZLTVJDcWZQMXZWLUhzWUh1S19yMHBjMnVtNUtfUFdqSmxHUm5WUlNpVVk?oc=5",
+     "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5ZaHNxanpmQVBzQUU3Y2l0cTJJVk8zTlppLVJUUXJuVHowa3pxSFduRVJNZUlieWdqN0lFbWNzbmpiWUhxMGt3bGh6bnRxWGlyN0twSm5DeHNzWFhMZVR3RVRWdHQ4b04zaW9RUUFTV3BRX1FxSGpLa0pSRDVkVjh5NjNSblhFZG94SW1qWVgwdmFzRG5xeWo2VTNfQ19sdE45M09oSndlcXF4UDZteg?oc=5",
      "agent": "חדשות"
     }
    ],
@@ -2028,9 +1890,15 @@
    "news": {
     "news_24h": 8,
     "news_per_day": 0.2,
-    "tone": 0.17
+    "tone": 0.45
    },
    "headlines": [
+    {
+     "title": "Mining Stocks TGB, FCX, and HBM Rally Today amid President Trump’s New Copper Tariff - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5ZaHNxanpmQVBzQUU3Y2l0cTJJVk8zTlppLVJUUXJuVHowa3pxSFduRVJNZUlieWdqN0lFbWNzbmpiWUhxMGt3bGh6bnRxWGlyN0twSm5DeHNzWFhMZVR3RVRWdHQ4b04zaW9RUUFTV3BRX1FxSGpLa0pSRDVkVjh5NjNSblhFZG94SW1qWVgwdmFzRG5xeWo2VTNfQ19sdE45M09oSndlcXF4UDZteg?oc=5",
+     "source": "TipRanks",
+     "tone": 0.5
+    },
     {
      "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners - TIKR.com",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGRxOW5vcEk2Z0IyOXlfQWROanVWLWNVbXg0TkhpYmhMNC00SHpFSjBIMk1yVVJUa3dubnhOOXRXenJheVdHajNKblJfcWgtUkR2aTlWMmNHbzRNaWZORTIwYzVla05qTW9DS1R5WVd4SUxULUxvWVlheThrQ0NJOHlpQzkwM1pTc1pBNGducUtPVWhCbGZ0TFNramYtY01LQWlXZWVrYnljQUhGUkE0X1ZLTVJDcWZQMXZWLUhzWUh1S19yMHBjMnVtNUtfUFdqSmxHUm5WUlNpVVk?oc=5",
@@ -2050,16 +1918,10 @@
      "tone": 0.5
     },
     {
-     "title": "Notes on the Register: $1.49 of Air, and Nothing Filed Under It |... - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUdYcTdfSTZ6My1QcmRIWFZ5cXFWS0ZPTDFPdXZxVkNsOVpLMTRGVGdLSlNzd2N1a3lzNE9QUFpuQU5qMkN6LTRXT3ZEcnlnZE0xUDYtaU11MHVGUll5SzV5NVpDd0ctMUVzdERzOTAtRTdqazlzSVd6VkExUkw3WGJUQWRLdi1oTUhJeV80VC1tWFJZcUEwbm4tN08wMnBPdjJV?oc=5",
-     "source": "Quantisnow",
-     "tone": 0
-    },
-    {
-     "title": "Trekor Metals Shares Climb 26% Ahead of US Copper Tariff - TOKENPOST",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENVpzVThJdW5YbnNRMm5Ea09VNnIxOGdkUEdNU3lIR1A0cFF3aHZMaTkxSXZfbWljZFZNTzU0OHlteDdTMUJTTzluODEtTDk3UmswY3Bfc2c2dw?oc=5",
-     "source": "TOKENPOST",
-     "tone": -0.5
+     "title": "Taseko Shares Jump as 15% U.S. Copper Tariff Takes Effect - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53NHBBLVl5aDlUcmhJakltdEJOSUNwdkxWdUNzX3dORnlGVWxJcC1LMFdJRW1BQ19OM2dQRXdTeU1UQUt2emNuZEdFZnNwVHk2WGZkR1d1Q3h4RnhkX183U1A0eGxBZFRPSkhSV2lJb3I1VExWeEE?oc=5",
+     "source": "BigGo Finance",
+     "tone": 0.5
     },
     {
      "title": "Trekor Metals leaps 26% amid refined-copper tariff attention (TGB) - Seeking Alpha",
@@ -2091,7 +1953,7 @@
    "scan": {
     "ticker": "TGB",
     "name": "Trekor Metals Limited",
-    "pct": 23.7,
+    "pct": 24.3,
     "cap": 2123987520.8172
    }
   },
@@ -2128,9 +1990,9 @@
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (19 כתבות ביממה, בדרך כלל כ-6)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (21 כתבות ביממה, בדרך כלל כ-6)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQejI3d0tkNkJiRkxvNGo0R05VaFppZWl5T2lEX1RCMWJBVnN4N19XSXZ0N2dUSU1XQ2xycHhZcXhqdU5mOFpoVGpqWGE1eFA4M1BSU0FPNDhXbW11VzZGWGpRR1VGbzk3N0F1SGlZU2M5MXZYNzhLY3dGQ3hrSDNUbEhBTHRtSS0xMkg3REZfVlI?oc=5",
+     "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXVsVnA5NUhMTndnakhUWW55eXFSc2FEVXNUSTJQWXBLT2FXXzk5LWd6aWRJZ0ZOd3FBT3cyWW9Pbk5zY3Zhc3lWSzZZWklwSEhXa1RndENsMXc2bm1WSWRJeHoyeGpERmN1RGhwaUNucEFLY0pNdkJOTFhrdVV5TDZHcW5ZMEtxQnk5V1FtSDhQN3plVkc4a2toUk9MUmxBY3lNODJhUE1Sdlc0QkFTeWFCUTVSdk4wcjJkVXdB?oc=5",
      "agent": "חדשות"
     }
    ],
@@ -2146,11 +2008,17 @@
     "chg1y": -67.3
    },
    "news": {
-    "news_24h": 19,
-    "news_per_day": 6.3,
-    "tone": 0.28
+    "news_24h": 21,
+    "news_per_day": 5.5,
+    "tone": 0.31
    },
    "headlines": [
+    {
+     "title": "Crude Oil Surges Over 6%; US Natural Gas Inventories Decline - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXVsVnA5NUhMTndnakhUWW55eXFSc2FEVXNUSTJQWXBLT2FXXzk5LWd6aWRJZ0ZOd3FBT3cyWW9Pbk5zY3Zhc3lWSzZZWklwSEhXa1RndENsMXc2bm1WSWRJeHoyeGpERmN1RGhwaUNucEFLY0pNdkJOTFhrdVV5TDZHcW5ZMEtxQnk5V1FtSDhQN3plVkc4a2toUk9MUmxBY3lNODJhUE1Sdlc0QkFTeWFCUTVSdk4wcjJkVXdB?oc=5",
+     "source": "Benzinga",
+     "tone": 1.2
+    },
     {
      "title": "Ivanhoe Electric (IE) Jumps 20% After Losing Streak - GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQejI3d0tkNkJiRkxvNGo0R05VaFppZWl5T2lEX1RCMWJBVnN4N19XSXZ0N2dUSU1XQ2xycHhZcXhqdU5mOFpoVGpqWGE1eFA4M1BSU0FPNDhXbW11VzZGWGpRR1VGbzk3N0F1SGlZU2M5MXZYNzhLY3dGQ3hrSDNUbEhBTHRtSS0xMkg3REZfVlI?oc=5",
@@ -2164,6 +2032,12 @@
      "tone": 1.7000000000000002
     },
     {
+     "title": "2.40pm Markets Update - RTE.ie",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zaklLbmI2OC1vTWl0OFlaZkdjWGdLbm1kNjJIYWVrWDJ1SGJ4ZUMzV2NSYnUzaDBGZDVaemhaU0tsTGhNTi02VDQxVlZUcldV?oc=5",
+     "source": "RTE.ie",
+     "tone": 0
+    },
+    {
      "title": "Ivanhoe Electric (NYSEAMERICAN:IE) Shares Gap Up - Here's Why - MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmg2Ujdkbk5wVlFsSXRrbW5kajh6V1RwNE15UWI0aHNOaWxDS285a05VS3cwcGxVN1lkZDBxVzJzdFBPc2xibkdBYm5qemEzV0R4OTVzdVEwR19sTE1WQ0F2ek1FT0hUMlBvTVN4aDNCVm8zOXhmQmZkVjhWMFItX2JJQ25sM0poYUF6eWJubDNNUmlOdkRGaHlKMjNJQ2F2RDUwQ2lsWGVXTjVCVnRJTlNYLVd5WTA?oc=5",
      "source": "MarketBeat",
@@ -2174,18 +2048,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBra3hPel9Vdi1aRVdBNUl1NHQ2R0tyTXUybEgwSDVOUk5oX3pNOURNX2FJRnFxV2luRWtQMUVCTDVsUGRGZmQ2ajVpbjhCSGktVGlvbUlta2ZYUQ?oc=5",
      "source": "www.tokenpost.com",
      "tone": 0
-    },
-    {
-     "title": "Ivanhoe Electric rises 20% as mining peers also rise (IE) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2puNWJEWUhFX3NYREJSLXU1R1d1dUZRUWZFazJOQXNvckt1OFlZTnB0Wm9ScWpxelVhWUNva1F6STdLZ081VllGSjRjNjd1OTNDcjZ6NXlfUlV6cXlwWmxRVjV5RHA3ekR0Qm1SdlZYYTVxd1JXNHB6aXNxQzQzN2pPbzBUdUt4VlU5RmNlNXE4UE0?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
-    },
-    {
-     "title": "Ivanhoe Electric (NYSE American:IE) Stock Jumps 15% Premarket as Copper Tariff Lifts Producers - kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUQtOWpjd3YzN3hLdWxmZzdFQUJqTjFhZ0hiMTVHRDZjaFZMMWFfeGlzS0cyM0dsX3FoMEVNcnh6blJuWXFSZDl1QWwtcDRzdENXckNpV2twa29LbWx6blV6d1c4V0FKZU9nYmsxYUppdVdDei1vbkp4NU1wLXF0UUhoQXVfSXcxY3VldjZCVW5PZHc2TUpNZFdfNHBFc0k5OFhQTXFpd0ZqcjBXNWdPaU0wNHpKZmdJSzNZNWZqUQ?oc=5",
-     "source": "kalkine.com",
-     "tone": 0.5
     }
    ],
    "errors": {},
@@ -2217,7 +2079,7 @@
    "scan": {
     "ticker": "IE",
     "name": "Ivanhoe Electric Inc.",
-    "pct": 18.5,
+    "pct": 17.5,
     "cap": 842828896
    }
   },
@@ -2242,7 +2104,7 @@
      "agent": "מסחר"
     },
     {
-     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (8 מול 2)",
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (14 מול 0)",
      "weight": 0.6,
      "source": "https://stocktwits.com/symbol/FCX",
      "agent": "רשתות"
@@ -2260,16 +2122,10 @@
      "agent": "מאקרו"
     },
     {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (23 כתבות ביממה, בדרך כלל כ-3)",
+     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (35 כתבות ביממה, בדרך כלל כ-3)",
      "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclhlWTB1Vl9DaTMyS3VjTThsMHE5Z0d2Xy1lY19ZOWMzb3FRc0xqTjZMTWU2VU55RHl6TzFyc3ZrRXBfckFQX1BYN0tYcW5XSW5nbDJ4ZW9CSTV1bW0za3V4UmJCVlk3Yml4VEpaNUxkaTBzeVYySzVvM1cxNjJzT2FyejYzQWFFVEZVMERnaEpueExyOWN1ZXlNd1VNMkdKeTNhLXFYcHlmT1dINU0tVw?oc=5",
+     "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkV3R2hfcTN5ZEtMb1BaVlpOQzdDS0NpN0ZqZDJZZkxfT2tCaWxXaklFMll4V05BYzd6aVdRWEJ4N2MzTWd4Q3A3b0FrY2FXQi1sSl9VakZsTDA1c2dkZFlUaEtYd0N4WkF4YkE1bmlUZjFHZzM0VGR4d09xWk9zT1FMcTFKM0ZrZ080WGQ1TkVDZVZ2NTd5bUVCR3MzUHZUSFl5a2s1M3VuR3RlZmZ1NExweVMxaUw2eVJXTW5NTUtrNjA?oc=5",
      "agent": "חדשות"
-    },
-    {
-     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
-     "weight": 0.0,
-     "source": "https://stocktwits.com/symbol/FCX",
-     "agent": "רשתות"
     }
    ],
    "price": {
@@ -2284,46 +2140,46 @@
     "chg1y": -1.8
    },
    "news": {
-    "news_24h": 23,
+    "news_24h": 35,
     "news_per_day": 2.8,
-    "tone": 0.02
+    "tone": 0.01
    },
    "headlines": [
     {
-     "title": "Freeport-McMoRan (NYSE:FCX) Shares Gap Up - Time to Buy? - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclhlWTB1Vl9DaTMyS3VjTThsMHE5Z0d2Xy1lY19ZOWMzb3FRc0xqTjZMTWU2VU55RHl6TzFyc3ZrRXBfckFQX1BYN0tYcW5XSW5nbDJ4ZW9CSTV1bW0za3V4UmJCVlk3Yml4VEpaNUxkaTBzeVYySzVvM1cxNjJzT2FyejYzQWFFVEZVMERnaEpueExyOWN1ZXlNd1VNMkdKeTNhLXFYcHlmT1dINU0tVw?oc=5",
-     "source": "MarketBeat",
+     "title": "Most Active S&P 500 Stocks in Latest Session: NVDA Leads Volume, FCX Jumps 12.45% - ChartMill",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkV3R2hfcTN5ZEtMb1BaVlpOQzdDS0NpN0ZqZDJZZkxfT2tCaWxXaklFMll4V05BYzd6aVdRWEJ4N2MzTWd4Q3A3b0FrY2FXQi1sSl9VakZsTDA1c2dkZFlUaEtYd0N4WkF4YkE1bmlUZjFHZzM0VGR4d09xWk9zT1FMcTFKM0ZrZ080WGQ1TkVDZVZ2NTd5bUVCR3MzUHZUSFl5a2s1M3VuR3RlZmZ1NExweVMxaUw2eVJXTW5NTUtrNjA?oc=5",
+     "source": "ChartMill",
+     "tone": 1
+    },
+    {
+     "title": "Mining Stocks TGB, FCX, and HBM Rally Today amid President Trump’s New Copper Tariff - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5ZaHNxanpmQVBzQUU3Y2l0cTJJVk8zTlppLVJUUXJuVHowa3pxSFduRVJNZUlieWdqN0lFbWNzbmpiWUhxMGt3bGh6bnRxWGlyN0twSm5DeHNzWFhMZVR3RVRWdHQ4b04zaW9RUUFTV3BRX1FxSGpLa0pSRDVkVjh5NjNSblhFZG94SW1qWVgwdmFzRG5xeWo2VTNfQ19sdE45M09oSndlcXF4UDZteg?oc=5",
+     "source": "TipRanks",
      "tone": 0.5
     },
     {
-     "title": "Copper miners rally as Trump tariff surprise sends prices soaring",
-     "link": "https://finnhub.io/api/news?id=5ce4993dae080e499290d461c75a41efcc448630fbc9d6c7eac5e869d4bbe649",
+     "title": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11% - TradingNEWS",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
+     "source": "TradingNEWS",
+     "tone": 1
+    },
+    {
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "link": "https://finnhub.io/api/news?id=de1677a90404157e0a6015b6962a2685b8baa86dbad28cd8e375cf96d0ff9677",
      "source": "Yahoo",
-     "tone": 0.5
-    },
-    {
-     "title": "Freeport-McMoRan Inc Stock (FCX) Opened Up by 13.32% on Dec 31: What Investors Need To Know - TradingKey",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3J4TktCSkNXTE13MF9PRFdKanNzdU00SUVBUjFqNWgxd1dFaVc2cksxV1AzYXlYYTB4N0xmQlh0elBMdzZDT3BfZFVzc1BTYTBSWkdLRkh1ejV1bVpYc1Q0eHFfdFp6X1VMdDBFUVJfV05LREd4VEQtY3RlanRlSWpZSnFzVUl2amc?oc=5",
-     "source": "TradingKey",
      "tone": 0
     },
     {
-     "title": "Freeport-McMoRan Jumps as New U.S. Copper Tariffs Lift Domestic Producer Outlook - Quiver Quantitative",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXBHbld6RGdrUmFnUVdfZ0xwYjRPZHQzRnBmV3dRNDRoNmFFOGZOVFU3WmJRS0pYSEU0aFR6SGNBV1BJYlN6VVItZE8tc1VQdzhYRDctRzc4bWlBM1NJdlB2bmt5X2FBUXB6TGhlVjMyOGdWd3dVRklkbnJpeTZFTVJYTjdLN3FkRGJ0bXA2Ykl0Y3hrRUJ4TE9uSFpqZjVFMmpnOXUwYlJCd1F5V3N2Z3dzVQ?oc=5",
-     "source": "Quiver Quantitative",
-     "tone": 0.5
-    },
-    {
-     "title": "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports",
-     "link": "https://finnhub.io/api/news?id=677a3b0123c8d4f06469cf5c7738c9dc89d0f3a5c9e309a2deec350a51e5919a",
+     "title": "Copper prices jump after Trump imposes new tariff",
+     "link": "https://finnhub.io/api/news?id=bec838c3ef472e3bc7f1d1934dea48603fa133a576b7f98e4a02bda9fee9bd6f",
      "source": "Yahoo",
      "tone": 0.5
     },
     {
-     "title": "Freeport-McMoRan (NYSE:FCX) Stock Jumps 11% Premarket as Trump Copper Tariff Lifts Producers - kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYS1IT19mRkc4ZlhQUmllVFlNQUNicnNkcXl1TllETFBEcXJTcnRacUV2Wmh4d3ZmSzVPdjFzT2xxanBZQzdEbDkyS24xQjRiT0R5UXJlMG03OWdxd0M4WU40aDQ2OU4wUF83SHV4ZkJWSXctei1VekhqODhES1hIZHhlSUt1NExJVEVhaE85cWljR3ZYSXVsR2NIdkk3SG9KYzZlSS1neUw0Tm9LajFNQWNBUXVpOFN2TE1Lbg?oc=5",
-     "source": "kalkine.com",
-     "tone": 0.5
+     "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+     "link": "https://finnhub.io/api/news?id=59e3db6bd3106423ef1991c8742d488514aaceb214372d263264cc3ab213f646",
+     "source": "Yahoo",
+     "tone": 0.7
     }
    ],
    "errors": {},
@@ -2355,7 +2211,7 @@
    "scan": {
     "ticker": "FCX",
     "name": "Freeport-McMoRan, Inc.",
-    "pct": 13.0,
+    "pct": 13.2,
     "cap": 71789848087
    }
   },
@@ -2368,7 +2224,7 @@
    "alert": false,
    "signals": [
     {
-     "text": "מניה פחות מוכרת שזזה חזק (+12% ביום האחרון)",
+     "text": "מניה פחות מוכרת שזזה חזק (+13% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
@@ -2398,16 +2254,16 @@
     "chg1y": -9.0
    },
    "news": {
-    "news_24h": 8,
-    "news_per_day": 7.7,
-    "tone": -0.04
+    "news_24h": 9,
+    "news_per_day": 7.2,
+    "tone": 0.02
    },
    "headlines": [
     {
-     "title": "Hudbay Minerals Inc. (Canada) (HBM) Stock Price | Live Quotes & Charts | NYSE - Timothy Sykes",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NaHBIRU9KRzI3UXFXcFRtTFRsT0RrX1gyRnYySEppLXd5SDdrd1RrZmw5ZlVpdmRUZldrQ0pMeXhJWUxtOGtuMTN1aHp5ekMw?oc=5",
-     "source": "Timothy Sykes",
-     "tone": 0
+     "title": "Mining Stocks TGB, FCX, and HBM Rally Today amid President Trump’s New Copper Tariff - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5ZaHNxanpmQVBzQUU3Y2l0cTJJVk8zTlppLVJUUXJuVHowa3pxSFduRVJNZUlieWdqN0lFbWNzbmpiWUhxMGt3bGh6bnRxWGlyN0twSm5DeHNzWFhMZVR3RVRWdHQ4b04zaW9RUUFTV3BRX1FxSGpLa0pSRDVkVjh5NjNSblhFZG94SW1qWVgwdmFzRG5xeWo2VTNfQ19sdE45M09oSndlcXF4UDZteg?oc=5",
+     "source": "TipRanks",
+     "tone": 0.5
     },
     {
      "title": "Why Is Hudbay Minerals Stock Surging on Thursday? - TradingView",
@@ -2434,10 +2290,10 @@
      "tone": -0.5
     },
     {
-     "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
-     "link": "https://finnhub.io/api/news?id=35f42688d5e1e1ea05d7ccfd8817369dd3ec799efdaaa4e5b27fa7d424c59dd8",
-     "source": "Yahoo",
-     "tone": 0.7
+     "title": "Hudbay Minerals Inc. (Canada) (HBM) Stock Price | Live Quotes & Charts | NYSE - Timothy Sykes",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NaHBIRU9KRzI3UXFXcFRtTFRsT0RrX1gyRnYySEppLXd5SDdrd1RrZmw5ZlVpdmRUZldrQ0pMeXhJWUxtOGtuMTN1aHp5ekMw?oc=5",
+     "source": "Timothy Sykes",
+     "tone": 0
     }
    ],
    "errors": {},
@@ -2463,20 +2319,157 @@
    "scan": {
     "ticker": "HBM",
     "name": "Hudbay Minerals Inc.",
-    "pct": 12.5,
+    "pct": 13.1,
     "cap": 8017704692.3379
    }
   },
   {
-   "ticker": "YOU",
-   "name": "Clear Secure, Inc.",
-   "direction": "up",
-   "confidence": 51,
-   "score": 1.1,
-   "alert": false,
+   "ticker": "SES",
+   "name": "SES AI Corporation",
+   "direction": "down",
+   "confidence": 57,
+   "score": -2.3,
+   "alert": true,
    "signals": [
     {
-     "text": "מניה פחות מוכרת שזזה חזק (-6% ביום האחרון)",
+     "text": "מניה פחות מוכרת שזזה חזק (-12% ביום האחרון)",
+     "weight": 0.0,
+     "agent": "סורק",
+     "source": ""
+    },
+    {
+     "text": "קנו ומכרו אותה פי 2.4 מהרגיל, משהו קורה",
+     "weight": -1.0,
+     "source": "https://www.tiingo.com/SES/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "כבר כמה חודשים במגמת ירידה",
+     "weight": -1.0,
+     "source": "https://www.tiingo.com/SES/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (20 מול 3)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/SES",
+     "agent": "רשתות"
+    },
+    {
+     "text": "זזה -22.8% ביום אחד, תזוזה חריגה",
+     "weight": -0.5,
+     "source": "https://www.tiingo.com/SES/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "נפתחה בקפיצה של -7.2% לעומת היום הקודם",
+     "weight": -0.5,
+     "source": "https://www.tiingo.com/SES/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "השוק כולו במגמה חיובית החודש",
+     "weight": 0.1,
+     "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    }
+   ],
+   "price": {
+    "price": 6.4,
+    "date": "2026-12-30",
+    "chg": -22.8,
+    "chg5": -8.47,
+    "vol_ratio": 2.37,
+    "rsi": 45.4,
+    "sma50": 10.97,
+    "sma200": 15.48,
+    "chg1y": -82.1
+   },
+   "news": {
+    "news_24h": 8,
+    "news_per_day": 7.7,
+    "tone": -0.15
+   },
+   "headlines": [
+    {
+     "title": "SES AI (NYSE:SES) Tumbles After Its Reverse Split As Small Caps Retreat - Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXFoTHZYOVZiaU1Xd2RsUllzY0FZQVVOVXpQMzQ5TlBHRVVKbVQtdHhhd0tJY0FSam55Vm14eVpySm43c00yNktaVWtpRnpWNzRvNkc3T1N0bm45bHF1Wmd6ZnMxV1ZHQWVhMFZ3TFZhTkk1a2FpUVVlQWRwb3ZObmR5Y3pjM2l6VXdqTkRfT3dMSmQzRnp1NU5ybExhQS0yVXFOUTFVNGVwZWU3LXI0MlFxMkQ?oc=5",
+     "source": "Kalkine Media",
+     "tone": -1.2
+    },
+    {
+     "title": "Cochin Shipyard receives ESG score of 58.4 from SES ESG Research - Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREVOM0dpT01qcjNQaXhHT1FMTkV4dkVwMlRITmVNaTlJNldEQXZDaGZmX2Z4cVFkNVlOU3ZEYnVUSnNuOGowb05NTXRDYVJKYmtfR3Fiand6aGljZm9pWDRrOHQ3RHhzY1BHRlgyLWpUNzFkMThDY0lhLS1PLVl4Xy1oOWNLandRZzJEdHVBbW5raXp1Z2ZJMGlPNDlTOEpBMzBB?oc=5",
+     "source": "Business Upturn",
+     "tone": 0
+    },
+    {
+     "title": "NIO Inc. (NIO.SI) stock price, news, quote and history - Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkNVM2cE0ydWhfaWc2bFFXd1dFamZDUUltSXliUnRVZjNYM2oxNkZPaU93cVZZTi1iVzR0RmhxZGpoMHU1ajZuVjFFX3ZDVV95N3UtSg?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "tone": 0
+    },
+    {
+     "title": "Orange Shares Briefly Break Through €17.28 Resistance Before Falling Back - Idéal Investisseur",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORXlDUXNUQnk1YWRBMkxaNVlibkxIQnE1dFBqQ1Z3RzNDazVwdXVkZVR4NE14TXRiUmNEUkdfSjYxUU1oUVpmWWtENGlDdFR1WG9CYlEtb0ppMF8xak1VaGFBWnBqaDdYdld4dm14RVB6UWw1VG9ZME9xUVpqTU9oWFF5LV9WRkxMRjUyUndpaUlQczM2TUo1S3R1aWwwSEV1bmJsMXQ4WlJveU9lc1U3MXhSOWdoOVVVQ1J0SFJtNlozNklYY3VYRWRMMnpfRTg?oc=5",
+     "source": "Idéal Investisseur",
+     "tone": 0
+    },
+    {
+     "title": "SES AI (SES) Enacted A 1 For 20 Reverse Stock Split - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGc5eWttSHYtcnB5ampQN00xbTFkTHlqYnVGaU5rbnZIb0NhUWc1UENrbXJQaldzN1hWdzhIR2l6el9TTkhjUDI2UzlGOHJOTVMzVVpQSXVkdDVhaWwyNWs0N3ZRVUhaam94Q0QybjVuUzVITE9YaVFhZVN0RDFSaGg3NF9OYktDNzNCTHJMQTBhMFY0bHZPajNLcXZpVHJsQ1hHLXQ1aUZaVlp1REMzcGpjdWZGb03SAbwBQVVfeXFMTmFLZUJoVDRzSWQweHZld3dKa0E4azcwTHBmQXF6dlFwdXNyZUEyd09HZ3ZLTWdkZXpkVXhQLVR3bjlZUHkwd2x4clhJUVNSUTVIUm1idWI4c1pTSDRJZTNPQXV2XzdBSzA2RDBiLUZndUZZZ3pFMTlFS0lpeFZ5cWdMYkYzVE5XNEZlMkcwSFQxN2VsU3Z4Q2JoME5VR1pnb3o4M2pYZjQwUkM2MkQwdV9UV1FXWnkwMzl5VHY?oc=5",
+     "source": "Simply Wall St",
+     "tone": 0
+    },
+    {
+     "title": "SES AI: A Drone Battery Opportunity With Plenty To Prove - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORm5DQXI1cEM4NnpIelJkcGFydmMzV01WZW1sdjJsV0tHMVBpS0UyWmpFZmhCeHMwWGZOaFdsbUlZNm54MDRaTi1mdENyaXRENzFvZG1xMXJKbi16NUdzR1FVNXkwOVZyQ0cyVDlrWU5sc28xLXJlZ0JsZF9QV0ZUMHNRdEJJeDZUSkNfQ3lvN25BRkpGbDQtSC1BX0I?oc=5",
+     "source": "Seeking Alpha",
+     "tone": 0
+    }
+   ],
+   "errors": {},
+   "earnings": null,
+   "fund": {
+    "fetched": "2026-12-30",
+    "year": "2025",
+    "rev_growth": 929.4,
+    "profit": -73040000,
+    "margin": -347.8,
+    "eps": -0.22,
+    "ok": true
+   },
+   "risk": {
+    "buy": {
+     "price": 6.4,
+     "vol_pct": 12.3,
+     "stop": 4.83,
+     "target": 8.76
+    },
+    "sell": {
+     "price": 6.4,
+     "vol_pct": 12.3,
+     "stop": 7.97,
+     "target": 4.04
+    }
+   },
+   "scan": {
+    "ticker": "SES",
+    "name": "SES AI Corporation",
+    "pct": -12.2,
+    "cap": 380983982
+   }
+  },
+  {
+   "ticker": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
+   "direction": "up",
+   "confidence": 55,
+   "score": 1.6,
+   "alert": true,
+   "signals": [
+    {
+     "text": "מניה פחות מוכרת שזזה חזק (-10% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
@@ -2484,7 +2477,13 @@
     {
      "text": "כבר כמה חודשים במגמת עלייה יציבה",
      "weight": 1.0,
-     "source": "https://www.tiingo.com/YOU/overview",
+     "source": "https://www.tiingo.com/ULCC/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "זזה +6.7% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/ULCC/overview",
      "agent": "מסחר"
     },
     {
@@ -2495,56 +2494,32 @@
     }
    ],
    "price": {
-    "price": 58.24,
+    "price": 8.65,
     "date": "2026-12-30",
-    "chg": -2.54,
-    "chg5": 3.48,
-    "vol_ratio": 1.67,
-    "rsi": 56.4,
-    "sma50": 53.18,
-    "sma200": 50.9,
-    "chg1y": 67.7
+    "chg": 6.66,
+    "chg5": 7.19,
+    "vol_ratio": 0.95,
+    "rsi": 53.0,
+    "sma50": 7.61,
+    "sma200": 6.09,
+    "chg1y": 84.0
    },
    "news": {
-    "news_24h": 15,
-    "news_per_day": 13.7,
-    "tone": 0.13
+    "news_24h": 2,
+    "news_per_day": 2.0,
+    "tone": 0.15
    },
    "headlines": [
     {
-     "title": "Toast (TOST) is a Top-Ranked Growth Stock: Should You Buy? - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWVBaUQxdjNBYU43U3RuY3lMaERONDhtbmFyM3J5UWtPNzM0SUNIUXRoTFc5cmtxUG1mWjZqbnZZV2pxNjFqQk5uZVJ2UnVpZzlCZXZQd3NvRW1WQzBQYkhFV0dyZ0xiSkJKQW9NT09tNXMwejdaWUllSWR4SVNwT18tUzJMRmdr?oc=5",
-     "source": "Nasdaq",
-     "tone": 1.0
+     "title": "Frontier Group Holdings (NASDAQ:ULCC) Stock Falls 3% Premarket as Oil Jumps on Iran Strike Report - kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmVyWUEtRENudHFsOGV0eWpYcFYtRS1yQ0t6a05KSXFTcjZtMm9BQUptSUdSRVozeXVVS3o1SWhFSWZtRVloZHZ4b2ZIY2tQNWFEekx4T2xEeUNyMHFJcER6Z0NqalllSmp0YllpUkM2Z2dmVzkzb3F1TFFYeEd3SGdCVGEtd0k1YkdtZ0dzTzhGTmJ3VC1LTHUtanA4UTU0RGNtMDhIR1pMMWZtR1dzY1NkNUgxLXRkWWpGZEo2Y0RNZ28?oc=5",
+     "source": "kalkine.com",
+     "tone": 0.30000000000000004
     },
     {
-     "title": "How Hot Cybersecurity Stock Vaulted Past Airport Security - Investor's Business Daily",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2doUkRFcGsxaG1GdDRsX0tYQ0M4XzczRnY4LTQ5Vy0zSEc2ZEZhWmdwNEdzOEZNbWJySWdkbEF3VG5qejQycy1ISHNJdlZ1MU90MHZYM3dnWTVvZW9HaFZTMGdLNUZMM0Ftb3lJSjludFhxWWp0UUFKZ2RKUnlOWVZnbG9sUUpQb2tNZmYzWHBVaUR5QkJKemY3VzVseFhvMFAtYUxVX05EYzZHbjU4?oc=5",
-     "source": "Investor's Business Daily",
-     "tone": 0
-    },
-    {
-     "title": "Should You Buy Barrick Stock Or Gold? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWVsamxLZjd1VHdXWThoQWV0SFNpU1p5cUk4RGk5YTk1NVZ0R2pMSzRLcVlJdmtlVXNuTDNYakdJNW14S1AteWlxX1RKWnJnNWFPRUl1SkdXRHlfY2xFT0NqOU5ITXZwc0VRNWdSS0RmOXdWSC1QQXBOTGR1b05PUTNtMkIzU0NBRy1nVWMzZTZrVEtaMjRSV2dEbl9IeVFKRkE?oc=5",
-     "source": "Trefis",
-     "tone": 0.5
-    },
-    {
-     "title": "Which Magnificent Seven Stock Should You Own In 2027? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzhjeFlBcnhfZmViaXZYbkVuaWxkeWVxRjBFdXlwNkczRHVYZDN1MjNqa2Z3U0xsS1ZZdGtaeHdYU0sxVnE1TlRUQ1hQWUd6SDhnSE5veWREQ3duUmtLa0VoVy1xNWVyQ3NWbXhlVEVWcWJvalNtMDFxZEFZdkYxZlpLa0VhTWY2RWljMnkzeDlqXzNBOEZSdnduOWdQVDBzVEgzX29IZVNLQVc1WWtGREg4VQ?oc=5",
-     "source": "Trefis",
-     "tone": 0
-    },
-    {
-     "title": "How Much More Could You Lose In Coinbase Stock? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX01zMjJHbXhwUWl5QnR6NElKbTVWN29NUEE0N0VsM2lXOFBmUFNvbTNRSzI0MERSVTZsaDZGYlR1YThSSEV1ZzhjZFE3S1RCWnZDYjI4ZUxpR3BTTWw5LWNpc082cUFmR25ZUTZkcGJlRFpaejFzc3ROZzExN0xVVW1nczhSVzgxNEZQRi0yTlRIY3BTTHlyRlRhQXotSU9TRjREdF9YYnBGOVU?oc=5",
-     "source": "Trefis",
-     "tone": 0
-    },
-    {
-     "title": "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUktxSHk3TkhObm5rR1l6d3hJUlMyUTZ1MU1OdVVXT2NYZHVzR0d2bE5GLVgyak80SnVvNGs3cFpKZTJGdXFoUDR2dV9qcGpLa3ZaOEExU1RnZjdDeTFTS3ZSVXAyZmx0di05Slpnb1k5UFNuUnQxX3VzZGw2bTBfV3IyaXlvX3R2QXNZWkp2NHhCazRxamtYTzdB?oc=5",
-     "source": "Nasdaq",
+     "title": "ULCC Apr 2027 15.000 call (ULCC270416C00015000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iNFM0NWdVYXpIUnExcklXMGxqLTVqdnBrRzNJTGgxMGxyX3QxR0ltOHRHdEZhYTJnMVdQenAxRkMxOFhSck5UdXdpWHFVUGg1NVhvbURIRy1tUnlOd1RqWVZ5ZldoWVY5WFNSdW53?oc=5",
+     "source": "Yahoo! Finance Canada",
      "tone": 0
     }
    ],
@@ -2553,152 +2528,45 @@
    "fund": {
     "fetched": "2026-12-31",
     "year": "2025",
-    "rev_growth": 16.9,
-    "profit": 109168000,
-    "margin": 12.1,
-    "profit_growth": -35.7,
+    "rev_growth": -1.4,
+    "profit": -137000000,
+    "margin": -3.7,
+    "profit_growth": -261.2,
+    "eps": -0.6,
+    "debt_to_equity": 0.64,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 58.24,
-     "vol_pct": 3.1,
-     "stop": 54.65,
-     "target": 63.62
+     "price": 8.65,
+     "vol_pct": 3.6,
+     "stop": 8.03,
+     "target": 9.58
     },
     "sell": {
-     "price": 58.24,
-     "vol_pct": 3.1,
-     "stop": 61.83,
-     "target": 52.86
+     "price": 8.65,
+     "vol_pct": 3.6,
+     "stop": 9.27,
+     "target": 7.72
     }
    },
    "scan": {
-    "ticker": "YOU",
-    "name": "Clear Secure, Inc.",
-    "pct": -6.4,
-    "cap": 7646789351
+    "ticker": "ULCC",
+    "name": "Frontier Group Holdings, Inc.",
+    "pct": -10.3,
+    "cap": 1993111646
    }
   },
   {
-   "ticker": "OLN",
-   "name": "Olin Corporation",
-   "direction": "down",
-   "confidence": 50,
-   "score": -1.4,
-   "alert": true,
-   "signals": [
-    {
-     "text": "מניה פחות מוכרת שזזה חזק (+6% ביום האחרון)",
-     "weight": 0.0,
-     "agent": "סורק",
-     "source": ""
-    },
-    {
-     "text": "כבר כמה חודשים במגמת ירידה",
-     "weight": -1.0,
-     "source": "https://www.tiingo.com/OLN/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "זזה -7.2% ביום אחד, תזוזה חריגה",
-     "weight": -0.5,
-     "source": "https://www.tiingo.com/OLN/overview",
-     "agent": "מסחר"
-    },
-    {
-     "text": "השוק כולו במגמה חיובית החודש",
-     "weight": 0.1,
-     "source": "https://fred.stlouisfed.org/series/SP500",
-     "agent": "מאקרו"
-    }
-   ],
-   "price": {
-    "price": 13.88,
-    "date": "2026-12-30",
-    "chg": -7.22,
-    "chg5": -4.28,
-    "vol_ratio": 1.73,
-    "rsi": 33.1,
-    "sma50": 15.92,
-    "sma200": 20.26,
-    "chg1y": -31.2
-   },
-   "news": {
-    "news_24h": 4,
-    "news_per_day": 0.3,
-    "tone": 0.05
-   },
-   "headlines": [
-    {
-     "title": "Wall Street's Most Accurate Analysts Spotlight On 3 Materials Stocks With Over 5% Dividend Yields - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWpGY2toclIwUG04TVRxUFVNYXlnd21MVWpDNzQtN2xSNTRBbDlvajAtTjlVS2FRWmdNbjVKWkhYcEo2OGVwUGNSTXJ3RDRsSnVLSkZyLU93RmVuSzMzN19VeHRvQVdIVnZDQ3FuVEpFRkJjUHd2SG9vWkh6S0ltWms1V0swVjBuX0ZMR3VyWVBpSC1pQm9aOFA1NEw5c0ZxYjFTbDZHaTVYMEVmS3dZRmE1Tkw0NGJXbmJCOUhpWndzY1dscHVYdURrY3ZyUnZfNW55VS1iamFrdm9QeXZ1Y05iX01DWGxWN1JRV0JEZ2k?oc=5",
-     "source": "Benzinga",
-     "tone": 0.4
-    },
-    {
-     "title": "Olin (OLN) Down 7.2%, Now Undervalued? - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2X3Jjdzg2el9iNk9wejVtMFlNRVdNbGp6R0RlY3ZIWFFqOGJNeFBBbWVWajB6X2VETXl3WExUaWNra0FsWHJJX1Q5SUR1UW5uMG0xRjZMckFCTU9fUEZWcUxVWXFadEtmd0Z4dW0xYWJWczlyM0c3Sm5QTQ?oc=5",
-     "source": "GuruFocus",
-     "tone": 0
-    },
-    {
-     "title": "Huntsman (NYSE:HUN) Stock Falls 3% Today as Chemical Stocks Slide Ahead of the Olin Merger Close - kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVVhNHlmYy1pNTkwcFRqNUI1MG9SWUFHTVlCS1B0b0FuQ3ZoT1ZxbDZyQXVEVzFnQ0VQRFlTamJTLWNlWnJFUDVPbF9vXzNTZFdCTHhGUkFHZFhWRFhuNUdkZ2tLS1I5VzF1a1JJU2wtYjNYUlB1S3dNc3RlcEdtTG5kb3lOTHI1V3VWLTVGZFQ2OW45Zkc0SEVSdWxJUWZOdkNvMXFSZ3lSZWNnS05IVWc1Umtudm9vMGh4NkhKOThUSU01alRMSw?oc=5",
-     "source": "kalkine.com",
-     "tone": -0.7
-    },
-    {
-     "title": "H.B. Fuller (NYSE:FUL) Stock Slips Today as Chemical Shares Weaken After Closing AMS Deal - kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzEtOXVqaWhCQUpzaGRQdTd1d2tiSU9UMS1SLXFVZEQ3T0lYUXlZY2d6VU9kY19aQmZZUTRJcFFwVjRBWWlla1JXaWRoaEJWZ2c1aFlyNDRuQTJXUE1WM1RmSGVqNTBoLXY5cWdfU2NURE1BM0huVzVxcGxLN2pNSl9md0hnNndPVVRaWXlZWVR0RDZVZmM2V0JkZk01Z1JQcEYyX2F1OWlYcXJuaWpsd0hrQ3ltRFhfOHlUZU9n?oc=5",
-     "source": "kalkine.com",
-     "tone": 0.5
-    }
-   ],
-   "errors": {},
-   "earnings": null,
-   "fund": {
-    "fetched": "2026-12-31",
-    "year": "2025",
-    "rev_growth": 3.7,
-    "profit": -101100000,
-    "margin": -1.5,
-    "profit_growth": -196.3,
-    "eps": -0.88,
-    "debt_to_equity": 1.48,
-    "ok": true
-   },
-   "risk": {
-    "buy": {
-     "price": 13.88,
-     "vol_pct": 3.6,
-     "stop": 12.89,
-     "target": 15.36
-    },
-    "sell": {
-     "price": 13.88,
-     "vol_pct": 3.6,
-     "stop": 14.87,
-     "target": 12.4
-    }
-   },
-   "scan": {
-    "ticker": "OLN",
-    "name": "Olin Corporation",
-    "pct": 6.3,
-    "cap": 1582399541
-   }
-  },
-  {
-   "ticker": "CIM",
-   "name": "Chimera Investment Corporation",
+   "ticker": "XXI",
+   "name": "Twenty One Capital, Inc.",
    "direction": "neutral",
    "confidence": 58,
    "score": -0.9,
-   "alert": true,
+   "alert": false,
    "signals": [
     {
-     "text": "מניה פחות מוכרת שזזה חזק (-6% ביום האחרון)",
+     "text": "מניה פחות מוכרת שזזה חזק (+10% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
@@ -2706,7 +2574,7 @@
     {
      "text": "כבר כמה חודשים במגמת ירידה",
      "weight": -1.0,
-     "source": "https://www.tiingo.com/CIM/overview",
+     "source": "https://www.tiingo.com/XXI/overview",
      "agent": "מסחר"
     },
     {
@@ -2714,65 +2582,29 @@
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "מדברים עליה בחדשות הרבה יותר מהרגיל (12 כתבות ביממה, בדרך כלל כ-3)",
-     "weight": 0.0,
-     "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjBhSnc5S1VlSEUzTTd0SDE1a0daaTlHMTJrVTJmX25QTUJjRVdnZFozX1FzSEI0UnMtT0t4ZUN2bEItdVgxNUJMTmh5WU03aE9TSC1SUkpvRnl4UXpTejNmbGpaY0JBckhEU2xrZjdKbElyS3JOYzYyUV83X0Ftdlh6cTlINFhxSXZfUVNBQWZoQmktSHBrMzFVTTFaQnU5YjQ0bHM4eHhfMWZ1cFRQcW40U0V6M1dSakhnY1NpNEo?oc=5",
-     "agent": "חדשות"
     }
    ],
    "price": {
-    "price": 6.5,
+    "price": 4.1,
     "date": "2026-12-30",
-    "chg": -3.56,
-    "chg5": -3.85,
-    "vol_ratio": 1.18,
-    "rsi": 45.0,
-    "sma50": 7.15,
-    "sma200": 10.46,
-    "chg1y": -41.4
+    "chg": 0.49,
+    "chg5": -10.48,
+    "vol_ratio": 1.0,
+    "rsi": 54.9,
+    "sma50": 4.69,
+    "sma200": 5.88,
+    "chg1y": -54.7
    },
    "news": {
-    "news_24h": 12,
-    "news_per_day": 2.7,
-    "tone": 0.04
+    "news_24h": 1,
+    "news_per_day": 1.3,
+    "tone": 0.0
    },
    "headlines": [
     {
-     "title": "Chimera Investment (NYSE:CIM) Shares Gap Down - Here's What Happened - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjBhSnc5S1VlSEUzTTd0SDE1a0daaTlHMTJrVTJmX25QTUJjRVdnZFozX1FzSEI0UnMtT0t4ZUN2bEItdVgxNUJMTmh5WU03aE9TSC1SUkpvRnl4UXpTejNmbGpaY0JBckhEU2xrZjdKbElyS3JOYzYyUV83X0Ftdlh6cTlINFhxSXZfUVNBQWZoQmktSHBrMzFVTTFaQnU5YjQ0bHM4eHhfMWZ1cFRQcW40U0V6M1dSakhnY1NpNEo?oc=5",
-     "source": "MarketBeat",
-     "tone": 0
-    },
-    {
-     "title": "Chimera (CIM) Stock Falls 6.0% Today as Mortgage REITs Slide - GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnllc3NFNkNScDNjZ1o5bXdNOFJiWWFaUUFwRUtPeko0SHlSaFNlXzJzRU1nbGJabmN3WEZuYzdyMjZ0SWRCQnBnMk9KdnBhc1FqMUdFQzFxOU4yZXhvRmRuTkI4bmpwQVVvRTMxWk1DejdJY0NhbGlVMF8tZ1YwWkdUdndoeXI0RnplM014TWs0MVl4cUNLMjc1SQ?oc=5",
-     "source": "GuruFocus",
-     "tone": -0.7
-    },
-    {
-     "title": "13.88% Yields And A Preferred Share Market Gone Crazy - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjVTaEJNR3lSeG9IaVgyWWpwTFU5cXZjVmZVbVZ2LXIxLUdZaUREeVpRdFZuUzV3MVplb3UzZjhLZjM4M29UYkU4aXR4bVRDcF90UndzR083YVlhTTA3VTM4dUEzeTdUMFJyVktKbE9zSVZRbHpaRkFUM3hnYU1SSVVNQTZPMkFMQWZGMnFsMGpsNlRMSkVZQ0tLMA?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 0
-    },
-    {
-     "title": "13.88% Yields And A Preferred Share Market Gone Crazy",
-     "link": "https://finnhub.io/api/news?id=131dac84c35e5565720ebdea3b243e95b0d14e8ac58526a0184243add582d965",
-     "source": "SeekingAlpha",
-     "tone": 0
-    },
-    {
-     "title": "Chimera (NYSE:CIM) Keeps Its Payout at Thirty Cents as Home Loans Face Stubborn Rates - Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnI0d3V6TG50SWoxazNQM0tYaURaTkFZSFY3cl9idlNYTWszS0V6LTBiNGlNUDlEZnBGR0ZnaTdhazlQcURFdmdCRElodDJuYnBGMjU5YVh1R2lZOVVxX0ZGWGRwYXRIdFktWVZVRWF6dXRpRGtQNWdDOUFoWTR1X1pNd0lpS18tcmpWV0trLUY3ZEotUGw2a2xuejlWZmZkbzYxVXNBUENSZGp5V01MYmM3a1BvS2c2TVJCdDE3N3FReGJB?oc=5",
-     "source": "Kalkine Media",
-     "tone": 0
-    },
-    {
-     "title": "CIM270115P00010000 Interactive Stock Chart | CIM Jan 2027 10.000 put Stock - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wLWZocFBmWmVpbF9XQV9yeEJYanN5TTJaNTlsRjUxZkNyQm5oSnI4VVFZYS1hTl9WS1RDYjZRdXMwWEFpaDh4SloyMmFJQWNXR0VrOU8xUFZQdzlJYUpR?oc=5",
-     "source": "Yahoo Finance",
+     "title": "Twenty One Capital (NYSE:XXI) Stock Rises 6% Premarket as Bitcoin Rebounds Above $51,000 - kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck9HMEltb3FXN01meTF4eDk3VzNfczhDLVBPZkNueURzTFVPNmY5TXlpREZKeXIzUTMtanZXNi1panJqUFlLSU96U04wcy1mVGhpU2VyNmJNSmhDV2l3N1U3RGxkWWtKOVREbDBzRDVtZENHM0VycFd4cXpMYjJqc1FGak4yVGxYOU1LeWdybm5NVUdDTWlidkNOU09JWEFXZk1RSFVWa29taE9fcWlSdUpILWxUa0hl?oc=5",
+     "source": "kalkine.com",
      "tone": 0
     }
    ],
@@ -2784,55 +2616,174 @@
    },
    "risk": {
     "buy": {
-     "price": 6.5,
-     "vol_pct": 2.8,
-     "stop": 6.14,
-     "target": 7.04
+     "price": 4.1,
+     "vol_pct": 5.4,
+     "stop": 3.66,
+     "target": 4.76
     },
     "sell": {
-     "price": 6.5,
-     "vol_pct": 2.8,
-     "stop": 6.86,
-     "target": 5.96
+     "price": 4.1,
+     "vol_pct": 5.4,
+     "stop": 4.54,
+     "target": 3.44
     }
    },
    "scan": {
-    "ticker": "CIM",
-    "name": "Chimera Investment Corporation",
-    "pct": -6.2,
-    "cap": 544131210
+    "ticker": "XXI",
+    "name": "Twenty One Capital, Inc.",
+    "pct": 9.8,
+    "cap": 2671160389
    }
   },
   {
-   "ticker": "ERO",
-   "name": "Ero Copper Corp.",
-   "direction": "neutral",
-   "confidence": 49,
-   "score": -0.35,
-   "alert": false,
+   "ticker": "SLS",
+   "name": "SELLAS Life Sciences Group, In",
+   "direction": "up",
+   "confidence": 69,
+   "score": 2.3,
+   "alert": true,
    "signals": [
     {
-     "text": "מניה פחות מוכרת שזזה חזק (+6% ביום האחרון)",
+     "text": "מניה פחות מוכרת שזזה חזק (+9% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
     },
     {
      "text": "החדשות עליה ביממה האחרונה חיוביות",
-     "weight": 1.05,
-     "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGdfYUEzaW1NbmwyRGhadTFLbDJuRTZyZl9KaGN6TjJ1NXVXV0FNaENlZ2RqeXcydWx5QWJvSkRRTjJVY25YdS1hVTJDblFZLTJDSm5zYTc1ZG9OZGNablYtZXM3SDU4N2MzY1hId1BZSEdFekxJX1U1WkhGOHdzbXFDLXpjSm8wMk5ESlBqOEVTZ216SVR1c3RGaGZXN0h6MHE2SzlONG5hT1NVLURFRUQwWk9Ed0dzZkxnUzBlZXhScHg1?oc=5",
+     "weight": 0.9,
+     "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sczY1WGxMeFBZZ01sMC04SzVnQVF4MFdNVUhtdF9jeF8xQzBoUU43TmZja3VjT0xJSF9ucWk5Qll0TTBLWlQ5Q3NybnlhY2EyUFVQTW56V20wcmNuUkRUWlhmZ0FxbXdWN3NTeQ?oc=5",
      "agent": "חדשות"
+    },
+    {
+     "text": "ירדה מהר מדי לאחרונה, לפעמים אחרי זה מגיעה קפיצה חזרה",
+     "weight": 0.7,
+     "source": "https://www.tiingo.com/SLS/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "ברשתות החברתיות רוב גדול חושב שהיא תעלה (13 מול 2)",
+     "weight": 0.6,
+     "source": "https://stocktwits.com/symbol/SLS",
+     "agent": "רשתות"
+    },
+    {
+     "text": "השוק כולו במגמה חיובית החודש",
+     "weight": 0.1,
+     "source": "https://fred.stlouisfed.org/series/SP500",
+     "agent": "מאקרו"
+    },
+    {
+     "text": "הודעה למשקיעים (28/12, דיווח רשמי)",
+     "weight": 0.0,
+     "source": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_8k.htm",
+     "agent": "דוחות"
+    },
+    {
+     "text": "פתאום מדברים עליה המון ברשתות החברתיות",
+     "weight": 0.0,
+     "source": "https://stocktwits.com/symbol/SLS",
+     "agent": "רשתות"
+    }
+   ],
+   "price": {
+    "price": 9.53,
+    "date": "2026-12-30",
+    "chg": 1.17,
+    "chg5": -5.92,
+    "vol_ratio": 0.56,
+    "rsi": 10.0,
+    "sma50": 12.16,
+    "sma200": 10.2,
+    "chg1y": 187.9
+   },
+   "news": {
+    "news_24h": 2,
+    "news_per_day": 7.7,
+    "tone": 0.6
+   },
+   "headlines": [
+    {
+     "title": "SLS Jan 2027 16.500 call (SLS270122C00016500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sczY1WGxMeFBZZ01sMC04SzVnQVF4MFdNVUhtdF9jeF8xQzBoUU43TmZja3VjT0xJSF9ucWk5Qll0TTBLWlQ5Q3NybnlhY2EyUFVQTW56V20wcmNuUkRUWlhmZ0FxbXdWN3NTeQ?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "tone": 0
+    },
+    {
+     "title": "SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSk04UFJHMFBDMWJOR2Y5OXRvM2NWaFJING1uRUlzTGp5MTY5SHo0NlliUTNEV1FtTUpJNG52OHliOHlMVWdVTnVzREY3cjJsSThIankzaWRJVTM5NWpyYzdwOXJHT2FKQTVGS0Z0X1hZMDBZV3JlMV9ycnBZcENUVGhiZmVicUV1aTB2ZEpPbFJHLVMzcnc?oc=5",
+     "source": "Yahoo Finance",
+     "tone": 1.2
+    }
+   ],
+   "errors": {},
+   "earnings": null,
+   "fund": {
+    "fetched": "2026-12-31",
+    "year": "2023",
+    "rev_growth": -100.0,
+    "profit": -37340000,
+    "margin": null,
+    "eps": -1.34,
+    "ok": true
+   },
+   "risk": {
+    "buy": {
+     "price": 9.53,
+     "vol_pct": 5.4,
+     "stop": 8.49,
+     "target": 11.09
+    },
+    "sell": {
+     "price": 9.53,
+     "vol_pct": 5.4,
+     "stop": 10.57,
+     "target": 7.97
+    }
+   },
+   "scan": {
+    "ticker": "SLS",
+    "name": "SELLAS Life Sciences Group, In",
+    "pct": 9.3,
+    "cap": 2052739199
+   }
+  },
+  {
+   "ticker": "LZM",
+   "name": "Lifezone Metals Limited",
+   "direction": "down",
+   "confidence": 62,
+   "score": -2.9,
+   "alert": true,
+   "signals": [
+    {
+     "text": "מניה פחות מוכרת שזזה חזק (+7% ביום האחרון)",
+     "weight": 0.0,
+     "agent": "סורק",
+     "source": ""
+    },
+    {
+     "text": "קנו ומכרו אותה פי 2.6 מהרגיל, משהו קורה",
+     "weight": -1.0,
+     "source": "https://www.tiingo.com/LZM/overview",
+     "agent": "מסחר"
     },
     {
      "text": "כבר כמה חודשים במגמת ירידה",
      "weight": -1.0,
-     "source": "https://www.tiingo.com/ERO/overview",
+     "source": "https://www.tiingo.com/LZM/overview",
      "agent": "מסחר"
     },
     {
-     "text": "במחיר הכי נמוך שלה בשנה האחרונה",
+     "text": "זזה -4.6% ביום אחד, תזוזה חריגה",
      "weight": -0.5,
-     "source": "https://www.tiingo.com/ERO/overview",
+     "source": "https://www.tiingo.com/LZM/overview",
+     "agent": "מסחר"
+    },
+    {
+     "text": "נפתחה בקפיצה של -3.9% לעומת היום הקודם",
+     "weight": -0.5,
+     "source": "https://www.tiingo.com/LZM/overview",
      "agent": "מסחר"
     },
     {
@@ -2843,57 +2794,33 @@
     }
    ],
    "price": {
-    "price": 19.23,
+    "price": 3.7,
     "date": "2026-12-30",
-    "chg": -1.94,
-    "chg5": -4.28,
-    "vol_ratio": 0.65,
-    "rsi": 29.0,
-    "sma50": 25.01,
-    "sma200": 29.03,
-    "chg1y": -32.9
+    "chg": -4.64,
+    "chg5": 1.65,
+    "vol_ratio": 2.56,
+    "rsi": 54.3,
+    "sma50": 3.7,
+    "sma200": 4.01,
+    "chg1y": -14.0
    },
    "news": {
-    "news_24h": 6,
-    "news_per_day": 4.2,
-    "tone": 0.7
+    "news_24h": 2,
+    "news_per_day": 3.8,
+    "tone": 0.25
    },
    "headlines": [
     {
-     "title": "Ero Copper Stock Soars After Trump’s 15% Copper Tariff Announcement - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGdfYUEzaW1NbmwyRGhadTFLbDJuRTZyZl9KaGN6TjJ1NXVXV0FNaENlZ2RqeXcydWx5QWJvSkRRTjJVY25YdS1hVTJDblFZLTJDSm5zYTc1ZG9OZGNablYtZXM3SDU4N2MzY1hId1BZSEdFekxJX1U1WkhGOHdzbXFDLXpjSm8wMk5ESlBqOEVTZ216SVR1c3RGaGZXN0h6MHE2SzlONG5hT1NVLURFRUQwWk9Ed0dzZkxnUzBlZXhScHg1?oc=5",
-     "source": "Benzinga",
-     "tone": 0.7
-    },
-    {
-     "title": "Ero Copper (NYSE:ERO) Shares Gap Up - Here's What Happened - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlJVaFJheGJOXzdWVW1hZ0FjSjFkSUhNMVQ4UFdYZV9OVEhoQ21pX3VPbEhFSGZld09pT05LREJqdURvVjRmNzNXcXBSNjcyNjA2TjdRM29LYUxpOEFYb0ljcWV0WnRaMFNsVXZXUnZtTk1SU3pxVXFqY29MUUg0UzdkRWxOMkVGbmVZNE9QSEg3TTBEeTdmWXI3dkE5NDNYc1l6SmdOVGE2MzN5Y2VLdmFoRQ?oc=5",
-     "source": "MarketBeat",
-     "tone": 0
-    },
-    {
-     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
-     "source": "Benzinga",
+     "title": "This Mining Stock Announced an $831 Million Deal and Then Fell 6%. Here’s the Danger of Investing on Headlines - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaDR5NDJ0X2hldW5XVXRFNVdlSTBPbExJU1RxYVF2WVpMYmpjVHNVbE4yY2VWM0I4Mk1ETUVLWlBZeEJ5NUF5R0Rma0JEb1VPbmlWYzhvUjczOGFuNUNrTjltY0loNDI0d2FRVjdrWTdNTTFzNGh4Z0lDdGEzVGhYbWxuSkY4NTBzU1J4bEpYRFo5amNzWmN1Q1RYX3BtV3do?oc=5",
+     "source": "Yahoo Finance",
      "tone": 0.5
     },
     {
-     "title": "Ero Copper Corp. (NYSE: ERO): Record Cash Generation and Copper Momentum Support Ero’s Deleveraging and Growth Pipeline - Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWXVPLVJEbHlrdm5vT3NIM1hHdUNsNlhBdDNRWDZFSVpWdVQ1UnItZTZvRGp6SGVHQ0xBNUpRdVFidFNQRGROMUt2ems2dVNGLUJyWWZaUjFvZXZpczMxUDZCSE5jVFIwSjhuVDlTNk9sX0c0bllUYTJOUU1mUU13OUZraWNrbnlxdy1hRmRXTDVBenJqd2RPMWR4cnUtNDR6dmpDcVdKQU9UM0NfMV96TmlxdXBTenRza1hoSWZ1UEN2RmlPVmxSS3BMLTU4bkFFSHVzSnB0dkRjUjRleElZYUc0Z2hNTU0?oc=5",
-     "source": "Kalkine",
-     "tone": 1.3
-    },
-    {
-     "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHRyUlh5Qk5ta1B6dUt6Yy1hOFJwVnp6U3ZlYU5kaVFFVEJZaTRGdEVDZlNadDBsVFM3WEV3YXhXaXBWbWdjRlFrSDFtUC1YWmtFOW5NOEF3R0N2amhUbGZVQ3F6dG5yV2gxM1E0aFhuQ2ZSbzRtLVVyWURkSlpZbHFBTHJEWkpHZkU3Z1I5aDY0LXJzMDJXYkRnTzJ0aGp4OTQwcmVxVW9NUXFOM3p2YXg0QnYzeUVETUlrOVJNVnBsYkk?oc=5",
-     "source": "Seeking Alpha",
-     "tone": 1.7000000000000002
-    },
-    {
-     "title": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks - NewsBreak: Local News & Alerts",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "tone": 0.0
+     "title": "Nickel Miners News For The Month Of December 2026",
+     "link": "https://finnhub.io/api/news?id=20f3446c83288ce56bbdacb17c58d04917fe6fdef17ead5cfbbb0f91bd86d6b6",
+     "source": "SeekingAlpha",
+     "tone": 0
     }
    ],
    "errors": {},
@@ -2904,43 +2831,43 @@
    },
    "risk": {
     "buy": {
-     "price": 19.23,
-     "vol_pct": 2.6,
-     "stop": 18.22,
-     "target": 20.74
+     "price": 3.7,
+     "vol_pct": 7.1,
+     "stop": 3.18,
+     "target": 4.48
     },
     "sell": {
-     "price": 19.23,
-     "vol_pct": 2.6,
-     "stop": 20.24,
-     "target": 17.72
+     "price": 3.7,
+     "vol_pct": 7.1,
+     "stop": 4.22,
+     "target": 2.92
     }
    },
    "scan": {
-    "ticker": "ERO",
-    "name": "Ero Copper Corp.",
-    "pct": 5.8,
-    "cap": 2009360316.5733
+    "ticker": "LZM",
+    "name": "Lifezone Metals Limited",
+    "pct": 7.4,
+    "cap": 334520292
    }
   },
   {
-   "ticker": "LBRT",
-   "name": "Liberty Energy Inc.",
+   "ticker": "WOLF",
+   "name": "Wolfspeed, Inc.",
    "direction": "neutral",
-   "confidence": 58,
-   "score": -0.9,
-   "alert": false,
+   "confidence": 55,
+   "score": 0.6,
+   "alert": true,
    "signals": [
     {
-     "text": "מניה פחות מוכרת שזזה חזק (-6% ביום האחרון)",
+     "text": "מניה פחות מוכרת שזזה חזק (-7% ביום האחרון)",
      "weight": 0.0,
      "agent": "סורק",
      "source": ""
     },
     {
-     "text": "כבר כמה חודשים במגמת ירידה",
-     "weight": -1.0,
-     "source": "https://www.tiingo.com/LBRT/overview",
+     "text": "זזה +6.3% ביום אחד, תזוזה חריגה",
+     "weight": 0.5,
+     "source": "https://www.tiingo.com/WOLF/overview",
      "agent": "מסחר"
     },
     {
@@ -2948,47 +2875,35 @@
      "weight": 0.1,
      "source": "https://fred.stlouisfed.org/series/SP500",
      "agent": "מאקרו"
-    },
-    {
-     "text": "הודעה למשקיעים (30/12, דיווח רשמי)",
-     "weight": 0.0,
-     "source": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000077/lbrt-20261230.htm",
-     "agent": "דוחות"
     }
    ],
    "price": {
-    "price": 13.06,
+    "price": 27.55,
     "date": "2026-12-30",
-    "chg": -1.43,
-    "chg5": 4.23,
-    "vol_ratio": 0.71,
-    "rsi": 49.5,
-    "sma50": 13.25,
-    "sma200": 21.83,
-    "chg1y": -28.9
+    "chg": 6.33,
+    "chg5": 2.19,
+    "vol_ratio": 0.88,
+    "rsi": 68.9,
+    "sma50": 23.06,
+    "sma200": 31.26,
+    "chg1y": 60.9
    },
    "news": {
-    "news_24h": 3,
-    "news_per_day": 1.0,
+    "news_24h": 2,
+    "news_per_day": 2.7,
     "tone": 0.0
    },
    "headlines": [
     {
-     "title": "LBRT270115P00008000 Interactive Stock Chart | LBRT Jan 2027 8.000 put Stock - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QbGpCenZIdmJuRnpxVXRYQWt1d0w3QWlyRUhtT3NaekhWa3FST2J4UGZMY2NIdWpYSUdXR0ttbnJNR3BTOTJDbFJOanBQZ1VRNVNtbWJjM1RjNFVqb1VFMw?oc=5",
-     "source": "Yahoo Finance",
+     "title": "WOLF Jan 2027 38.000 call (WOLF270108C00038000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jSDczaUVrUE9qYjduWjFRZXZvMFI0OC1iekJ4MUdaT0xjR3M3cUxZa1dOVjhCeTV4Ti1MZnB6UUt4QlFJNGY2ZEhTN3ZXNzNGVER4RUVmaGlrZWFrcFhLLVlTV0Yxdw?oc=5",
+     "source": "Yahoo! Finance Canada",
      "tone": 0
     },
     {
-     "title": "Liberty Energy signs two power deals for 600 MW, shares rise after hours - MLQ.ai",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUk0bVJyTkN5NkJhWTd0cGlhQW5rS3daaVhoQXNYQl9BX2RlNEROcnN0ODZ1UmJYTXlEdjVOVzlTUTFYM1c0cng1T3M0a3hVSWZlVV9fSmsxbThhT0I2dl9KNi1EWk0xX01fbFIzNUlncWM1UFlZcHdOLXN1SHlTT1ZYbGRhekc3QUpDSkpkc1BSdFozM3lz?oc=5",
-     "source": "MLQ.ai",
-     "tone": 0
-    },
-    {
-     "title": "Liberty Energy Announces Two Power Generation Services Agreements - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkxKd3I2UEtpcWJiSVlUcGJYbXNYc3NuUGZwSXZQMFpOOXFid0I5aVhqVFV3UkROWVgtN0wwcTBLR21ITUV3MmlkeHFaYVlQaVdVbUctRmY0ald0Yk9HNFByU1g4RS1WdzZuanFadGQ4V1QwME9zUUJpX0JaWXRpMHQ5S2daRllvb2R1ZlRRR0hhWWJkN25zUDZfdnRYZWpra2hWZHJlTGoydVl2V2xjX1d5YTQ5U1dT?oc=5",
-     "source": "TipRanks",
+     "title": "WOLF Jan 2027 35.000 call (WOLF270108C00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01NHR1MWxfcllrX1Z5U0VRM1FheWJqSEhOODl0TXlIOG5tdlNYMlJqLVJIQWpKM25GRjhwVkV6cUpBLW5wWS1HOU92R00tWVRYSkJGV2dkdktXdU1VbTJ4Z3h1SVM4UQ?oc=5",
+     "source": "Yahoo! Finance Canada",
      "tone": 0
     }
    ],
@@ -2997,33 +2912,32 @@
    "fund": {
     "fetched": "2026-12-31",
     "year": "2025",
-    "rev_growth": -7.2,
-    "profit": 147872000,
-    "margin": 3.7,
-    "profit_growth": -53.2,
-    "eps": 0.89,
-    "pe": 14.7,
+    "rev_growth": -6.1,
+    "profit": -1609200000,
+    "margin": -212.4,
+    "eps": -11.39,
+    "debt_to_equity": 8.64,
     "ok": true
    },
    "risk": {
     "buy": {
-     "price": 13.06,
-     "vol_pct": 4.0,
-     "stop": 12.03,
-     "target": 14.61
+     "price": 27.55,
+     "vol_pct": 6.6,
+     "stop": 23.89,
+     "target": 33.03
     },
     "sell": {
-     "price": 13.06,
-     "vol_pct": 4.0,
-     "stop": 14.09,
-     "target": 11.51
+     "price": 27.55,
+     "vol_pct": 6.6,
+     "stop": 31.21,
+     "target": 22.07
     }
    },
    "scan": {
-    "ticker": "LBRT",
-    "name": "Liberty Energy Inc.",
-    "pct": -5.8,
-    "cap": 2131280033
+    "ticker": "WOLF",
+    "name": "Wolfspeed, Inc.",
+    "pct": -7.3,
+    "cap": 1476180716
    }
   }
  ]
