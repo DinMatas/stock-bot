@@ -112,7 +112,7 @@ def send_messages(planned, mac, stats, run_time, sims=None):
             if notify.send(msg):
                 sent["daily"] = True
                 paper.add_signals(buys, today)
-        elif sent["daily"] or not morning:
+        elif (sent["daily"] or not morning) and (il_now.hour >= 15 or il_now.hour < 1):  # התראות רק סביב שעות המסחר, לא באמצע הלילה
             for p in planned:
                 act = p["short"]["action"]
                 key = f'{p["ticker"]}:{act}'
